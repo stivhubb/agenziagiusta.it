@@ -38,6 +38,11 @@ export async function generateMetadata({ params }: PageProps<"/agenzie/[citta]">
   });
 }
 
+function piccolo(p: number): string {
+  if (p >= 0.01) return percento(p);
+  return `${(p * 100).toLocaleString("it-IT", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}%`;
+}
+
 function confronto(p: number, media: number): string {
   if (stima(p) === stima(media)) return "in linea";
   return p > media ? "sopra la media" : "sotto la media";
@@ -186,7 +191,7 @@ export default async function Pagina({ params }: PageProps<"/agenzie/[citta]">) 
         <section className="contenitore dati-locali">
           <h2 className="titolo-blocco">I settori che distinguono la provincia di {c.nome}</h2>
           <table className="dati-tabella">
-            <caption className="dati-tabella__titolo">Tra i venti settori con più addetti in provincia, quelli che pesano più che in Italia. Istat, unità locali delle imprese, 2024</caption>
+            <caption className="dati-tabella__titolo">Tra i venti settori con più addetti in provincia, quelli che pesano più che in Italia; in fondo, il settore più tipico, anche se piccolo. Istat, unità locali delle imprese, 2024</caption>
             <thead>
               <tr>
                 <th scope="col">Settore (codice Ateco)</th>
@@ -200,11 +205,12 @@ export default async function Pagina({ params }: PageProps<"/agenzie/[citta]">) 
               {testi.settori.map((x) => (
                 <tr key={x.nome}>
                   <th scope="row">
+                    {x.tipico ? "Il più tipico: " : ""}
                     {x.nome} ({x.ateco})
                   </th>
                   <td>{circa(x.addetti)}</td>
-                  <td>{percento(x.quota)}</td>
-                  <td>{percento(x.italia)}</td>
+                  <td>{piccolo(x.quota)}</td>
+                  <td>{piccolo(x.italia)}</td>
                   <td>{percento(x.nazionale)}</td>
                 </tr>
               ))}
@@ -212,7 +218,10 @@ export default async function Pagina({ params }: PageProps<"/agenzie/[citta]">) 
           </table>
           {testi.settori.map((x) => (
             <div key={x.nome}>
-              <h3 className="titolo-scheda">{x.nome}</h3>
+              <h3 className="titolo-scheda">
+                {x.tipico ? "Il settore più tipico: " : ""}
+                {x.nome}
+              </h3>
               <BloccoTesto blocco={x.testo} />
             </div>
           ))}
