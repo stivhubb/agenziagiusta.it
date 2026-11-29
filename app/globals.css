@@ -1859,3 +1859,8 @@ textarea {
   text-align: left;
   color: var(--testo-secondario);
 }
+
+/* Riquadro del brief con il solo pulsante (pagine servizio + città). */
+.blocco-compatto--solo {
+  justify-content: center;
+}

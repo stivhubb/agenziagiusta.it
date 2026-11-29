@@ -1,0 +1,48 @@
+import type { Sezione } from "./tipi";
+import { fonteTerritorio } from "./territorio";
+
+// Pagina "Fonti e metodo": tutte le fonti e il metodo dei dati delle pagine servizio + città.
+// Le pagine servizio + città hanno solo una riga con il link qui.
+export const fontiMetodo = {
+  seo: {
+    title: "Fonti e metodo dei dati | AgenziaGiusta.it",
+    description:
+      "Da dove vengono i dati delle pagine sulle agenzie nelle città: rilevazione AgenziaGiusta.it, Istat e volumi di ricerca, con il metodo usato per le stime.",
+  },
+  titolo: "Fonti e metodo",
+  intro: [
+    "Le pagine sulle agenzie nelle città usano tre fonti: una rilevazione di AgenziaGiusta.it sui siti delle agenzie, i dati Istat sulle imprese e i volumi di ricerca su Google. Qui spieghiamo come sono stati raccolti e come vanno letti.",
+  ],
+  sezioni: [
+    {
+      titolo: "La rilevazione di AgenziaGiusta.it",
+      blocchi: [
+        "Nell'ottobre 2026 AgenziaGiusta.it ha esaminato le prime dieci pagine dei risultati di Google per quattro ricerche in ognuna delle dieci città: agenzia di comunicazione, agenzia pubblicitaria, agenzia marketing e web agency seguite dal nome della città. Tra i siti trovati sono state considerate le agenzie con sede nella città o in provincia, 929 in tutto.",
+        "Per ogni agenzia sono stati letti i testi del sito: servizi dichiarati, tipo di clienti, sede, anno di fondazione quando indicato. Da qui vengono le stime delle pagine: la quota di agenzie che offre un servizio, il tipo di clienti, i servizi offerti più spesso insieme, l'età delle agenzie.",
+        "Le quote sono arrotondate al 5%. I dati sui clienti, sui servizi abbinati e sull'età compaiono solo quando si basano su almeno 15 agenzie. L'età è calcolata solo sulle agenzie che indicano sul sito l'anno di fondazione o gli anni di attività: sono soprattutto le agenzie più affermate, e quelle nate di recente sono sottorappresentate.",
+        "I risultati di Google cambiano nel tempo e da un utente all'altro: i dati descrivono le agenzie visibili su Google in quel momento, non l'intero mercato cittadino.",
+      ],
+    },
+    {
+      titolo: "I dati Istat",
+      blocchi: [
+        "Il numero di sedi e di addetti per settore viene dal registro statistico delle unità locali delle imprese (ASIA) dell'Istat, dati 2024, per provincia e codice di attività ATECO. Per i servizi che hanno un codice proprio sono stati usati: 73.11 agenzie pubblicitarie, 73.12 concessionarie e centri media, 70.21 pubbliche relazioni e comunicazione, 74.10.2 grafica, 59.11 produzione video e 74.20.1 fotografia.",
+        "I settori di ogni città sono scelti tra i più grandi per numero di imprese e quelli in cui la provincia ha più addetti rispetto alla media italiana. Sono esclusi i settori pubblici e quelli che non acquistano servizi di agenzia.",
+        { fonti: [fonteTerritorio] },
+      ],
+    },
+    {
+      titolo: "I volumi di ricerca",
+      blocchi: [
+        "Le ricerche mensili sono la media da ottobre 2025 a settembre 2026 della ricerca principale di ogni servizio nella città, per esempio agenzia SEO Firenze. I volumi sono a fasce: le differenze piccole non sono significative. Quando le ricerche sono meno di una decina al mese il dato non viene indicato, e in quel caso non si commentano i mesi di punta.",
+        "Il rapporto tra ricerche e agenzie divide le ricerche mensili per il numero di agenzie della rilevazione che offrono il servizio: è un indicatore di quanta domanda arriva a ciascuna, non una misura dei clienti.",
+      ],
+    },
+    {
+      titolo: "Letture e confronti",
+      blocchi: [
+        "Nelle pagine, le sezioni «La nostra lettura» e «I confronti» mettono in relazione i dati e propongono spiegazioni. Sono interpretazioni di AgenziaGiusta.it, scritte come ipotesi, e non dati.",
+      ],
+    },
+  ] satisfies Sezione[],
+};

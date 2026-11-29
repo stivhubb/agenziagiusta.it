@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { DatiPercorso } from "@/components/DatiStrutturati";
-import { BloccoQuizCompatto } from "@/components/BloccoQuizCompatto";
+import { BloccoBrief } from "@/components/BloccoBrief";
 import { ElencoAgenzie } from "@/components/ElencoAgenzie";
 import { GraficoClienti, GraficoQuote } from "@/components/Grafici";
 import { Luoghi } from "@/components/Luoghi";
@@ -21,6 +21,7 @@ import {
 import { metadati } from "@/content/metadati";
 import { partnerDi } from "@/content/partner";
 import { medie, statistiche, stima } from "@/content/statistiche";
+import { percorsi } from "@/content/sito";
 import { testiCitta } from "@/content/testi-citta";
 import { completo, verticali } from "@/content/verticali";
 
@@ -131,10 +132,6 @@ export default async function Pagina({ params }: PageProps<"/[slug]/[citta]">) {
               />
             )}
           </div>
-          <p className="fonti">
-            Dati della rilevazione AgenziaGiusta.it, ottobre 2026.{" "}
-            <Link href={percorsoCitta(c)}>Come sono raccolti</Link>
-          </p>
         </section>
       )}
 
@@ -156,9 +153,7 @@ export default async function Pagina({ params }: PageProps<"/[slug]/[citta]">) {
             </div>
           ))}
           <p className="fonti">
-            Fonti: volumi medi di ricerca su Google, ottobre 2025 – settembre 2026; Istat, registro delle
-            unità locali delle imprese (ASIA), 2024; rilevazione AgenziaGiusta.it, ottobre 2026. Le sezioni
-            «La nostra lettura» e «I confronti» sono interpretazioni di AgenziaGiusta.it.
+            <Link href={percorsi.fontiMetodo}>Fonti e metodo →</Link>
           </p>
         </section>
       )}
@@ -170,7 +165,7 @@ export default async function Pagina({ params }: PageProps<"/[slug]/[citta]">) {
         </p>
       </section>
 
-      <BloccoQuizCompatto />
+      <BloccoBrief />
       <ElencoAgenzie
         titolo={`${plurale} ${a(c.nome)}`}
         agenzie={voce.pagina?.agenzie ?? []}

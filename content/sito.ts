@@ -25,4 +25,5 @@ export const percorsi = {
   contatti: "/contatti/",
   privacy: "/privacy/",
   cookie: "/cookie-policy/",
+  fontiMetodo: "/fonti-e-metodo/",
 };
