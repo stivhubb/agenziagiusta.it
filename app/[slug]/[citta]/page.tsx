@@ -21,6 +21,7 @@ import {
 import { metadati } from "@/content/metadati";
 import { partnerDi } from "@/content/partner";
 import { medie, statistiche, stima } from "@/content/statistiche";
+import { testiCitta } from "@/content/testi-citta";
 import { completo, verticali } from "@/content/verticali";
 
 // Pagine servizio + città (/web-agency/roma/): una pagina statica per ogni incrocio tra
@@ -75,6 +76,8 @@ export default async function Pagina({ params }: PageProps<"/[slug]/[citta]">) {
     .filter((x) => x.quota > 0);
   const plurale = verticale.locale.plurale;
   const conClienti = dati && dati.clienti.n >= 15;
+  // Testi della pagina (content/testi-citta.ts): domanda, lettura, confronti e settori della città.
+  const testi = testiCitta[`${verticale.slug}/${c.slug}`] ?? [];
   return (
     <>
       <DatiPercorso voci={[genitore, { nome: c.nome, percorso: percorsoLocale(verticale, c) }]} />
@@ -131,6 +134,31 @@ export default async function Pagina({ params }: PageProps<"/[slug]/[citta]">) {
           <p className="fonti">
             Dati della rilevazione AgenziaGiusta.it, ottobre 2026.{" "}
             <Link href={percorsoCitta(c)}>Come sono raccolti</Link>
+          </p>
+        </section>
+      )}
+
+      {testi.length > 0 && (
+        <section className="contenitore dati-locali">
+          {testi.map((s) => (
+            <div key={s.titolo}>
+              <h2 className="titolo-blocco">{s.titolo}</h2>
+              {s.paragrafi.map((p) => (
+                <p className="paragrafo" key={p}>
+                  {p}
+                </p>
+              ))}
+              {s.voci?.map(([nome, testo]) => (
+                <p className="paragrafo" key={nome}>
+                  <strong>{nome}.</strong> {testo}
+                </p>
+              ))}
+            </div>
+          ))}
+          <p className="fonti">
+            Fonti: volumi medi di ricerca su Google, ottobre 2025 – settembre 2026; Istat, registro delle
+            unità locali delle imprese (ASIA), 2024; rilevazione AgenziaGiusta.it, ottobre 2026. Le sezioni
+            «La nostra lettura» e «I confronti» sono interpretazioni di AgenziaGiusta.it.
           </p>
         </section>
       )}
