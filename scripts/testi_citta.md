@@ -258,33 +258,29 @@ Dopo Milano, le città con più agenzie creative orientate ai grandi marchi sono
 
 ### I social a Milano
 
-Milano è la città in cui si cerca di più un'agenzia per i social, circa 40 ricerche al mese, il doppio di Roma. Il picco è a novembre, in vista delle campagne natalizie. Le agenzie che offrono il servizio sono moltissime rispetto alla domanda: chi cerca ha ampia scelta.
+A Milano la keyword «agenzia social media milano» ha su Google in media 40 ricerche al mese, l'unico volume apprezzabile tra le dieci città. Delle 133 agenzie milanesi della rilevazione, 105 gestiscono i social per i clienti: circa l'80%.
 
-Circa un terzo delle agenzie che dichiarano la nascita era attivo prima del 2000: molte sono agenzie di comunicazione che hanno integrato i social nel tempo.
-
+Circa il 20% di queste agenzie lavora soprattutto con grandi marchi, circa il 30% soprattutto con piccole e medie imprese.
 
 ### La nostra lettura
 
-Il primato milanese nelle ricerche va letto insieme all'offerta: le agenzie che gestiscono i social sono così tante che a ciascuna arriva una frazione minima della domanda. È probabile che a Milano più che altrove i social siano ormai considerati un'attività da affidare all'agenzia che già cura sito o comunicazione, più che un servizio da cercare a parte. Chi li cerca come servizio a sé è spesso un'azienda che non ha ancora un fornitore digitale stabile.
+A Milano i social sono più spesso un servizio a sé che altrove: circa l'80% delle agenzie che li gestiscono fa anche siti, contro il 90-100% delle altre città. Qui esistono agenzie che fanno soprattutto social, con contenuti, community e campagne.
 
-L'età delle agenzie lo conferma: un terzo esisteva prima del 2000, quindi prima dei social. Sono agenzie che hanno aggiunto il servizio, non specialisti nati per farlo. Il picco di novembre fa pensare a una domanda legata alle campagne di fine anno, quando le aziende si accorgono di non avere tempo e competenze per gestire da sole il periodo più intenso.
+Essendoci più agenzie specializzate, è probabile che i clienti milanesi, soprattutto quelli grandi, affidino i social a un fornitore diverso da quello del sito e della pubblicità. È un'ipotesi coerente con la quota di grandi clienti e con un mercato in cui i servizi sono più divisi.
 
+Il costo per clic, 4,41 euro stimati, è il più alto delle dieci città per questa ricerca.
 
 ### I confronti
 
-Milano ha più ricerche di agenzie social di ogni altra città, ma tra i servizi della città è l'ultimo per domanda per agenzia. Quasi otto agenzie su dieci gestiscono i social, e solo tre su dieci lavorano soprattutto con piccole imprese, la quota più bassa tra le dieci città.
-
-Il confronto con Napoli è opposto: lì sette agenzie social su dieci lavorano con piccole imprese. A Milano i social sono un servizio per aziende strutturate, spesso parte di contratti di comunicazione più ampi; a Napoli sono il primo servizio digitale di molte attività piccole.
-
-Dei tre settori milanesi, il software usa soprattutto LinkedIn, il design Instagram, la finanza i social come canale di assistenza. Tre usi diversi che richiedono competenze diverse: un'azienda dovrebbe scegliere un'agenzia con esperienza nel canale che conta per il proprio settore, non solo nella gestione dei social in generale.
+I grandi marchi sono clienti principali per circa il 20% delle agenzie social milanesi. A Roma si scende a circa il 15%, mentre a Napoli e Bari il dato è vicino a zero.
 
 ### I social e le imprese milanesi
 
-**Finanza e assicurazioni.** Sui social un istituto finanziario fa soprattutto educazione e assistenza: spiega concetti, risponde alle domande, gestisce i reclami in pubblico. Serve un piano editoriale approvato in anticipo e regole chiare su cosa si può dire e cosa va rimandato ai canali privati.
+**Finanza e assicurazioni.** Sui social banche e assicurazioni devono gestire soprattutto le conversazioni: domande e reclami dei clienti, risposte rapide e coerenti, procedure per i casi delicati. L'agenzia lavora con il servizio clienti e con l'ufficio legale.
 
-**Software e servizi digitali.** LinkedIn è il canale principale: contenuti tecnici, casi di clienti, presenza dei fondatori e dei dipendenti. L'agenzia lavora anche sui gruppi e sulle comunità di settore, dove si formano le opinioni degli acquirenti.
+**Software e servizi digitali.** Per le software house il social principale è LinkedIn: contenuti dei fondatori e dei tecnici, casi d'uso, annunci di prodotto. Funziona meglio la voce delle persone di quella del marchio.
 
-**Design e servizi professionali.** Instagram è la vetrina: progetti, dettagli, dietro le quinte dello studio. La qualità delle immagini conta più della frequenza di pubblicazione.
+**Design, fotografia e altri servizi professionali.** Instagram è la vetrina degli studi: progetti, dietro le quinte, partecipazione agli eventi della città. Serve una cura visiva all'altezza del lavoro che si mostra.
 
 ---
 
@@ -640,33 +636,27 @@ Rispetto a Milano, Torino ha meno grandi clienti (circa il 30% contro circa il 4
 
 ### I social a Torino
 
-Le ricerche di un'agenzia per i social a Torino sono una decina al mese, come a Bologna, Padova, Firenze e Napoli: troppo poche per leggerne un andamento. Le agenzie che offrono il servizio sono invece molte, quasi otto su dieci tra quelle della rilevazione.
+A Torino la keyword «agenzia social media torino» ha su Google circa 10 ricerche al mese. Delle 114 agenzie torinesi della rilevazione, 89 gestiscono i social: circa l'80%.
 
-Sono anche giovani: metà di quelle che dichiarano la nascita è nata dopo il 2010.
-
+Circa il 50% lavora soprattutto con piccole e medie imprese. Il mercato è giovane: età media di circa 16 anni, circa il 50% delle agenzie è nato tra il 2011 e il 2020.
 
 ### La nostra lettura
 
-Le agenzie social torinesi sono tra le più giovani, e lavorano per metà con piccole e medie imprese. Le ricerche sono minime: una ogni dieci agenzie. Una lettura possibile è che a Torino i social siano un servizio offerto quasi sempre insieme al sito, tanto che chi cerca una web agency trova già la gestione dei social inclusa.
+A Torino i social si gestiscono molto e si cercano pochissimo, e chi compra annunci paga poco: 1,26 euro per clic stimati.
 
-L'abbinamento con la realizzazione di siti, nove agenzie su dieci, conferma questa lettura. Per un'impresa la conseguenza è positiva, perché permette di avere un unico interlocutore per sito e social, ma richiede di verificare che l'agenzia abbia competenze reali di contenuto e non solo di pubblicazione.
-
+Essendo agenzie giovani, nate quando i social erano già uno strumento normale per le imprese, è probabile che a Torino la gestione social sia per molte il servizio con cui si comincia a lavorare con un cliente, insieme al sito (circa il 90%). È un'ipotesi coerente con l'età e con l'offerta.
 
 ### I confronti
 
-I social sono l'ultimo servizio torinese per domanda per agenzia, e Torino è sesta su otto città misurabili. Quasi otto agenzie su dieci li offrono, e metà si rivolge per lo più alle PMI. Il servizio è una componente standard, raramente cercata a parte.
-
-Rispetto a Bologna, dove le agenzie social sono le più esperte d'Italia, Torino ha agenzie più giovani, nate in metà dei casi dopo il 2010. Due mercati con lo stesso servizio ma storie diverse: a Bologna i social sono stati aggiunti da agenzie storiche, a Torino sono stati spesso il punto di partenza.
-
-Per l'aerospazio e la filiera dell'auto i social servono soprattutto a trovare personale tecnico, un'esigenza molto concreta nel territorio. Per l'edilizia sono un portfolio da mostrare ai clienti. Per le concessionarie, uno strumento di vendita quotidiano. L'utilità cambia molto da settore a settore.
+Rispetto a Milano, Torino ha più agenzie social orientate alle PMI (circa il 50% contro circa il 30%) e meno grandi clienti (circa il 10% contro circa il 20%).
 
 ### I social e le imprese torinesi
 
-**Automotive.** Sui social le concessionarie mostrano arrivi, consegne, eventi in salone; i marchi storici del territorio raccontano la loro tradizione. Per i fornitori, LinkedIn è lo spazio per i traguardi aziendali e per la ricerca di personale.
+**Automotive.** Per i fornitori della filiera i social sono soprattutto LinkedIn: notizie dall'azienda, fiere, nuovi prodotti, e molta comunicazione per attirare tecnici e ingegneri.
 
-**Aerospazio e ferroviario.** I social servono a rendere visibile un settore poco conosciuto dal pubblico: progetti, persone, tecnologie. Sono anche il primo contatto con i giovani laureati che le aziende vogliono attirare.
+**Prodotti in metallo.** Video brevi delle lavorazioni funzionano sorprendentemente bene, anche su Instagram e TikTok. Per un'officina sono un modo di farsi conoscere da clienti e da giovani in cerca di lavoro.
 
-**Imprese edili specializzate.** Foto prima e dopo, brevi video dei lavori, risposte alle domande dei clienti. Un profilo curato su Instagram o Facebook diventa un portfolio che il titolare può mostrare durante un sopralluogo.
+**Software e servizi informatici.** LinkedIn per i clienti, contenuti tecnici per la comunità degli sviluppatori, presenza agli eventi raccontata in tempo reale.
 
 ---
 
@@ -1018,33 +1008,27 @@ Rispetto a Torino, Bologna ha molti meno grandi clienti tra le agenzie creative 
 
 ### I social a Bologna
 
-A Bologna le ricerche di un'agenzia per i social sono una decina al mese, come in altre quattro città: un volume troppo basso per leggere un andamento. Il servizio è offerto da quasi otto agenzie su dieci della rilevazione.
+A Bologna la keyword «agenzia social media bologna» ha su Google circa 10 ricerche al mese. Delle 85 agenzie bolognesi della rilevazione, 65 gestiscono i social: circa il 75%.
 
-Le agenzie bolognesi che gestiscono i social sono le più esperte tra le dieci città e, con quelle di comunicazione e video, le più esperte di Bologna: età mediana di circa venticinque anni, con quasi metà nata tra il 2000 e il 2010.
-
+Le agenzie social bolognesi sono le più anziane delle dieci città: età media di circa 25 anni.
 
 ### La nostra lettura
 
-Il primato bolognese per esperienza ha una conseguenza precisa: le agenzie che oggi gestiscono i social sono nate prima dei social, e hanno aggiunto il servizio negli ultimi quindici anni. Non sono specialisti di piattaforma ma agenzie di comunicazione che hanno portato il proprio metodo su nuovi canali. Per un'impresa industriale questo è spesso un vantaggio, perché conta più conoscere l'azienda che inseguire le mode del momento.
+A Bologna la gestione dei social è affidata soprattutto ad agenzie nate prima dei social stessi: circa il 30% esisteva prima del 2000, circa il 45% è nato tra il 2000 e il 2010.
 
-La lettura più probabile è che a Bologna i social siano gestiti dall'agenzia che già segue l'impresa, senza bisogno di cercare uno specialista. Per un'azienda industriale questo ha senso: i social servono soprattutto a raccontare l'azienda, i suoi prodotti e le persone, e chi conosce l'impresa da anni lo fa con più facilità.
-
+Un'agenzia con venticinque anni di storia porta esperienza e metodo, ma i social cambiano in fretta: formati verticali, video brevi, TikTok. Per un'impresa bolognese conviene chiedere esempi recenti di contenuti in questi formati, per capire se l'agenzia li conosce davvero o li ha solo aggiunti all'elenco dei servizi.
 
 ### I confronti
 
-Per richieste di gestione social in rapporto alle agenzie Bologna sale al terzo posto tra le otto città misurabili, meglio di quanto accada agli altri servizi digitali bolognesi. L'offerta è ampia, quasi otto agenzie su dieci, e metà dei clienti sono PMI.
-
-Rispetto a Firenze, che ha agenzie social altrettanto esperte, Bologna ha un pubblico di imprese più industriali e meno legate all'immagine. A Firenze i social servono alla moda e al turismo, a Bologna soprattutto a raccontare aziende e a trovare personale.
-
-Dei tre settori, l'elettronica è quello che integra di più i social nel proprio lavoro, con tutorial e assistenza. I macchinari li usano per mostrare collaudi e installazioni, la farmaceutica in modo istituzionale e controllato. Tre registri diversi che richiedono competenze editoriali diverse.
+Il divario d'età con Torino è di quasi dieci anni: a Bologna le agenzie social hanno in media circa 25 anni di vita, a Torino circa 16. Sulle piccole e medie imprese, invece, le due città sono vicine, tra circa il 45% e circa il 50%.
 
 ### I social e le imprese bolognesi
 
-**Macchinari e packaging.** I social di un costruttore di macchine mostrano ciò che normalmente resta in fabbrica: collaudi, installazioni nel mondo, squadre di tecnici in trasferta. I video brevi di una macchina in funzione sono tra i contenuti più condivisi del settore.
+**Macchinari e packaging.** LinkedIn e YouTube sono i canali principali: video delle macchine in funzione, notizie dalle fiere, contenuti per i clienti esteri in inglese.
 
-**Elettronica e apparecchiature elettriche.** LinkedIn per i clienti e per il personale, YouTube per tutorial e guide all'installazione. La gestione dei social si integra con l'assistenza tecnica, perché molte domande arrivano proprio da lì.
+**Software e servizi informatici.** Contenuti tecnici su LinkedIn e partecipazione alla comunità bolognese dell'innovazione, con eventi raccontati sui social.
 
-**Chimica e farmaceutica.** Social istituzionali e molto controllati: notizie aziendali, ricerca, persone. Ogni contenuto passa da una revisione, e i commenti vanno moderati con regole chiare, soprattutto quando riguardano la salute.
+**Logistica.** I social servono soprattutto a reclutare e a raccontare il lavoro quotidiano, con video dei magazzini e delle persone che ci lavorano.
 
 ---
 
@@ -1394,33 +1378,27 @@ Padova ha, con Milano e Bari, la quota più alta di agenzie che si presentano co
 
 ### I social a Padova
 
-Una decina di ricerche al mese: la domanda di un'agenzia social a Padova è bassa come in quasi tutte le città. L'offerta è invece tra le più diffuse d'Italia, seconda solo a Roma: quasi nove agenzie su dieci gestiscono i social.
+A Padova la keyword «agenzia social media padova» ha su Google circa 10 ricerche al mese. Delle 84 agenzie padovane della rilevazione, 72 gestiscono i social: circa l'85%.
 
-Le agenzie hanno un'età mediana di circa vent'anni e si dividono quasi a metà tra nate nel primo e nel secondo decennio del secolo.
-
+Circa il 45% lavora soprattutto con piccole e medie imprese, circa il 5% con grandi marchi.
 
 ### La nostra lettura
 
-Con un'offerta così diffusa, i social a Padova sono diventati una componente standard, venduta quasi sempre insieme al sito. Chi li cerca come servizio a sé è raro, perché di solito li trova già inclusi nel contratto con l'agenzia web. Il rischio, per le imprese, è ricevere una gestione minima, fatta di poche pubblicazioni, senza una strategia sui contenuti.
+A Padova la gestione social è uno dei servizi più diffusi tra le agenzie, e quasi sempre insieme al sito: circa il 95% delle agenzie social realizza anche siti.
 
-La divisione quasi perfetta tra le due generazioni di agenzie, viste nei dati, indica un servizio entrato nell'offerta in modo graduale. Per le imprese manifatturiere padovane i social hanno una funzione precisa, spesso sottovalutata: trovare personale. In un territorio con poca disoccupazione e molte aziende che cercano tecnici, raccontare l'ambiente di lavoro sui social è diventato uno strumento di reclutamento.
-
+Vendendo social e sito insieme, è probabile che a Padova la gestione social sia proposta come canone mensile dopo la realizzazione del sito, per imprese che non hanno nessuno all'interno che se ne occupi. È un'ipotesi coerente con l'offerta e con un tessuto di imprese medie.
 
 ### I confronti
 
-Padova è seconda in Italia per quota di agenzie che gestiscono i social, quasi nove su dieci, ma la domanda per agenzia è tra le più basse. I social sono l'ultimo servizio della città per domanda, e meno della metà delle agenzie si rivolge per lo più alle PMI, una quota sotto la media.
-
-Rispetto a Napoli, dove i social servono soprattutto alle piccole attività commerciali, a Padova sono un servizio per imprese manifatturiere e commerciali di medie dimensioni. Il contenuto cambia: meno promozioni, più racconto del lavoro e ricerca di personale.
-
-Per la meccanica i social sono soprattutto reclutamento, per la plastica comunicazione professionale su LinkedIn, per l'ingrosso un canale con i clienti fidelizzati. La meccanica è il campo in cui i social risolvono il problema più urgente del territorio: trovare tecnici qualificati.
+Padova ha più agenzie che gestiscono social di Verona (circa l'85% contro circa il 70%) e agenzie più giovani: circa il 20% esisteva prima del 2000, contro circa il 40%.
 
 ### I social e le imprese padovane
 
-**Prodotti in metallo.** I social di un'officina funzionano quando mostrano il lavoro: un pezzo che esce dalla macchina, una squadra al lavoro, un traguardo raggiunto. Servono anche per trovare personale, in un settore in cui mancano tornitori, saldatori e programmatori di macchine.
+**Prodotti in metallo.** LinkedIn per i clienti e per il reclutamento, video delle lavorazioni per mostrare cosa si sa fare. Una pubblicazione costante, anche semplice, vale più di contenuti sporadici molto curati.
 
-**Gomma e plastica.** LinkedIn per i clienti industriali, con contenuti su materiali e applicazioni; i social pubblici richiedono più cautela, perché il tema plastica suscita reazioni. L'agenzia prepara risposte e regole di moderazione.
+**Gomma e plastica.** Contenuti su applicazioni dei prodotti e innovazioni nei materiali, con attenzione a gestire i commenti sul tema ambientale.
 
-**Commercio all'ingrosso.** Novità di prodotto, promozioni, tutorial per gli artigiani clienti. Un gruppo WhatsApp o un canale dedicato ai clienti fidelizzati spesso rende più dei social tradizionali.
+**Commercio all'ingrosso.** Social per la rete di vendita: novità, promozioni, contenuti che i rivenditori possano condividere. LinkedIn per i rapporti con i fornitori e i clienti più grandi.
 
 ---
 
@@ -1766,35 +1744,29 @@ Dopo Milano, Verona è la città con meno agenzie creative che lavorano soprattu
 
 ## Verona · Agenzia di gestione social
 
-### I social media a Verona
+### I social a Verona
 
-Le ricerche di un'agenzia per i social a Verona sono poche, circa 20 al mese, ma pari a quelle di Roma e seconde solo a Milano. A differenza della maggior parte dei servizi, il picco è a novembre, quando le aziende preparano la comunicazione delle feste.
+Su Google, «agenzia social media verona» raccoglie una ventina di ricerche al mese. Tra le 86 agenzie veronesi analizzate, sono 62 a offrire la gestione dei profili social dei clienti: circa il 70%, meno che quasi ovunque.
 
-Le agenzie veronesi che gestiscono i social hanno più esperienza della media: tra quelle che indicano l'anno di nascita, circa il 40% esisteva prima del 2000. Sono quindi in gran parte agenzie di comunicazione che hanno aggiunto i social ai servizi tradizionali, più che agenzie nate con i social.
-
+Circa il 40% di queste agenzie esisteva già prima del 2000.
 
 ### La nostra lettura
 
-Il picco di novembre è il dettaglio più interessante, perché coincide con quello della pubblicità e conferma il peso delle campagne natalizie nell'economia locale. Le agenzie che gestiscono questi profili sono in gran parte nate prima dei social, e hanno portato sui nuovi canali l'esperienza fatta con la comunicazione tradizionale per gli stessi clienti.
+A Verona i social sono gestiti da meno agenzie che altrove, e da agenzie più anziane. È lo stesso quadro che si vede per siti e grafica in città.
 
-È plausibile che la domanda venga soprattutto dall'alimentare, che sui social trova un pubblico naturale, e che le aziende cerchino supporto per gestire il periodo delle feste. Le agenzie abbinano quasi sempre siti e web marketing, offrendo una gestione integrata.
-
+Essendo agenzie nate prima del web, è probabile che a Verona una parte della gestione social venga affidata a fornitori più giovani e specializzati, o a figure interne alle imprese. È un'ipotesi coerente con la quota più bassa di agenzie che offrono il servizio.
 
 ### I confronti
 
-Verona è seconda tra le città misurabili per domanda di social per agenzia, dopo Milano, ma tra le ultime per presenza del servizio nell'offerta delle agenzie. È uno dei pochi casi in cui i social sono relativamente cercati e poco offerti.
-
-Rispetto a Roma, che ha le stesse ricerche, Verona ha meno agenzie social e più esperte. Il picco di novembre, condiviso con la pubblicità, conferma il peso dell'alimentare natalizio nella domanda.
-
-Per l'alimentare i social sono il canale più efficace, con ricette, abbinamenti e collaborazioni con creator. Per la logistica servono al reclutamento, per il marmo a mostrare superfici e progetti su Instagram e Pinterest. L'alimentare è l'ambito dove i social veronesi hanno più lavoro e più risultati misurabili.
+Verona e Bari hanno le agenzie social più anziane, con circa il 40% nate prima del 2000. A Napoli sono circa il 10%.
 
 ### I social e le imprese veronesi
 
-**Logistica.** Sui social un'azienda di logistica comunica soprattutto con due pubblici: i clienti, su LinkedIn, e i futuri dipendenti. Autisti, magazzinieri e tecnici sono figure difficili da trovare, e i social diventano il canale per mostrare l'ambiente di lavoro e raccogliere candidature.
+**Logistica.** Social per reclutare autisti e magazzinieri e per raccontare l'azienda nelle zone dei poli logistici.
 
-**Industria alimentare.** È il settore in cui i social funzionano meglio: ricette, abbinamenti, il dietro le quinte della produzione, i collaboratori con creator del mondo del cibo. Un'agenzia esperta costruisce un calendario che segue le stagioni e le occasioni di consumo, dalle feste ai mesi estivi.
+**Industria alimentare e delle bevande.** Instagram è centrale: prodotti, ricette, visite in cantina, eventi. Per il vino conta il rapporto con chi scrive e fotografa vino sui social, in Italia e all'estero.
 
-**Marmo e pietra.** Instagram e Pinterest sono i cataloghi visivi degli architetti. Un'azienda della pietra li usa per mostrare superfici, lavorazioni e progetti, con immagini curate come in una rivista di design.
+**Macchinari.** LinkedIn e YouTube, con video delle macchine e racconti delle fiere. Contenuti in inglese per i clienti esteri.
 
 ---
 
@@ -2146,33 +2118,29 @@ Rispetto a Milano, Roma ha molte più agenzie creative orientate alle PMI (circa
 
 ### I social a Roma
 
-Una ventina di ricerche al mese, come a Verona: Roma è seconda dopo Milano per un'agenzia social, con il massimo in febbraio. Il servizio è tra i più diffusi, offerto da quasi nove agenzie su dieci nella nostra rilevazione.
+A Roma la keyword «agenzia social media roma» ha su Google circa 20 ricerche al mese. Delle 117 agenzie romane della rilevazione, 104 gestiscono i social: circa il 90%, la quota più alta delle dieci città.
 
-Le agenzie hanno un'età mediana di poco inferiore ai vent'anni; quasi metà è nata tra il 2000 e il 2010.
-
+Circa il 55% lavora soprattutto con piccole e medie imprese, circa il 15% soprattutto con grandi marchi.
 
 ### La nostra lettura
 
-Quasi nove agenzie romane su dieci gestiscono i social, una delle quote più alte d'Italia. Le ricerche sono poche ma seconde solo a Milano. Il servizio è ormai una componente standard dell'offerta.
+A Roma i social sono gestiti da quasi tutte le agenzie, ma cercati pochissimo per città. Chi cerca un'agenzia social usa più spesso ricerche senza città: «agenzia social media» ha in Italia circa 320 ricerche al mese, come «agenzia social media marketing».
 
-Le agenzie lavorano soprattutto con piccole e medie imprese, e quasi tutte realizzano anche siti. A Roma i social hanno un peso particolare per il turismo, la ristorazione e il cinema, settori in cui l'immagine e la conversazione con il pubblico contano molto. Il picco di febbraio potrebbe riflettere la preparazione della stagione turistica.
+Cercando senza indicare la città, è probabile che molte imprese considerino i social un servizio che si può affidare anche a un'agenzia lontana. È un'ipotesi; per un'agenzia romana significa che la concorrenza arriva anche da fuori città.
 
+Chi compra annunci su questa ricerca paga 2,46 euro a clic: poco, per gli standard romani.
 
 ### I confronti
 
-Roma ha più di ogni altra città, in proporzione, agenzie che gestiscono i social, quasi nove su dieci, ed è terza tra le città misurabili per domanda per agenzia. I social sono il penultimo servizio della città per domanda.
-
-Rispetto a Milano, che ha il doppio delle ricerche ma meno agenzie social, Roma ha un mercato molto più affollato. Le agenzie romane lavorano più spesso con piccole imprese, che usano i social come principale canale di comunicazione.
-
-Per il cinema i social sono il primo luogo di lancio, per le telecomunicazioni un canale di assistenza, per gli studi professionali LinkedIn. Le telecomunicazioni sono il settore con le esigenze più complesse, perché richiedono team di risposta e collegamento con il servizio clienti, una competenza diversa dalla produzione di contenuti.
+Roma ha più agenzie social di Milano (circa il 90% contro circa l'80%) e più orientate alle PMI (circa il 55% contro circa il 30%).
 
 ### I social e le imprese romane
 
-**Cinema e audiovisivo.** I social sono il primo luogo in cui un film o una serie si fa conoscere: anticipazioni, dietro le quinte, contenuti con il cast, interazione con i fan. L'agenzia lavora a stretto contatto con produzione e distribuzione per sfruttare ogni momento del lancio.
+**Software e servizi informatici.** LinkedIn soprattutto, con contenuti dei professionisti e presenza agli eventi del settore pubblico e privato.
 
-**Telecomunicazioni.** Molte richieste di assistenza arrivano sui social. La gestione richiede team di risposta, tempi garantiti, collegamento con il servizio clienti, e un piano per i momenti in cui un guasto genera migliaia di messaggi.
+**Servizi di supporto alle imprese.** Per gli organizzatori di eventi i social servono prima, durante e dopo: annunci, dirette, contenuti dei partecipanti. Per i call center, soprattutto reclutamento.
 
-**Studi legali e commercialisti.** LinkedIn è il canale naturale: articoli brevi su novità normative, commenti dei professionisti, notizie dello studio. Un tono professionale e una frequenza regolare costruiscono una rete di contatti utile.
+**Studi legali e commercialisti.** LinkedIn per i professionisti dello studio, con contenuti di approfondimento su novità normative. Un tono competente e misurato vale più della frequenza.
 
 ---
 
@@ -2516,33 +2484,27 @@ Firenze è vicina a Bologna per quota di agenzie creative (circa il 35%) e per c
 
 ### I social a Firenze
 
-Chi cerca a Firenze un'agenzia che gestisca i profili social lo fa una decina di volte al mese, quanto a Bologna, Torino, Padova e Napoli. Più di sette agenzie fiorentine su dieci propongono il servizio.
+A Firenze la keyword «agenzia social media firenze» ha su Google circa 10 ricerche al mese. Delle 86 agenzie fiorentine della rilevazione, 62 gestiscono i social: circa il 70%, una delle quote più basse delle dieci città.
 
-È il servizio fiorentino con le agenzie più esperte: età mediana di circa ventitré anni, seconda in Italia, con quasi un terzo nate prima del 2000.
-
+Circa il 50% lavora soprattutto con piccole e medie imprese.
 
 ### La nostra lettura
 
-Tra i servizi fiorentini, i social sono quello con le agenzie di più lunga esperienza, e a livello nazionale Firenze è seconda per età mediana in questo campo. Le richieste online sono minime, ma l'offerta è ampia.
+A Firenze le agenzie social sono più legate alla grafica che altrove: dopo il sito (circa il 90%), il servizio più abbinato è la grafica (circa il 75%), non il web marketing.
 
-Un'ipotesi è che a Firenze i social siano entrati presto nell'offerta delle agenzie per la spinta del turismo e della moda, due settori in cui Instagram è diventato fondamentale prima che altrove. Le agenzie abbinano grafica e siti, con un'attenzione all'immagine che in questi settori è decisiva.
-
+Lavorando in una città dove l'immagine conta molto, è probabile che a Firenze la gestione social sia vista soprattutto come lavoro visivo, foto e contenuti curati, più che come strumento di campagne. È un'ipotesi coerente con l'offerta.
 
 ### I confronti
 
-Firenze è terza tra le città misurabili per domanda di social per agenzia, ma tra le ultime per numero di agenzie che lo propongono, in proporzione. I social sono l'ultimo servizio della città per domanda.
-
-Rispetto a Bologna, che ha agenzie social altrettanto esperte e più diffuse, Firenze ha un'offerta più ridotta. I social fiorentini servono soprattutto moda e turismo, due settori in cui l'immagine è decisiva.
-
-Per la pelletteria i social sono il catalogo della moda, per gli alberghi il racconto della città, per gli studi tecnici una vetrina dei progetti. Gli alberghi sono il settore in cui i social fiorentini hanno più lavoro, con contenuti degli ospiti e collaborazioni con creator di viaggio.
+Firenze e Verona hanno la quota più bassa di agenzie che gestiscono social, circa il 70%. La clientela fiorentina è più orientata alle PMI (circa il 50% contro circa il 45%).
 
 ### I social e le imprese fiorentine
 
-**Pelletteria.** Instagram è il catalogo della moda. I contenuti mostrano lavorazioni, materiali, mani al lavoro, collezioni; per chi vende online si aggiungono negozio sui social e collaborazioni con creator del settore.
+**Pelletteria.** Instagram è la vetrina dei marchi propri: prodotti, lavorazioni, collaborazioni con creatori di contenuti. Per i terzisti LinkedIn serve a farsi conoscere dai committenti.
 
-**Alberghi e strutture ricettive.** I social di un albergo raccontano camere, colazioni, terrazze, ma soprattutto la città vista da lì. Si lavora con i contenuti degli ospiti, con le risposte ai messaggi, con le collaborazioni con creator di viaggio.
+**Alberghi.** I social mostrano l'esperienza: camere, colazioni, città vista dall'albergo. Contano le foto dei clienti e le risposte rapide ai messaggi di chi sta scegliendo dove dormire.
 
-**Studi di architettura e ingegneria.** Instagram e LinkedIn per mostrare progetti, cantieri, dettagli costruttivi. La qualità fotografica conta più della frequenza, e i contenuti di cantiere avvicinano il pubblico al lavoro dello studio.
+**Studi di architettura e ingegneria.** Instagram e LinkedIn per i progetti, con immagini di qualità e testi brevi che spieghino le scelte progettuali.
 
 ---
 
@@ -2888,33 +2850,31 @@ Rispetto a Roma, Napoli ha più agenzie creative orientate alle PMI (circa il 60
 
 ### I social a Napoli
 
-Una decina di ricerche al mese, come in altre quattro città: chi cerca un'agenzia social a Napoli è ancora poco. Il servizio è però tra i più diffusi, offerto da più di otto agenzie su dieci.
+A Napoli la keyword «agenzia social media napoli» ha su Google circa 10 ricerche al mese, troppo poche per leggerci una tendenza. Eppure 79 delle 95 agenzie napoletane della rilevazione gestiscono i social, circa l'85%: è uno dei servizi più diffusi in città.
 
-Più della metà delle agenzie che gestiscono i social è nata tra il 2000 e il 2010, quando a Napoli si sono diffuse le prime agenzie digitali.
-
+Le agenzie che lo offrono lavorano quasi solo con piccole e medie imprese: circa il 70% le indica come clientela principale e nessuna dichiara di lavorare soprattutto con grandi marchi. Più della metà, circa il 55%, è nata tra il 2000 e il 2010.
 
 ### La nostra lettura
 
-Agenzie che lavorano quasi solo per imprese piccole e che offrono i social insieme al sito: il servizio a Napoli segue il cliente dal primo progetto digitale alla comunicazione quotidiana.
+Poche ricerche e tante agenzie che offrono il servizio non sono una contraddizione. Quasi tutte le agenzie napoletane che gestiscono i social realizzano anche siti, e circa l'85% fa web marketing. La gestione dei social si vende dentro un pacchetto, e la domanda passa da ricerche più generiche: «agenzia comunicazione napoli» viene cercata in media 480 volte al mese, «web agency napoli» 390.
 
-A Napoli i social sono probabilmente il canale più usato dal commercio locale per comunicare con i clienti, spesso gestito direttamente dai titolari. Le agenzie intervengono quando l'attività cresce o quando serve una qualità costante. Il basso volume di ricerche suggerisce che molte imprese gestiscano ancora i social da sole.
+Lo indica anche il costo per clic. Quello di «web agency napoli», 5,50 euro, è il più alto delle dieci città per questa keyword. Competendo soprattutto su quella ricerca, è probabile che le agenzie napoletane vendano i social come servizio che segue il sito: è un'ipotesi coerente con l'offerta a pacchetto.
 
+C'è poi un limite del dato. Molti negozi e piccole imprese affidano i social a un freelance più che a un'agenzia, e chi cerca questa figura scrive «social media manager napoli», una keyword che non seguiamo. Una parte della domanda di gestione social sfugge quindi al conteggio.
 
 ### I confronti
 
-Napoli è prima tra le dieci città per peso di agenzie social che hanno come clienti principali le PMI, ed è terza per diffusione del servizio. In città i social sono l'ultimo servizio per domanda.
+Napoli ha, con Bari e Palermo, la quota più alta di agenzie social che lavorano soprattutto con piccole e medie imprese, circa il 70%, contro circa il 30% di Milano. Il mercato napoletano è anche tra i più giovani: circa il 10% delle agenzie social esisteva prima del 2000, contro circa il 40% di Bari e di Verona.
 
-Rispetto a Milano, dove solo tre agenzie social su dieci lavorano con piccole imprese, Napoli ha un mercato opposto. I social napoletani sono il primo strumento digitale delle piccole attività.
-
-Per il commercio i social sono il canale quotidiano, per la sartoria la vetrina internazionale, per la formazione il canale dei ragazzi. La sartoria rappresenta il caso in cui i social napoletani possono creare più valore, trasformando laboratori sconosciuti in marchi seguiti da appassionati di tutto il mondo.
+Il legame con il sito è il più stretto delle dieci città: quasi tutte le agenzie social napoletane realizzano anche siti, contro circa l'80% di Milano, dove i social sono più spesso un servizio specialistico.
 
 ### I social e le imprese napoletane
 
-**Commercio al dettaglio.** Sui social un negozio mostra novità, offerte, il proprio personale. A Napoli funzionano molto i contenuti con tono diretto e ironico, le dirette e le storie quotidiane. Il rischio è improvvisare: serve un minimo di calendario e di coerenza.
+**Commercio al dettaglio.** Per un negozio la gestione dei social è soprattutto lavoro quotidiano: storie con le novità, risposte rapide ai messaggi, WhatsApp Business per prenotazioni e ordini. Le sponsorizzazioni hanno senso su un raggio di pochi chilometri dal negozio, e un'agenzia seria le giudica sui contatti che portano, non sui like.
 
-**Abbigliamento e sartoria.** Instagram è la vetrina internazionale della sartoria: video di lavorazione, dettagli dei capi, clienti da tutto il mondo. I contenuti di qualità attirano appassionati e trasformano un laboratorio in un marchio conosciuto.
+**Abbigliamento e sartoria.** È il settore in cui il contenuto è il prodotto: foto e video del capo indossato, reel girati in laboratorio, catalogo collegato a Instagram e Facebook per vendere direttamente dai post. Per una sartoria il racconto del lavoro artigianale è l'argomento migliore contro i marchi di massa.
 
-**Scuole e formazione.** I social sono il canale dei ragazzi. Si raccontano la vita della scuola, i risultati, le testimonianze di ex studenti, e si risponde alle domande sulle iscrizioni.
+**Scuole e formazione.** Qui la gestione dei social si divide tra due pubblici: i ragazzi, che si raggiungono su TikTok e Instagram con video brevi girati a scuola, e i genitori, più presenti su Facebook e nei gruppi locali. Funzionano le testimonianze di ex studenti e i risultati concreti, come le ammissioni all'università o gli esiti dei concorsi.
 
 ---
 
@@ -3258,33 +3218,27 @@ Bari ha la quota più alta di agenzie creative orientate alle PMI, circa il 65%,
 
 ### I social a Bari
 
-Su Google quasi nessuno scrive "agenzia social Bari": il volume è troppo basso per essere rilevato. Ma otto agenzie baresi su dieci gestiscono profili per i clienti.
+A Bari la keyword «agenzia social media bari» non ha un volume di ricerca misurabile su Google. Delle 80 agenzie baresi della rilevazione, 64 gestiscono i social: circa l'80%.
 
-Molte hanno cominciato ben prima dei social: oltre il 40% era già in attività negli anni Novanta, una delle quote più alte tra le dieci città. Sono agenzie di comunicazione che hanno portato il loro mestiere su Instagram e Facebook.
-
+Circa il 70% lavora soprattutto con piccole e medie imprese. Circa il 40% delle agenzie esisteva già prima del 2000.
 
 ### La nostra lettura
 
-Le agenzie social baresi hanno una delle quote più alte d'Italia di agenzie nate prima del 2000, oltre il 40%, e lavorano per il 70% con imprese di dimensione contenuta. Le ricerche non sono misurabili.
+A Bari i social sono gestiti soprattutto da agenzie con una storia lunga, più che a Napoli e Palermo. Dopo il sito (circa il 90%), il servizio più abbinato è la grafica (circa l'85%).
 
-La lettura più probabile è che le agenzie di comunicazione storiche abbiano integrato i social nella propria offerta, senza lasciare spazio a specialisti nuovi. Per ristoranti e attività turistiche, i social sono il canale principale di contatto con i clienti, e affidarli a un'agenzia ha senso quando servono continuità e qualità delle immagini.
-
+Essendo agenzie nate come studi di grafica e comunicazione, è probabile che a Bari la gestione social sia un'estensione del lavoro grafico: contenuti visivi curati per clienti già seguiti per altri materiali. È un'ipotesi coerente con l'età e con l'offerta.
 
 ### I confronti
 
-Bari non raggiunge su Google una domanda misurabile per i social, ma è seconda in Italia per quota di agenzie social orientate alle imprese di piccola taglia, sette su dieci. Il servizio è offerto da otto agenzie su dieci.
-
-Rispetto a Palermo, che ha le agenzie social più giovani, Bari ha agenzie molto più esperte. Due città del sud con lo stesso tipo di clienti, ma con un'offerta formata in epoche diverse.
-
-Per il mobile i social sono riviste di arredamento, per l'alimentare racconto del territorio, per la ristorazione il primo luogo di scelta dei clienti. La ristorazione è il campo in cui i social baresi hanno più clienti e più impatto immediato sugli incassi.
+Bari ha, con Verona, la quota più alta di agenzie social nate prima del 2000, circa il 40%. Ha però una clientela molto diversa: circa il 70% di agenzie che lavorano soprattutto con PMI, contro circa il 45% a Verona.
 
 ### I social e le imprese baresi
 
-**Mobili e arredo.** Instagram e Pinterest sono le riviste di arredamento di oggi. Si pubblicano ambienti, dettagli, abbinamenti di tessuti, e si collabora con creator del mondo della casa. I social servono anche ai rivenditori, che ricevono contenuti pronti.
+**Mobili e arredo.** Instagram e Pinterest per mostrare i prodotti negli ambienti, contenuti per i rivenditori, collaborazioni con chi parla di arredamento sui social.
 
-**Industria alimentare.** Ricette, origine dei prodotti, persone della filiera. I social di un'azienda alimentare funzionano quando raccontano il territorio con autenticità, senza effetti speciali.
+**Industria alimentare e delle bevande.** Ricette, territorio, produzione: i social raccontano il prodotto e chi lo fa. Per chi esporta servono contenuti nelle lingue dei mercati principali.
 
-**Ristorazione.** Foto dei piatti, video in cucina, risposte ai commenti, promozione degli eventi. Per un ristorante i social sono spesso il primo luogo in cui un cliente decide se prenotare.
+**Software e servizi informatici.** LinkedIn per i clienti fuori regione, contenuti tecnici, presenza agli eventi del settore in Puglia e in Italia.
 
 ---
 
@@ -3622,33 +3576,27 @@ Palermo ha meno agenzie creative di Bari (circa il 30% contro circa il 45%) e un
 
 ### I social a Palermo
 
-Palermo non ha ancora una domanda online misurabile per la gestione dei social. Ha invece le agenzie social più giovani d'Italia: l'agenzia tipo ha circa dodici anni, e più di una su dieci ha aperto dopo il 2020.
+Nessuno, o quasi, cerca su Google la keyword «agenzia social media palermo». Ma 51 agenzie palermitane su 66 gestiscono profili social per i clienti, circa il 75%.
 
-È un segnale di vitalità: qui i social non sono un servizio aggiunto da agenzie storiche, ma il mestiere di partenza di molti nuovi studi.
-
+Circa il 70% lavora soprattutto con piccole e medie imprese. È il mercato social più giovane delle dieci città: età media di circa 12 anni.
 
 ### La nostra lettura
 
-Palermo ha le agenzie social più giovani d'Italia, con un'età mediana di circa dodici anni, e quasi sette su dieci lavorano con le PMI. Le ricerche non sono misurabili.
+A Palermo le agenzie social sono molto più giovani di quelle che offrono gli altri servizi in città: circa 12 anni di età media, contro circa 20 per la comunicazione.
 
-È probabile che i social, a Palermo, siano diventati il primo strumento digitale di molte attività, prima ancora del sito. Questo ha creato una domanda che nuovi studi, spesso fondati da giovani professionisti, hanno colto. Per la sanità privata e il trasporto marittimo, settori in cui i social servono anche all'assistenza, conviene verificare che l'agenzia sappia gestire richieste e reclami, non solo pubblicare contenuti.
-
+Essendo così giovani, è probabile che a Palermo molte agenzie social siano nate proprio con i social, come piccole strutture fondate da ex freelance che hanno allargato il lavoro ad altri servizi, a partire dal sito (circa il 95%). È un'ipotesi coerente con l'età e con l'offerta.
 
 ### I confronti
 
-Palermo non mostra ricerche sufficienti per i social, e la percentuale di agenzie che propongono il servizio è nella media. È terza per quota di agenzie social che si rivolgono per lo più alle PMI.
-
-Rispetto a Bari, che ha agenzie social molto esperte, Palermo ha le più giovani d'Italia. È il mercato in cui i social sono più spesso il mestiere di partenza di nuove agenzie.
-
-Per la sanità privata i social informano e indirizzano ai canali privati, per il trasporto marittimo danno informazioni in tempo reale, per il commercio mostrano novità e offerte. Il trasporto marittimo rappresenta il caso in cui la gestione dei social è più critica, perché nei giorni di maltempo può arrivare una grande quantità di richieste in poche ore.
+Palermo ha agenzie social molto più giovani di Bari (circa 12 anni contro circa 21) e una clientela simile, con circa il 70% che lavora soprattutto con PMI.
 
 ### I social e le imprese palermitane
 
-**Studi medici e sanità privata.** I social di un centro sanitario servono a informare e a farsi conoscere: consigli di prevenzione, presentazione dei medici, orari e novità. I contenuti vanno controllati dai professionisti, e le domande dei pazienti vanno spostate su canali privati.
+**Studi medici e sanità privata.** Contenuti informativi su prevenzione e prestazioni, presentazione dei medici, risposte ai messaggi dei pazienti. Il tono deve essere professionale e rassicurante.
 
-**Trasporto marittimo.** Informazioni in tempo reale su partenze, ritardi e condizioni del mare, insieme a contenuti sulle destinazioni. I social sono anche il canale in cui arrivano lamentele e richieste, da gestire con rapidità.
+**Commercio al dettaglio.** Instagram e TikTok per farsi notare in città e dai turisti, con contenuti sui prodotti e sul quartiere.
 
-**Commercio al dettaglio.** Novità, offerte, dietro le quinte del negozio. I contenuti girati con il telefono, se ben pensati, funzionano quanto quelli prodotti da un professionista.
+**Costruzione di edifici.** Avanzamento dei cantieri, lavori completati, prima e dopo delle ristrutturazioni: contenuti che funzionano bene anche per chi non sta cercando casa.
 
 ---
 
