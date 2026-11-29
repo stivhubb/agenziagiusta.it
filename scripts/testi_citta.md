@@ -286,35 +286,31 @@ I grandi marchi sono clienti principali per circa il 20% delle agenzie social mi
 
 ## Milano · Ufficio stampa e PR
 
-### Le pubbliche relazioni a Milano
+### Ufficio stampa e PR a Milano
 
-Le ricerche di un ufficio stampa a Milano sono circa 170 al mese, il volume più alto d'Italia, con il picco a gennaio. L'Istat conta in provincia circa 2.150 unità locali di pubbliche relazioni e comunicazione, quasi un quarto di quelle italiane: il peso del settore è tre volte quello che Milano ha sul totale delle imprese. Le strutture hanno in media più di due addetti, contro l'1,5 nazionale.
+A Milano le ricerche si dividono tra due parole: la keyword «agenzia pr milano» ha su Google in media 170 ricerche al mese, «ufficio stampa milano» 140. Delle 133 agenzie milanesi della rilevazione, 34 offrono ufficio stampa e relazioni pubbliche: circa il 25%.
 
-Le agenzie di PR della rilevazione lavorano spesso con grandi aziende, e circa un terzo di quelle che dichiarano la nascita è attivo da prima del 2000.
-
+Circa il 30% di queste agenzie lavora soprattutto con grandi marchi, solo circa il 10% soprattutto con piccole e medie imprese.
 
 ### La nostra lettura
 
-Le relazioni pubbliche a Milano pesano tre volte quanto ci si aspetterebbe dalle dimensioni della provincia. La ragione più probabile è la presenza delle redazioni: quotidiani economici, riviste di moda, design e finanza hanno qui le loro sedi, e chi lavora con i giornalisti ha bisogno di essere vicino a loro.
+Le due ricerche hanno volumi simili ma prezzi lontanissimi. Un clic su «agenzia pr milano» costa in media 9,01 euro, il valore più alto di tutte le ricerche di agenzie che seguiamo nelle dieci città; su «ufficio stampa milano» 3,34.
 
-Un dettaglio della rilevazione è curioso: solo un quarto delle agenzie milanesi offre PR, ma quasi tutte quelle che lo fanno gestiscono anche i social. L'ufficio stampa si è trasformato in un lavoro di relazioni su più canali, che comprende giornalisti, creator e community online. Un terzo delle agenzie lavora soprattutto per grandi marchi, coerente con un mestiere che dà il meglio quando c'è una notizia da raccontare e un'azienda abbastanza nota da interessare i media.
+Usando chi cerca «PR» la parola inglese del mestiere, è probabile che si tratti più spesso di aziende strutturate, con budget di relazioni pubbliche e attività su più paesi, mentre «ufficio stampa» è la ricerca di chi vuole uscire sui giornali. È un'ipotesi coerente con la differenza di prezzo e con la clientela milanese, molto orientata ai grandi marchi.
 
+Quasi tutte queste agenzie gestiscono anche i social (circa il 95%): le relazioni con la stampa oggi si fanno insieme a quelle con chi crea contenuti online.
 
 ### I confronti
 
-Milano ha la domanda per agenzia più alta d'Italia per l'ufficio stampa, cinque ricerche al mese, e la quota più alta di agenzie che offrono il servizio, una su quattro. Solo Roma ha abbastanza dati per un confronto sui clienti, e Milano ha una quota di piccole imprese simile.
+Milano e Roma sono le uniche città in cui l'ufficio stampa ha una clientela misurabile e orientata ai grandi marchi: circa il 30% a Milano, circa il 25% a Roma. Nelle altre città le agenzie con clienti indicati sono troppo poche per una percentuale.
 
-Tra i servizi milanesi le PR sono tra le meno offerte, undicesime su dodici, ma a metà classifica per domanda. È uno dei pochi casi in cui la domanda per agenzia è alta in un servizio poco diffuso: un mercato in cui chi offre PR con competenza ha spazio.
+### Ufficio stampa e imprese milanesi
 
-La finanza è il settore milanese che ha più bisogno di relazioni con i media, per i rapporti con mercati e investitori. Il design le usa per le pubblicazioni e i premi, il software per lanci e finanziamenti. Per tutti e tre la vicinanza alle redazioni milanesi è un vantaggio che altrove non c'è.
+**Finanza e assicurazioni.** L'ufficio stampa del settore lavora con la stampa economica e finanziaria: risultati, operazioni, nomine, commenti sui mercati dei responsabili interni. Serve preparazione per le situazioni delicate, quando un caso arriva sui giornali.
 
-### L'ufficio stampa e le imprese milanesi
+**Software e servizi digitali.** Si lavora con la stampa tecnologica e di settore: lanci di prodotto, finanziamenti ricevuti, ricerche e dati da proporre ai giornalisti. Un dato originale vale più di un comunicato sul prodotto.
 
-**Finanza e assicurazioni.** Qui le relazioni con i media sono anche relazioni con i mercati. L'ufficio stampa gestisce comunicati sui risultati, rapporti con la stampa economica, eventi per gli analisti, e prepara i dirigenti alle interviste. In caso di crisi i tempi di risposta si misurano in ore.
-
-**Software e servizi digitali.** Le notizie del settore corrono veloci: lanci di prodotto, finanziamenti, acquisizioni. Le PR costruiscono i rapporti con le testate tecnologiche e con gli opinionisti del settore, e posizionano i fondatori come esperti riconosciuti.
-
-**Design e servizi professionali.** Per uno studio di design una pubblicazione su una rivista internazionale vale più di qualunque pubblicità. L'ufficio stampa prepara cartelle con immagini di qualità, segue le candidature ai premi e organizza le visite della stampa durante la settimana del design.
+**Design, fotografia e altri servizi professionali.** L'ufficio stampa per gli studi di design ruota attorno alla Design Week e alle riviste di settore italiane e internazionali, con anteprime, visite in studio e materiali fotografici pronti per la pubblicazione.
 
 ---
 
@@ -662,33 +658,29 @@ Rispetto a Milano, Torino ha più agenzie social orientate alle PMI (circa il 50
 
 ## Torino · Ufficio stampa e PR
 
-### Le PR a Torino
+### Ufficio stampa e PR a Torino
 
-Un ufficio stampa a Torino si cerca circa 50 volte al mese, terza città in Italia, con il picco in ottobre, quando ripartono fiere ed eventi. L'Istat conta in provincia circa 410 unità locali di pubbliche relazioni e comunicazione, con poco più di un addetto e mezzo ciascuna: un mercato di piccoli studi e professionisti.
+A Torino la keyword «ufficio stampa torino» ha su Google in media 50 ricerche al mese; «agenzia pr torino» non ha un volume misurabile. Delle 114 agenzie torinesi della rilevazione, 18 offrono ufficio stampa e relazioni pubbliche: circa il 15%.
 
+Le agenzie con clienti indicati sono dodici: troppo poche per una percentuale affidabile.
 
 ### La nostra lettura
 
-Torino è terza per ricerche di un ufficio stampa, ma solo un'agenzia su sei offre il servizio. Le sedi di PR censite dall'Istat sono in linea con la media italiana. L'ipotesi è che il lavoro di ufficio stampa sia svolto soprattutto da professionisti indipendenti, spesso ex giornalisti, che non compaiono tra le agenzie della rilevazione.
+A Torino l'ufficio stampa si cerca con la parola italiana, e costa poco: 1,36 euro per clic stimati. Tutte le agenzie che lo offrono gestiscono anche i social, e circa il 90% fa grafica.
 
-Un dettaglio della rilevazione è netto: tutte le agenzie che offrono PR gestiscono anche i social. A Torino l'ufficio stampa sembra essersi trasformato in un servizio di relazioni digitali più che di rapporto con le redazioni. Il picco di ottobre coincide con l'avvio della stagione di fiere ed eventi, quando le aziende hanno notizie da comunicare.
-
+Offrendolo sempre insieme ai social, è probabile che le agenzie torinesi propongano l'ufficio stampa come parte di un lavoro di comunicazione più ampio, per clienti che vogliono visibilità su giornali e social insieme. È un'ipotesi coerente con l'offerta.
 
 ### I confronti
 
-Torino è terza per ricerche di un addetto stampa e quarta per domanda in rapporto alle agenzie, quasi tre richieste al mese ciascuna. Il servizio è raro nell'offerta torinese: lo propone una agenzia su sei, e tra i dodici servizi della città è penultimo per diffusione.
+Torino ha meno agenzie che offrono ufficio stampa di Milano e Bologna (circa il 15% contro circa il 25%), e ricerche molto più basse di Milano.
 
-Il confronto con Milano mostra la distanza dalle redazioni: a Milano le sedi di PR pesano tre volte la media, a Torino sono in linea. L'ufficio stampa torinese lavora soprattutto con la stampa locale, di settore ed economica, meno con le grandi testate nazionali.
+### Ufficio stampa e imprese torinesi
 
-L'automotive è il settore in cui le PR torinesi hanno più lavoro, perché la filiera è spesso al centro dell'attenzione dei media. L'aerospazio usa le relazioni soprattutto con istituzioni e mondo della ricerca, l'edilizia per i cantieri importanti in città. Tre interlocutori diversi: media economici, istituzioni, comunità locale.
+**Automotive.** Si lavora con la stampa di settore e con quella economica, su innovazione, investimenti e cambiamenti degli stabilimenti. Nei momenti di crisi industriale serve un ufficio stampa capace di gestire domande difficili.
 
-### L'ufficio stampa e le imprese torinesi
+**Prodotti in metallo.** L'ufficio stampa porta le imprese sulle riviste tecniche: nuovi macchinari, commesse importanti, certificazioni. Per un'impresa poco conosciuta, un articolo di settore vale molto.
 
-**Automotive.** Le notizie del settore riguardano investimenti, stabilimenti, nuove commesse, transizione all'elettrico. L'ufficio stampa di un fornitore costruisce rapporti con la stampa economica e di settore, e prepara l'azienda a rispondere quando il tema diventa caldo, come nelle crisi della filiera.
-
-**Aerospazio e ferroviario.** Qui le PR lavorano con le istituzioni oltre che con i media: università, centri di ricerca, enti pubblici. Contano i comunicati sulle commesse, la presenza ai convegni, la divulgazione dei progetti verso il grande pubblico.
-
-**Imprese edili specializzate.** Per un'impresa locale l'ufficio stampa è utile in momenti precisi: un cantiere importante in città, un intervento di restauro, un premio. Un articolo sul giornale locale vale come referenza da mostrare ai clienti.
+**Software e servizi informatici.** Stampa tecnologica e locale, con storie di crescita, nuovi clienti e progetti con le istituzioni della città.
 
 ---
 
@@ -1034,35 +1026,29 @@ Il divario d'età con Torino è di quasi dieci anni: a Bologna le agenzie social
 
 ## Bologna · Ufficio stampa e PR
 
-### PR a Bologna: domanda e struttura del settore
+### Ufficio stampa e PR a Bologna
 
-A Bologna un ufficio stampa si cerca circa 40 volte al mese. È una delle poche ricerche con il picco in autunno, a ottobre, quando ripartono fiere, convegni e presentazioni, e il minimo a giugno.
+A Bologna la keyword «ufficio stampa bologna» ha su Google in media 40 ricerche al mese. Delle 85 agenzie bolognesi della rilevazione, 21 offrono ufficio stampa e relazioni pubbliche: circa il 25%, la stessa quota di Milano.
 
-L'Istat conta in provincia 242 unità locali di pubbliche relazioni e comunicazione, il 2,6% del totale italiano: un peso superiore di circa un terzo a quello che Bologna ha sul totale delle imprese. Sono quasi tutte strutture di una sola persona, con poco più di un addetto per sede, meno della media nazionale. Il mestiere qui è soprattutto quello del professionista indipendente, che segue pochi clienti con un rapporto diretto con le redazioni.
-
+Le agenzie con clienti indicati sono dodici: troppo poche per una percentuale affidabile.
 
 ### La nostra lettura
 
-Le sedi di relazioni pubbliche a Bologna sono un terzo in più della media, ma quasi tutte di una sola persona. Il mestiere è svolto soprattutto da professionisti indipendenti. Un'ipotesi è il legame con la città universitaria e fieristica: convegni, eventi, fiere internazionali generano una domanda di uffici stampa temporanei, legati a un evento, che i freelance gestiscono con flessibilità.
+Bologna ha una quota di agenzie con ufficio stampa alta per una città di queste dimensioni, ma una ricerca poco costosa: 1,30 euro per clic stimati.
 
-Il picco delle ricerche in ottobre e il minimo a giugno coincidono con il calendario degli eventi. Le agenzie che offrono PR gestiscono quasi sempre anche i social, a conferma di un mestiere che si è allargato dalle redazioni ai canali digitali.
-
+Avendo in città fiere internazionali, un'università con grande visibilità e un sistema di stampa locale solido, è probabile che a Bologna le relazioni con i giornalisti siano una parte normale del lavoro di molte agenzie di comunicazione. È un'ipotesi coerente con la quota di agenzie che offrono il servizio.
 
 ### I confronti
 
-Bologna è seconda in Italia per proporzione di agenzie che hanno in listino ufficio stampa, una su quattro, ma la domanda per agenzia è bassa, settima tra le città. Il servizio è offerto, ma poco cercato online.
+Con circa il 25% di agenzie che offrono ufficio stampa, Bologna è alla pari con Milano e davanti a Roma (circa il 20%).
 
-Rispetto a Milano e Roma, che hanno molte sedi di PR legate alle redazioni nazionali, Bologna ha soprattutto professionisti indipendenti, legati alla città fieristica e universitaria. Il calendario degli eventi, con il picco autunnale, governa la domanda.
+### Ufficio stampa e imprese bolognesi
 
-Per la chimica e farmaceutica l'ufficio stampa è soprattutto gestione della reputazione e comunicazione scientifica. Per i macchinari serve a trasformare innovazioni in notizie per la stampa tecnica, per l'elettronica a valorizzare brevetti e investimenti. Il settore farmaceutico è quello in cui l'ufficio stampa ha il ruolo più delicato.
+**Macchinari e packaging.** Le imprese del distretto lavorano con la stampa tecnica internazionale e con quella economica, soprattutto in occasione delle grandi fiere e delle operazioni societarie.
 
-### L'ufficio stampa e le imprese bolognesi
+**Software e servizi informatici.** Stampa tecnologica e locale, con notizie sulla crescita, su progetti con l'università e con i centri di ricerca della città.
 
-**Macchinari e packaging.** La stampa di riferimento è quella tecnica, italiana ed estera. L'ufficio stampa trasforma un nuovo macchinario in una notizia: dati di prestazione, un caso di cliente, un'intervista al responsabile tecnico, uscite programmate prima delle fiere, quando le redazioni preparano i numeri speciali.
-
-**Elettronica e apparecchiature elettriche.** Le notizie nascono da brevetti, certificazioni, investimenti in nuovi stabilimenti. Le relazioni pubbliche lavorano anche con il territorio: università, istituzioni, associazioni di categoria, perché queste aziende competono per gli stessi ingegneri.
-
-**Chimica e farmaceutica.** Qui l'ufficio stampa gestisce soprattutto la reputazione: comunicazione scientifica verificata, rapporti con la stampa medica, procedure pronte per i momenti di crisi, come un ritiro di prodotto o una contestazione ambientale.
+**Logistica.** L'ufficio stampa di un operatore logistico lavora su investimenti, nuovi magazzini, sostenibilità, e gestisce i rapporti con la stampa locale quando un progetto incontra resistenze sul territorio.
 
 ---
 
@@ -1404,33 +1390,29 @@ Padova ha più agenzie che gestiscono social di Verona (circa l'85% contro circa
 
 ## Padova · Ufficio stampa e PR
 
-### Le PR a Padova
+### Ufficio stampa e PR a Padova
 
-Le ricerche di un ufficio stampa a Padova sono rare, una decina al mese, come a Bari e Palermo. L'Istat registra in provincia circa 160 sedi di pubbliche relazioni e comunicazione, con poco più di un addetto ciascuna: professionisti singoli più che agenzie strutturate.
+A Padova la keyword «ufficio stampa padova» ha su Google circa 10 ricerche al mese, con il picco a maggio. Delle 84 agenzie padovane della rilevazione, 14 offrono ufficio stampa e relazioni pubbliche: circa il 15%.
 
+Undici indicano i propri clienti: abbastanza per farsi un'idea, non per una percentuale.
 
 ### La nostra lettura
 
-Poche ricerche, poche agenzie che offrono il servizio e quasi sempre insieme a grafica e social: l'ufficio stampa è un mestiere marginale nell'offerta delle agenzie padovane, più un complemento che una specializzazione. Chi ne ha bisogno davvero, per esempio in occasione di un investimento importante, si rivolge probabilmente a giornalisti freelance o a professionisti di altre città.
+A Padova l'ufficio stampa si cerca pochissimo, ma il costo per clic è alto: 3,22 euro stimati. Su una ricerca così rara bastano poche agenzie per far salire il prezzo.
 
-Un'ipotesi è che le imprese del territorio, abituate a lavorare con discrezione per altre aziende, sentano poco il bisogno di apparire sui media. Eppure le notizie non mancano, dagli investimenti alle certificazioni, e l'ufficio stampa può costruire una reputazione utile anche nei rapporti con banche, clienti e candidati.
-
+Le agenzie padovane che offrono ufficio stampa fanno quasi tutte anche grafica e social (circa il 95% ciascuno). Lavorando con imprese medie, è probabile che l'ufficio stampa venga proposto soprattutto per occasioni precise, come un anniversario, un'inaugurazione o una fiera, più che come attività continua. È un'ipotesi coerente con un mercato di imprese che comunicano poco con i giornali.
 
 ### I confronti
 
-Nessuna città ha meno ricerche di Padova per un ufficio stampa, in rapporto alle agenzie che lo offrono. L'offerta, una agenzia padovana su sei, è invece normale. Tra i servizi della città le relazioni con i media restano un mestiere di nicchia.
+Con circa il 15% di agenzie che lo offrono, Padova è vicina a Torino; ma un clic su «ufficio stampa padova» costa più del doppio di uno su «ufficio stampa torino».
 
-Rispetto a Bologna, che ha più offerta e più domanda, Padova ha un mercato delle PR molto piccolo. Le sedi di relazioni pubbliche censite dall'Istat sono in linea con la media, ma con professionisti singoli.
+### Ufficio stampa e imprese padovane
 
-Per la meccanica l'ufficio stampa trasforma investimenti e assunzioni in notizie, per la plastica gestisce i temi ambientali, per l'ingrosso cura i rapporti con il territorio. La gomma e plastica è il campo in cui le relazioni con i media possono fare la differenza più grande, perché il dibattito pubblico sulla plastica coinvolge direttamente le aziende.
+**Prodotti in metallo.** Articoli sulle riviste tecniche e sulla stampa economica locale, legati a investimenti, nuove linee produttive, passaggi generazionali.
 
-### L'ufficio stampa e le imprese padovane
+**Gomma e plastica.** Il tema ambientale porta domande dei giornalisti: l'ufficio stampa prepara l'impresa a rispondere con dati e a proporre storie di innovazione nei materiali.
 
-**Prodotti in metallo.** Le notizie di una media impresa meccanica sono più numerose di quanto si pensi: investimenti in nuovi macchinari, assunzioni, certificazioni, anniversari. L'ufficio stampa le porta alla stampa locale ed economica e alle riviste tecniche, costruendo nel tempo un archivio di articoli che rafforza la reputazione.
-
-**Gomma e plastica.** Il tema ambientale rende le relazioni con i media delicate. L'ufficio stampa prepara dati verificati su riciclo ed emissioni, risponde alle domande dei giornalisti e gestisce i rapporti con associazioni e istituzioni.
-
-**Commercio all'ingrosso.** Per un grossista le PR riguardano soprattutto il territorio e la filiera: eventi con i clienti, inaugurazioni di nuovi magazzini, collaborazioni con le associazioni di categoria.
+**Commercio all'ingrosso.** Stampa di categoria per farsi conoscere dai rivenditori, e stampa locale per inaugurazioni, nuovi magazzini, iniziative sul territorio.
 
 ---
 
@@ -1772,33 +1754,29 @@ Verona e Bari hanno le agenzie social più anziane, con circa il 40% nate prima 
 
 ## Verona · Ufficio stampa e PR
 
-### Le PR a Verona
+### Ufficio stampa e PR a Verona
 
-Una ventina di ricerche al mese, quante a Firenze, con il massimo in novembre: la domanda di un ufficio stampa a Verona è contenuta. L'Istat conta in provincia circa 150 sedi di pubbliche relazioni e comunicazione, con poco più di un addetto ciascuna.
+A Verona la keyword «ufficio stampa verona» ha su Google circa 20 ricerche al mese. Delle 86 agenzie veronesi della rilevazione, solo 10 offrono ufficio stampa e relazioni pubbliche: circa il 10%, una delle quote più basse delle dieci città.
 
+Solo quattro dichiarano i propri clienti, e con quattro casi non si fanno statistiche.
 
 ### La nostra lettura
 
-Solo un'agenzia veronese su otto offre ufficio stampa, e le sedi di PR censite dall'Istat sono poco sotto la media. Le ricerche sono poche e concentrate in novembre. È probabile che la domanda sia legata a eventi precisi: fiere, lanci di prodotto, anniversari aziendali.
+A Verona il costo per clic di «ufficio stampa verona» è praticamente nullo: 0,05 euro stimati. Nessuna agenzia compra annunci su questa ricerca.
 
-In una città con fiere internazionali di grande richiamo, l'ufficio stampa dovrebbe avere molto lavoro. Un'ipotesi è che una parte di questa domanda sia assorbita dagli uffici stampa degli enti fieristici e da agenzie esterne alla città, specializzate nei singoli settori.
-
+Avendo la città grandi fiere internazionali, con uffici stampa propri che lavorano con i giornalisti di settore, è probabile che una parte delle imprese veronesi faccia ufficio stampa direttamente in occasione delle fiere, senza un'agenzia. È un'ipotesi coerente con la quota molto bassa di agenzie che offrono il servizio.
 
 ### I confronti
 
-A Verona l'ufficio stampa è il servizio meno offerto: lo propone una sola agenzia su otto. La domanda per agenzia è invece nella media delle dieci città.
+A Milano e Bologna offre ufficio stampa circa il 25% delle agenzie; a Verona meno della metà, circa il 10%.
 
-Rispetto a Torino, che ha più ricerche e più offerta, Verona ha un mercato delle PR molto piccolo, nonostante le grandi fiere della città. Il picco di novembre lega anche le PR al calendario alimentare.
+### Ufficio stampa e imprese veronesi
 
-Per l'alimentare l'ufficio stampa lavora con giornalisti gastronomici e fiere, per la logistica con stampa economica e istituzioni, per il marmo con riviste di architettura. Il marmo è il campo in cui le PR possono avere l'impatto più forte, perché una pubblicazione su una rivista internazionale porta contatti da progettisti di tutto il mondo.
+**Logistica.** Stampa di settore e locale per nuovi poli e investimenti, con attenzione alle reazioni del territorio.
 
-### L'ufficio stampa e le imprese veronesi
+**Industria alimentare e delle bevande.** È il settore veronese che lavora di più con la stampa: giornalisti del vino e dell'alimentare, guide, degustazioni riservate, visite in azienda durante le fiere.
 
-**Logistica.** Le PR di un operatore logistico parlano di investimenti, nuovi magazzini, sostenibilità dei trasporti. Interlocutori sono la stampa economica e di settore, ma anche le istituzioni locali, perché i grandi poli logistici incidono sul territorio.
-
-**Industria alimentare.** Comunicati sui prodotti, partecipazione alle fiere del settore, rapporti con giornalisti gastronomici e blogger. In caso di problemi di qualità, l'ufficio stampa gestisce la comunicazione con tempi rapidi e informazioni verificate.
-
-**Marmo e pietra.** Riviste di architettura e design italiane ed estere: l'ufficio stampa propone i progetti realizzati con i materiali dell'azienda, organizza visite in cava e in laboratorio per la stampa specializzata.
+**Macchinari.** Stampa tecnica internazionale, comunicati in più lingue e incontri con i giornalisti durante le fiere di settore.
 
 ---
 
@@ -2146,35 +2124,31 @@ Roma ha più agenzie social di Milano (circa il 90% contro circa l'80%) e più o
 
 ## Roma · Ufficio stampa e PR
 
-### Le PR a Roma
+### Ufficio stampa e PR a Roma
 
-Le ricerche di un ufficio stampa a Roma sono circa 110 al mese, seconde dopo Milano, con il massimo in ottobre. L'Istat conta in provincia circa 1.300 sedi di pubbliche relazioni e comunicazione, il 14% del totale italiano e quasi il doppio di quanto la provincia peserebbe in proporzione.
+A Roma la keyword «ufficio stampa roma» ha su Google in media 110 ricerche al mese, «agenzia pr roma» 30. Delle 117 agenzie romane della rilevazione, 26 offrono ufficio stampa e relazioni pubbliche: circa il 20%.
 
-Con web marketing e video, le PR sono il servizio romano con le agenzie di più lunga esperienza: età mediana di circa vent'anni, con due su tre nate tra il 2000 e il 2010.
-
+Circa il 25% lavora soprattutto con grandi marchi. Circa il 65% di queste agenzie è nato tra il 2000 e il 2010.
 
 ### La nostra lettura
 
-Il peso delle relazioni pubbliche a Roma ha una spiegazione evidente: istituzioni, ministeri, autorità, partiti, associazioni e redazioni nazionali hanno sede qui, e le relazioni pubbliche sono anche relazioni istituzionali.
+A Roma la parola più cercata è «ufficio stampa», al contrario di Milano, dove prevale «agenzia pr». E anche il prezzo è diverso: 2,67 euro per clic stimati su «ufficio stampa roma», 1,66 su «agenzia pr roma».
 
-Più di un quarto delle agenzie che offrono PR lavora soprattutto con grandi marchi, una quota alta rispetto agli altri servizi della città. È probabile che grandi aziende e associazioni di categoria si affidino ad agenzie romane per seguire i rapporti con le istituzioni, mentre la comunicazione commerciale resta a Milano.
+Essendo Roma la città della politica, delle istituzioni e della televisione, è probabile che qui l'ufficio stampa sia legato più che altrove al rapporto con i giornalisti dei grandi media nazionali e alla comunicazione istituzionale. È un'ipotesi coerente con la quota di agenzie che lavorano per grandi clienti, seconda solo a Milano.
 
+Quasi tutte queste agenzie gestiscono anche i social (circa il 95%) e realizzano siti (circa il 90%).
 
 ### I confronti
 
-Roma è seconda in Italia per domanda di ufficio stampa per agenzia, dopo Milano, e terza per numero di agenzie che lo propongono, in proporzione. Solo Milano e Roma hanno abbastanza dati sui clienti, e a Roma un terzo delle agenzie lavora con piccole imprese.
+Rispetto a Milano, Roma ha meno ricerche per «PR» e più per «ufficio stampa», e un mercato più giovane: circa il 10% delle agenzie esisteva prima del 2000.
 
-Rispetto a Milano, le PR romane sono più legate alle istituzioni che ai media economici. Le sedi di relazioni pubbliche pesano quasi il doppio della media, un dato secondo solo a Milano.
+### Ufficio stampa e imprese romane
 
-Per il cinema l'ufficio stampa è un mestiere specifico, legato a festival e uscite, per le telecomunicazioni si intreccia con la regolamentazione, per gli studi professionali è uno dei pochi strumenti di promozione compatibili con la deontologia. Gli studi professionali sono il settore in cui l'ufficio stampa ha il rapporto costi-benefici più favorevole.
+**Software e servizi informatici.** Stampa tecnologica e testate sull'innovazione nella pubblica amministrazione, con notizie su progetti, gare vinte e collaborazioni, nei limiti di quanto i committenti permettono di raccontare.
 
-### L'ufficio stampa e le imprese romane
+**Servizi di supporto alle imprese.** Per gli organizzatori di eventi l'ufficio stampa porta giornalisti e copertura: accrediti, comunicati, interviste con i relatori.
 
-**Cinema e audiovisivo.** L'ufficio stampa cinematografico è un mestiere a sé: accrediti ai festival, interviste con il cast, proiezioni per la critica, gestione delle uscite sui media. I tempi sono dettati dal calendario dei festival e delle uscite.
-
-**Telecomunicazioni.** Relazioni istituzionali e con i media si intrecciano: regolamentazione, investimenti sulla rete, tariffe. A Roma hanno sede le autorità e i ministeri, e le PR seguono da vicino i passaggi normativi.
-
-**Studi legali e commercialisti.** Le relazioni con i media posizionano i professionisti come esperti: commenti su sentenze e riforme, articoli sulle riviste giuridiche ed economiche, partecipazione a convegni. È uno dei pochi strumenti di promozione pienamente compatibili con la deontologia.
+**Studi legali e commercialisti.** Articoli e commenti degli esperti dello studio sulla stampa economica e giuridica, interviste su novità normative, presenza nelle classifiche e nelle guide di settore.
 
 ---
 
@@ -2510,33 +2484,29 @@ Firenze e Verona hanno la quota più bassa di agenzie che gestiscono social, cir
 
 ## Firenze · Ufficio stampa e PR
 
-### Le PR a Firenze
+### Ufficio stampa e PR a Firenze
 
-Una ventina di ricerche al mese, quante a Verona, con un picco a dicembre: la domanda di un ufficio stampa a Firenze è piccola. Ma le sedi di pubbliche relazioni e comunicazione registrate dall'Istat in provincia sono circa 230, con un peso superiore alla media nazionale, quasi tutte di una sola persona.
+A Firenze la keyword «ufficio stampa firenze» ha su Google circa 20 ricerche al mese. Delle 86 agenzie fiorentine della rilevazione, solo 7 offrono ufficio stampa e relazioni pubbliche: circa il 10%.
 
+Sulla clientela i casi sono sei, troppo pochi per qualunque percentuale.
 
 ### La nostra lettura
 
-Poche agenzie che offrono ufficio stampa, ma più sedi di relazioni pubbliche della media: le due cose si spiegano. Il lavoro è svolto da professionisti singoli, che probabilmente seguono moda, cultura e turismo in modo specializzato, più che da agenzie di comunicazione che lo includono nel listino.
+Poche agenzie, poche ricerche, ma un costo per clic alto: 4,51 euro stimati, il più alto delle dieci città per «ufficio stampa», più che a Milano (3,34).
 
-Le poche agenzie che offrono il servizio gestiscono tutte anche siti e social. Il picco di dicembre è insolito e potrebbe riflettere la preparazione delle presentazioni di gennaio, quando la moda uomo e i saloni dell'artigianato richiamano in città giornalisti da tutto il mondo.
-
+Essendo Firenze una città dove moda, arte e turismo vivono di visibilità sulla stampa, è probabile che l'ufficio stampa sia affidato spesso a professionisti singoli o a strutture specializzate che non compaiono tra le agenzie di comunicazione. È un'ipotesi, coerente con la quota bassa di agenzie e con il prezzo alto degli annunci.
 
 ### I confronti
 
-Il servizio è cercato più di quanto le agenzie lo offrano: Firenze è terza per domanda in rapporto all'offerta, pur avendo la quota più bassa d'Italia di agenzie che propongono PR. È il caso più evidente di uno spazio lasciato ai freelance.
+Verona ha la stessa quota di agenzie con ufficio stampa, circa il 10%, ma lì gli annunci non costano quasi niente; a Firenze superano i 4 euro.
 
-Rispetto a Milano, dove le PR sono offerte da un'agenzia su quattro, Firenze lascia il servizio ai professionisti indipendenti, probabilmente specializzati in moda, cultura e turismo.
+### Ufficio stampa e imprese fiorentine
 
-Per la pelletteria l'ufficio stampa lavora durante le settimane della moda, per gli alberghi con giornalisti di viaggio, per gli studi tecnici con riviste di architettura. La pelletteria è il comparto in cui le PR hanno le occasioni più concentrate, perché le presentazioni di gennaio e giugno portano in città la stampa internazionale.
+**Pelletteria.** Per i marchi propri l'ufficio stampa lavora con le riviste di moda, in occasione delle fiere e delle presentazioni delle collezioni, con prodotti in prestito per i servizi fotografici.
 
-### L'ufficio stampa e le imprese fiorentine
+**Alberghi.** Inviti a giornalisti di viaggio, aperture e ristrutturazioni comunicate alla stampa specializzata, presenza nelle guide.
 
-**Pelletteria.** Durante le settimane della moda la città si riempie di giornalisti e buyer. L'ufficio stampa organizza presentazioni, visite ai laboratori, incontri con la stampa specializzata, e propone storie di artigianato che le redazioni cercano.
-
-**Alberghi e strutture ricettive.** Le PR alberghiere lavorano con giornalisti di viaggio, guide, creator: inviti, esperienze in città, comunicati su ristrutturazioni e aperture. Un articolo su una rivista di viaggio straniera può valere una stagione.
-
-**Studi di architettura e ingegneria.** Pubblicazioni su riviste e portali di architettura, candidature ai premi, partecipazione a mostre e conferenze. L'ufficio stampa prepara schede di progetto con testi e immagini nei formati che le redazioni richiedono.
+**Studi di architettura e ingegneria.** Pubblicazione dei progetti sulle riviste di architettura, materiali fotografici di qualità, comunicazione dei concorsi vinti.
 
 ---
 
@@ -2880,33 +2850,29 @@ Il legame con il sito è il più stretto delle dieci città: quasi tutte le agen
 
 ## Napoli · Ufficio stampa e PR
 
-### Le PR a Napoli
+### Ufficio stampa e PR a Napoli
 
-Le ricerche di un ufficio stampa a Napoli sono circa 30 al mese, quinte in Italia, con il massimo in gennaio. Le sedi di pubbliche relazioni e comunicazione registrate dall'Istat sono circa 260, con poco più di un addetto ciascuna; in proporzione alle imprese della provincia sono meno della media nazionale.
+A Napoli la keyword «ufficio stampa napoli» ha su Google circa 30 ricerche al mese. Delle 95 agenzie napoletane della rilevazione, 14 offrono ufficio stampa e relazioni pubbliche: circa il 15%.
 
+Solo sei di queste indicano con che clienti lavorano: non bastano per una percentuale.
 
 ### La nostra lettura
 
-Le sedi di relazioni pubbliche a Napoli sono meno della media, e solo un'agenzia su sei offre ufficio stampa. Tutte quelle che lo fanno gestiscono anche siti e social. Il mestiere sembra quindi marginale nell'offerta locale.
+A Napoli tutte le agenzie che offrono ufficio stampa realizzano anche siti e gestiscono i social. Il servizio fa parte di un'offerta completa, non è un mestiere separato.
 
-Un'ipotesi è che la stampa locale e regionale, punto di riferimento per l'ufficio stampa di piccole imprese, abbia perso spazio negli anni, riducendo la domanda. Per la sartoria e la moda, invece, le relazioni con la stampa internazionale restano importanti, ma richiedono contatti e competenze che pochi professionisti locali hanno.
-
+Lavorando con piccole imprese, è probabile che l'ufficio stampa napoletano si concentri sulla stampa locale e sui siti di notizie della città, per inaugurazioni, eventi e iniziative. È un'ipotesi coerente con la clientela del mercato napoletano e con il basso costo per clic, 1,32 euro stimati.
 
 ### I confronti
 
-Quinta tra le dieci città per ricerche di un ufficio stampa divise per il numero di agenzie, Napoli ha un'offerta di PR in linea con quella nazionale: circa un'agenzia su sei. Dentro la città il servizio sta a metà strada tra i più richiesti e i meno richiesti.
+A Roma l'ufficio stampa è legato ai media nazionali; a Napoli resta soprattutto un servizio per la visibilità locale.
 
-Rispetto a Roma, che ha molte più sedi di PR legate alle istituzioni, Napoli ha un mercato piccolo, con sedi meno numerose della media. Tutte le agenzie che offrono PR gestiscono anche siti e social.
+### Ufficio stampa e imprese napoletane
 
-Per il commercio le PR lavorano con la stampa locale, per la sartoria con le riviste di moda maschile internazionali, per la formazione con le testate sull'istruzione. La sartoria è il comparto con le relazioni più preziose, perché le riviste internazionali seguono la sartoria napoletana e un articolo può aprire nuovi mercati.
+**Commercio al dettaglio.** Stampa locale e siti di notizie per aperture, anniversari, iniziative nel quartiere. Per le attività storiche, anche storie di famiglia e tradizione.
 
-### L'ufficio stampa e le imprese napoletane
+**Abbigliamento e sartoria.** Riviste di moda maschile e stampa internazionale interessata alla sartoria napoletana, con visite in laboratorio e servizi fotografici.
 
-**Commercio al dettaglio.** Un'inaugurazione, un anniversario importante, un negozio storico che passa alla nuova generazione: storie che la stampa locale racconta volentieri. L'ufficio stampa le prepara e le propone, costruendo legami con le redazioni cittadine.
-
-**Abbigliamento e sartoria.** Le riviste di moda maschile internazionali seguono da sempre la sartoria napoletana. L'ufficio stampa organizza visite ai laboratori, presentazioni alle fiere della moda uomo, servizi con i giornalisti di stile.
-
-**Scuole e formazione.** Risultati degli studenti, accordi con aziende, nuovi corsi: notizie utili per la reputazione di un ente. L'ufficio stampa le comunica ai media locali e alle testate dedicate all'istruzione.
+**Scuole e formazione.** Stampa locale per risultati degli studenti, progetti con le imprese, eventi aperti alla città.
 
 ---
 
@@ -3244,33 +3210,29 @@ Bari ha, con Verona, la quota più alta di agenzie social nate prima del 2000, c
 
 ## Bari · Ufficio stampa e PR
 
-### Le PR a Bari
+### Ufficio stampa e PR a Bari
 
-Chi cerca un addetto stampa a Bari lo fa raramente, circa dieci volte al mese. Il mestiere è poco diffuso anche tra le imprese: in tutta la provincia le sedi che si occupano di relazioni pubbliche sono circa 115, una presenza più sottile di quella che la Puglia avrebbe in proporzione al numero di aziende.
+A Bari la keyword «ufficio stampa bari» ha su Google circa 10 ricerche al mese. Delle 80 agenzie baresi della rilevazione, 11 offrono ufficio stampa e relazioni pubbliche: circa il 15%.
 
+Sette indicano i clienti: un campione troppo piccolo per dire con chi lavorano.
 
 ### La nostra lettura
 
-In Puglia il mestiere dell'addetto stampa ha poche sedi: circa due terzi di quante ne servirebbero per stare nella media nazionale, e solo un'agenzia barese su sette lo propone. Chi lo fa affianca sempre la gestione dei social.
+A Bari l'ufficio stampa è un servizio di poche agenzie, tutte con social e quasi tutte con grafica (circa il 90%).
 
-Un'ipotesi è che il mestiere sia svolto soprattutto da giornalisti che collaborano con le aziende in modo occasionale. La crescita dell'enogastronomia pugliese ha però aumentato l'interesse della stampa nazionale ed estera, e le imprese alimentari e della ristorazione potrebbero trovare nell'ufficio stampa uno strumento utile per farsi conoscere.
-
+Concentrandosi la domanda di agenzie sulla comunicazione, è probabile che a Bari l'ufficio stampa venga chiesto dentro un incarico di comunicazione più ampio, per occasioni come eventi, inaugurazioni e fiere. È un'ipotesi coerente con le ricerche della città.
 
 ### I confronti
 
-Tra le dieci città Bari è nona per richieste di un addetto stampa rapportate all'offerta, e appena un'agenzia barese su sette inserisce le relazioni con i media nel proprio listino. Nella graduatoria interna dei servizi baresi le PR occupano una posizione intermedia.
+Rispetto a Napoli, dove le agenzie con ufficio stampa fanno tutte anche siti, a Bari il legame più forte è con social e grafica.
 
-Rispetto a Napoli, Bari ha un mercato delle PR ancora più piccolo, con sedi meno numerose. Tutte le agenzie che offrono PR gestiscono anche i social.
+### Ufficio stampa e imprese baresi
 
-Per il mobile le PR lavorano con riviste di arredamento, per l'alimentare con giornalisti gastronomici, per la ristorazione con critici e guide. L'alimentare e la ristorazione sono i settori in cui le PR baresi hanno più occasioni, grazie al crescente interesse della stampa per l'enogastronomia pugliese.
+**Mobili e arredo.** Riviste di arredamento italiane e straniere, presentazione delle collezioni alla stampa durante le fiere, storie sul distretto.
 
-### L'ufficio stampa e le imprese baresi
+**Industria alimentare e delle bevande.** Giornalisti dell'enogastronomia, guide, eventi di degustazione, storie di prodotti e produttori del territorio.
 
-**Mobili e arredo.** Riviste di arredamento e design, italiane ed estere, presentazioni nelle settimane dei saloni del mobile, visite agli stabilimenti per la stampa. L'ufficio stampa racconta prodotti, designer e storie di impresa.
-
-**Industria alimentare.** Giornalisti gastronomici, guide, fiere del settore: l'ufficio stampa organizza degustazioni, visite in frantoio o in pastificio, comunicati sui riconoscimenti ottenuti dai prodotti.
-
-**Ristorazione.** Aperture, nuovi chef, menu stagionali: l'ufficio stampa coinvolge critici e guide, invita la stampa locale e i creator di cucina. Una buona recensione può riempire un locale per mesi.
+**Software e servizi informatici.** Stampa tecnologica e locale su crescita, nuovi progetti e collaborazioni con l'università.
 
 ---
 
@@ -3602,33 +3564,29 @@ Palermo ha agenzie social molto più giovani di Bari (circa 12 anni contro circa
 
 ## Palermo · Ufficio stampa e PR
 
-### Le PR a Palermo
+### Ufficio stampa e PR a Palermo
 
-Una decina di ricerche al mese, come a Padova e Bari: a Palermo la domanda di un ufficio stampa è minima. Anche l'offerta è ridotta: l'Istat conta circa 100 sedi di pubbliche relazioni e comunicazione, con un addetto ciascuna, e nella rilevazione il servizio è offerto da circa un'agenzia su otto.
+A Palermo la keyword «ufficio stampa palermo» ha su Google circa 10 ricerche al mese. Delle 66 agenzie palermitane della rilevazione, 8 offrono ufficio stampa e relazioni pubbliche: circa il 10%.
 
+Cinque soltanto dichiarano i clienti, e i numeri si fermano qui.
 
 ### La nostra lettura
 
-Le sedi di relazioni pubbliche a Palermo sono poche e di una sola persona, e solo un'agenzia su otto offre il servizio. È curioso che le agenzie che lo offrono lo abbinino a grafica e produzione video più che ai social: un profilo più vicino all'organizzazione di eventi e alla produzione di materiali.
+A Palermo le agenzie che offrono ufficio stampa sono legate più che altrove alla produzione video e foto (circa il 60%), oltre che alla grafica. È una combinazione che non si vede nelle altre città.
 
-Un'ipotesi è il legame con la vita culturale della città, ricca di festival e manifestazioni, che generano una domanda di ufficio stampa legata agli eventi più che alle imprese. Per le aziende, l'ufficio stampa può essere utile soprattutto nei rapporti con la stampa regionale e nei momenti critici.
-
+Lavorando con video e immagini, è probabile che queste agenzie propongano un ufficio stampa adatto a come si fa informazione oggi in città, con materiali video pronti per siti di notizie e social. È un'ipotesi, che si basa su otto agenzie.
 
 ### I confronti
 
-Palermo si colloca all'ottavo posto per domanda di relazioni con la stampa in rapporto alle agenzie. Rispetto agli altri servizi cittadini, l'ufficio stampa non è né tra i più cercati né tra gli ultimi.
+Rispetto a Napoli e Bari, dove l'ufficio stampa viaggia insieme a siti e social, a Palermo è più legato alle immagini e al video.
 
-Rispetto a Napoli e Bari, Palermo ha un mercato delle PR simile per dimensione, ma con un profilo diverso, più vicino agli eventi che alla comunicazione digitale.
+### Ufficio stampa e imprese palermitane
 
-Per la sanità privata le PR trasformano attività in notizie verificate, per il trasporto marittimo gestiscono anche i momenti critici, per il commercio si legano alla vita culturale della città. Il trasporto marittimo è il comparto in cui l'ufficio stampa ha il ruolo più importante, per la comunicazione con cittadini e istituzioni.
+**Studi medici e sanità privata.** Articoli divulgativi dei medici sulla stampa locale, partecipazione a giornate di prevenzione, interviste su temi di salute.
 
-### L'ufficio stampa e le imprese palermitane
+**Commercio al dettaglio.** Stampa locale per aperture e iniziative, e giornalisti di viaggio per i negozi storici e di prodotti tipici.
 
-**Studi medici e sanità privata.** Nuove tecnologie diagnostiche, specialisti di rilievo, iniziative di prevenzione: l'ufficio stampa trasforma l'attività di un centro sanitario in notizie per la stampa locale e per le pagine salute, sempre con informazioni verificate dai medici.
-
-**Trasporto marittimo.** Nuove rotte, investimenti nelle navi, collegamenti con le isole minori: temi che interessano cittadini, istituzioni e stampa economica. L'ufficio stampa gestisce anche la comunicazione nei momenti critici, come ritardi e cancellazioni per maltempo.
-
-**Commercio al dettaglio.** Le PR di un negozio sono soprattutto locali: aperture, iniziative con il quartiere, eventi culturali. Palermo ha una vita culturale intensa, e legarsi a festival e manifestazioni è un modo per farsi conoscere.
+**Costruzione di edifici.** Stampa locale per nuovi progetti e recuperi di edifici storici, con attenzione al dialogo con il quartiere.
 
 ---
 
