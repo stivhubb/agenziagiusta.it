@@ -47,25 +47,25 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
  ],
  "pubblicita/milano": [
   {
-   "titolo": "La pubblicità a Milano in numeri",
+   "titolo": "La pubblicità a Milano",
    "paragrafi": [
-    "Milano è la capitale italiana della pubblicità anche nelle ricerche: circa 720 al mese, quasi il doppio di Roma, con il picco a gennaio. Il rapporto con le agenzie della rilevazione è il più alto in assoluto, circa 12 ricerche al mese per agenzia.",
-    "L'Istat conta in provincia circa 4.400 unità locali di agenzie pubblicitarie, il 15% di quelle italiane, con 25.000 addetti: quasi 6 per sede, più del doppio della media nazionale. Qui hanno sede i grandi gruppi internazionali. Tra le agenzie della rilevazione che indicano l'anno di nascita, il 35% era attivo prima del 2000."
+    "Su Google la keyword «agenzia pubblicitaria milano» ha in media 720 ricerche al mese, quanto «agenzia comunicazione milano»; «agenzia di pubblicità milano» ha lo stesso volume, probabilmente perché Google le raggruppa come un'unica ricerca. Nella rilevazione di AgenziaGiusta.it, 60 agenzie milanesi su 133 si presentano anche come pubblicitarie: circa il 45%.",
+    "Circa il 25% di queste agenzie lavora soprattutto con grandi marchi, e altrettante soprattutto con piccole e medie imprese."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "Il dato più curioso è lo scarto tra chi cerca e chi offre: tantissime richieste per ogni agenzia, ma meno di metà delle agenzie milanesi si presenta come pubblicitaria. L'ipotesi più probabile è un disallineamento di linguaggio. Le aziende usano ancora la parola tradizionale, mentre le agenzie preferiscono definirsi di comunicazione, creative o digitali, e chi cerca con il vecchio termine trova meno risposte di quante l'offerta reale permetterebbe. Per un'agenzia milanese, presentarsi anche come pubblicitaria sarebbe un modo semplice per intercettare una domanda che oggi resta in parte scoperta.",
-    "La dimensione delle sedi, già vista nei dati Istat, aggiunge un elemento: Milano concentra le grandi strutture, quelle dei gruppi internazionali, mentre nel resto d'Italia la pubblicità è fatta da studi piccoli. Per un'impresa media questo significa poter scegliere tra due mondi molto diversi per costi, tempi e metodo."
+    "Le due ricerche hanno lo stesso volume, ma non lo stesso prezzo: un clic su «agenzia pubblicitaria milano» costa in media 3,32 euro, su «agenzia comunicazione milano» 2,92. Chi compra annunci, cioè le agenzie stesse, considera la ricerca della pubblicità più preziosa.",
+    "Essendo più cara, è probabile che le agenzie la ritengano più vicina a un acquisto: chi cerca pubblicità ha spesso già in mente una campagna e un budget, chi cerca comunicazione sta ancora definendo cosa gli serve. È un'ipotesi, coerente con la differenza di prezzo.",
+    "Per un'azienda vuol dire che conviene arrivare all'incontro con l'obiettivo della campagna già scritto: pubblico, mezzi che si immaginano, periodo e budget. Le agenzie milanesi che fanno pubblicità offrono quasi tutte anche social (circa il 90%) e grafica (circa l'85%), e senza un obiettivo chiaro è facile ricevere proposte molto diverse tra loro."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "La pubblicità è il servizio con la domanda più forte di Milano e la città con la domanda più forte d'Italia: dodici ricerche per agenzia, quasi il doppio di Torino, terza. Allo stesso tempo, tra i servizi della città è uno di quelli offerti da meno agenzie, nono su dodici. È l'incrocio più netto dell'analisi tra molta domanda e poca offerta dichiarata.",
-    "Rispetto a Bologna, che ha agenzie pubblicitarie più esperte, Milano ha agenzie più grandi: quasi sei addetti per sede contro poco più di due. Due modelli diversi, uno industriale e uno artigianale.",
-    "Tra i settori milanesi, la pubblicità serve soprattutto alla finanza e alle assicurazioni, grandi investitori su campagne nazionali. Il software la usa quando cresce, il design quasi mai. Per un'azienda tecnologica che fa il salto verso la pubblicità tradizionale, la città offre il mercato più ampio d'Italia, ma con prezzi coerenti con i clienti che ci lavorano."
+    "Milano ha la quota più alta di agenzie pubblicitarie che lavorano soprattutto con grandi marchi, circa il 25%. A Roma e Firenze sono circa il 15%, nelle altre città intorno al 5-10%.",
+    "È anche la città dove la pubblicità è più diffusa tra le agenzie, insieme a Palermo: circa il 45% la offre, contro circa il 30% a Torino e Verona."
    ]
   },
   {
@@ -74,15 +74,15 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "voci": [
     [
      "Finanza e assicurazioni",
-     "Campagne nazionali, spesso su più anni, con un marchio da costruire e prodotti da spiegare. La pubblicità finanziaria deve indicare rischi e condizioni secondo le regole di settore: un'agenzia esperta li integra nel messaggio invece di relegarli in una nota illeggibile."
+     "Un annuncio su un prestito o un mutuo deve riportare per legge informazioni come il TAEG, e questo pesa su formati brevi come banner e radio. Per questo molte campagne del settore sono di marca: parlano di fiducia e di vicinanza più che di singoli prodotti."
     ],
     [
      "Software e servizi digitali",
-     "Le aziende tecnologiche investono soprattutto sul digitale, ma quando crescono passano alla pubblicità tradizionale per farsi conoscere: affissioni in metropolitana, radio, sponsorizzazioni di eventi. L'agenzia aiuta a gestire il salto, mantenendo misurabili i risultati."
+     "Qui la pubblicità è quasi tutta digitale e misurabile: campagne su LinkedIn e Google per un pubblico di decisori aziendali, video brevi per spiegare il prodotto, affissioni solo per le aziende che vogliono farsi conoscere dal grande pubblico."
     ],
     [
-     "Design e servizi professionali",
-     "Budget contenuti e un pubblico preciso. La pubblicità si concentra su riviste di settore, eventi, affissioni mirate nei giorni delle fiere, con creatività molto curata."
+     "Design, fotografia e altri servizi professionali",
+     "Per gli studi la pubblicità classica serve poco; si usa soprattutto nei momenti di visibilità della città, come la Design Week, con affissioni e pagine sulle riviste di settore legate a un evento o a un'esposizione."
     ]
    ]
   }
@@ -553,23 +553,23 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "La pubblicità a Torino",
    "paragrafi": [
-    "Le ricerche di un'agenzia pubblicitaria a Torino sono circa 260 al mese, terza città dopo Milano e Roma, con il picco a febbraio. Rispetto alle agenzie della rilevazione la domanda è alta, quasi 8 ricerche al mese per agenzia.",
-    "Secondo l'Istat le agenzie pubblicitarie in provincia sono circa 1.340 unità locali, con 2,4 addetti ciascuna, in linea con la media italiana. Tra quelle della rilevazione che indicano la data di fondazione, circa il 30% era attivo prima del 2000: è il servizio con le agenzie più esperte della città."
+    "Su Google la keyword «agenzia pubblicitaria torino» ha in media 260 ricerche al mese. Nella rilevazione di AgenziaGiusta.it, 33 agenzie torinesi su 114 si presentano anche come pubblicitarie: circa il 30%, una delle quote più basse delle dieci città.",
+    "Circa il 50% di queste agenzie lavora soprattutto con piccole e medie imprese, circa il 10% soprattutto con grandi marchi."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "Meno di un'agenzia torinese su tre si presenta come pubblicitaria, una delle quote più basse in Italia, ma le ricerche sono alte, quasi otto per agenzia. Come a Milano, è probabile che le aziende usino ancora la parola tradizionale mentre le agenzie preferiscono definirsi in altro modo, lasciando spazio a chi si presenta esplicitamente come pubblicitario.",
-    "Le agenzie che lo fanno sono tra le più esperte della città e lavorano soprattutto con piccole e medie imprese. Il dato Istat dice che la dimensione media delle agenzie è identica a quella nazionale. Torino sembra quindi un mercato pubblicitario normale, in cui le grandi campagne dell'auto sono gestite altrove, spesso a Milano o all'estero, e il lavoro locale riguarda le imprese del territorio."
+    "A Torino la pubblicità si cerca poco rispetto alla comunicazione: 260 ricerche al mese contro 880. E poche agenzie la presentano come servizio. Le due cose vanno nella stessa direzione.",
+    "Presentandosi poche agenzie come pubblicitarie, è probabile che a Torino la pubblicità venga venduta dentro un'offerta di comunicazione più ampia, e che anche chi cerca la stessa cosa usi la parola «comunicazione». L'offerta la conferma: circa il 90% delle agenzie pubblicitarie torinesi fa anche grafica e siti, quindi vendono pacchetti, non solo campagne. Resta un'ipotesi.",
+    "Il costo per clic, 3,25 euro stimati, è comunque alto: chi cerca esplicitamente pubblicità viene considerato un cliente interessante dalle agenzie che comprano annunci."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Torino ha la quota più bassa d'Italia di agenzie che si presentano come pubblicitarie, meno di tre su dieci, ma la terza domanda per agenzia. È il mercato con il divario più ampio tra come le aziende cercano e come le agenzie si descrivono. Quasi metà delle agenzie pubblicitarie lavora con piccole e medie imprese, una quota nella media nazionale.",
-    "Nella città la pubblicità è terza per domanda per agenzia, dietro comunicazione e marketing. Rispetto a Milano, che ha agenzie quasi tre volte più grandi, Torino ha studi della dimensione media italiana: due persone e mezza per sede.",
-    "Dei tre settori torinesi, le concessionarie e i marchi locali dell'auto sono i clienti più naturali della pubblicità tradizionale. L'edilizia la usa soprattutto in digitale e in locale, legata agli incentivi per le ristrutturazioni. L'aerospazio quasi non la usa, se non per il reclutamento."
+    "Torino ha meno agenzie pubblicitarie orientate ai grandi marchi rispetto a Milano (circa il 10% contro circa il 25%), ma più agenzie che lavorano soprattutto con PMI: circa il 50% contro circa il 25%.",
+    "Rispetto a Bologna, dove la pubblicità è un mestiere più anziano (circa il 40% delle agenzie esisteva prima del 2000), a Torino le agenzie pubblicitarie sono più recenti: circa il 40% ha tra sei e quindici anni."
    ]
   },
   {
@@ -578,15 +578,15 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "voci": [
     [
      "Automotive",
-     "La pubblicità delle concessionarie e dei marchi locali vive di promozioni, eventi e lanci di modelli. Per i fornitori, invece, si tratta di pubblicità tecnica: inserzioni sulle riviste di settore, campagne digitali per paese, cataloghi per le fiere."
+     "Alle agenzie torinesi arrivano soprattutto campagne per concessionari ed eventi di lancio locali, e pubblicità sulle riviste tecniche per i fornitori della filiera, che vendono ad altre aziende."
     ],
     [
-     "Aerospazio e ferroviario",
-     "La pubblicità classica serve poco. Contano la presenza istituzionale, le sponsorizzazioni di eventi tecnici e scientifici, le campagne di reclutamento, perché le aziende del settore competono per gli stessi profili specializzati."
+     "Prodotti in metallo",
+     "Per un'impresa di subfornitura la pubblicità significa soprattutto spazi sulle riviste di settore e sui loro siti, annunci nei cataloghi delle fiere e campagne mirate su LinkedIn verso i responsabili acquisti delle aziende clienti."
     ],
     [
-     "Imprese edili specializzate",
-     "Campagne locali, spesso legate agli incentivi per le ristrutturazioni e il risparmio energetico. Funzionano gli annunci sui motori di ricerca e sui social con un raggio limitato, i cartelli nei cantieri, le collaborazioni con i rivenditori di materiali."
+     "Software e servizi informatici",
+     "Le campagne sono quasi sempre digitali: annunci su Google per chi cerca una soluzione precisa, campagne su LinkedIn per settore e ruolo, e sponsorizzazioni di eventi tecnologici in città per farsi vedere da clienti e sviluppatori."
     ]
    ]
   }
@@ -1052,25 +1052,25 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
  ],
  "pubblicita/bologna": [
   {
-   "titolo": "La pubblicità a Bologna in cifre",
+   "titolo": "La pubblicità a Bologna",
    "paragrafi": [
-    "Le ricerche di un'agenzia pubblicitaria a Bologna sono circa 140 al mese, quante a Verona e a Napoli, con il picco a marzo. Le agenzie bolognesi che offrono il servizio sono le più esperte tra le dieci città: l'età mediana, tra quelle che indicano l'anno di nascita, è di circa 25 anni, e circa il 40% esisteva già prima del 2000.",
-    "Secondo l'Istat, le agenzie pubblicitarie in provincia sono 564 unità locali con circa 1.270 addetti, poco più di 2 per sede: un tessuto di studi piccoli e medi, in linea con il peso che il settore ha nel resto d'Italia."
+    "Su Google la keyword «agenzia pubblicitaria bologna» ha in media 140 ricerche al mese. Nella rilevazione di AgenziaGiusta.it, 33 agenzie bolognesi su 85 si presentano anche come pubblicitarie: circa il 40%.",
+    "È un mercato pubblicitario anziano: circa il 40% delle agenzie esisteva prima del 2000 e l'età media è di circa 25 anni, la più alta tra le città con dati sufficienti."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "Le agenzie pubblicitarie bolognesi sono le più esperte d'Italia e tra le più esperte del territorio, ma solo il 4% dichiara di lavorare soprattutto per grandi marchi. È un profilo preciso: agenzie storiche che hanno costruito il proprio lavoro sulle imprese medie della regione, con rapporti lunghi e continuativi.",
-    "L'Istat descrive un settore in linea con la media nazionale, senza la concentrazione di Milano. L'ipotesi è che la vicinanza con Milano, a un'ora di treno, porti le grandi campagne verso le agenzie milanesi, lasciando a Bologna un mercato di imprese che preferiscono un fornitore vicino e conosciuto. Il picco di marzo coincide con l'avvio delle campagne primaverili."
+    "Il costo per clic di «agenzia pubblicitaria bologna», 2,38 euro stimati, è basso, come quello della comunicazione in città. A Bologna poche agenzie pagano per comparire tra gli annunci, qualunque sia la ricerca.",
+    "Essendo agenzie nate in buona parte prima del web, è probabile che la loro clientela si sia formata sulla pubblicità tradizionale, stampa, affissioni, radio locali, e che si rinnovi soprattutto per relazioni. È un'ipotesi coerente con l'età del mercato e con il basso investimento negli annunci.",
+    "Oggi però l'offerta è cambiata: circa il 90% di queste agenzie fa anche grafica e circa l'85% realizza siti. Le agenzie pubblicitarie bolognesi sono diventate studi integrati."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "La pubblicità bolognese è nella media su quasi tutti gli indicatori: quinta per domanda per agenzia, quinta per quota di agenzie che la offrono. Si distingue invece per l'esperienza, la più alta d'Italia, e per una clientela con pochissimi grandi marchi.",
-    "Nella città la pubblicità è terza per domanda per agenzia, dopo comunicazione e marketing. Rispetto alla comunicazione, le ricerche sono un quarto e le agenzie la metà: chi cerca pubblicità a Bologna trova meno offerta, ma molto esperta.",
-    "Dei tre settori, i costruttori di macchine e del packaging sono i clienti più tipici della pubblicità bolognese, con inserzioni tecniche e campagne internazionali. L'elettronica la usa in modo continuo e mirato, la chimica e farmaceutica con forti vincoli normativi. Per un'agenzia, lavorare in questi settori richiede conoscenze tecniche e regolatorie che le agenzie con più anni di esperienza hanno avuto il tempo di accumulare."
+    "Bologna ha poche agenzie pubblicitarie che lavorano soprattutto con grandi marchi, circa il 5%, contro circa il 25% a Milano. Circa il 40% lavora soprattutto con PMI, come a Padova e Verona.",
+    "Rispetto a Roma, il cui mercato pubblicitario si è formato quasi tutto nel primo decennio del web, Bologna ha agenzie distribuite nel tempo: circa il 40% fondate prima del 2000, altrettante nel decennio successivo."
    ]
   },
   {
@@ -1079,15 +1079,15 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "voci": [
     [
      "Macchinari e packaging",
-     "La cosiddetta Packaging Valley vende in tutto il mondo macchine che costano quanto un capannone. La pubblicità qui parla a uffici tecnici e direttori di produzione: inserzioni su riviste di settore, campagne digitali mirate per paese, materiali per le grandi fiere internazionali. Il messaggio non è emotivo ma dimostrativo: velocità, efficienza, assistenza."
+     "La pubblicità di un costruttore di macchine passa dalle riviste tecniche internazionali, dagli spazi nei cataloghi delle grandi fiere e dalle campagne digitali mirate su buyer di settori precisi, dall'alimentare al farmaceutico."
     ],
     [
-     "Elettronica e apparecchiature elettriche",
-     "Aziende che spesso producono componenti destinati ad altri prodotti. La pubblicità ha il compito di far ricordare il nome a chi progetta, e lavora su campagne continue, a basso costo, sui canali frequentati dagli ingegneri."
+     "Software e servizi informatici",
+     "Per imprese che vendono ad altre imprese la pubblicità è digitale e mirata: annunci di ricerca, campagne su LinkedIn, presenza negli eventi dell'innovazione in città come sponsor o espositori."
     ],
     [
-     "Chimica e farmaceutica",
-     "È il settore più regolato. La pubblicità dei farmaci al pubblico è soggetta ad autorizzazione, quella verso i medici a regole precise; per la chimica industriale contano schede di sicurezza e conformità. Un'agenzia che lavora qui deve conoscere i vincoli prima ancora di proporre un'idea."
+     "Logistica",
+     "Una campagna pubblicitaria per un'impresa logistica serve soprattutto a farsi conoscere dalle aziende che devono scegliere un fornitore: spazi sulle riviste di trasporti, annunci sui portali di settore e, per chi assume molto, campagne di reclutamento in città."
     ]
    ]
   }
@@ -1556,23 +1556,23 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "La pubblicità a Padova",
    "paragrafi": [
-    "A Padova le ricerche di un'agenzia pubblicitaria sono circa 110 al mese, quante a Firenze, con il picco a marzo. Rispetto alle agenzie che offrono il servizio la domanda è di circa tre ricerche e mezza ciascuna.",
-    "Le agenzie pubblicitarie della provincia sono circa 540 sedi secondo l'Istat, con meno di due addetti ciascuna contro i 2,4 della media italiana: un tessuto di studi piccoli, vicini alle imprese del territorio."
+    "Su Google la keyword «agenzia pubblicitaria padova» ha in media 110 ricerche al mese. Nella rilevazione di AgenziaGiusta.it, 31 agenzie padovane su 84 si presentano anche come pubblicitarie: circa il 35%.",
+    "Il numero di agenzie con clienti indicati è basso, quindici, e i dati sulla clientela vanno presi con cautela: circa il 35% lavora soprattutto con PMI e nessuna soprattutto con grandi marchi."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "Nessuna agenzia pubblicitaria padovana della rilevazione dichiara di lavorare soprattutto per grandi marchi: è il caso più netto tra tutte le città. Un terzo lavora con imprese di dimensione contenuta, il resto con clienti misti. Il mercato pubblicitario locale sembra fatto per le imprese del territorio, con budget limitati e campagne regionali.",
-    "L'Istat descrive sedi piccole, con meno di due addetti in media. È coerente con una pubblicità di prossimità, fatta di studi che seguono pochi clienti locali. Le ricerche sono discrete, e il picco di marzo indica che le aziende pensano alla pubblicità all'avvio della stagione commerciale, non a inizio anno."
+    "Il dato che colpisce è il costo per clic: 5,42 euro stimati, il più alto delle dieci città per questa ricerca, con un volume tra i più bassi. A Milano, con sei volte le ricerche, costa 3,32 euro.",
+    "Pagando così tanto per poche ricerche, è probabile che a Padova alcune agenzie considerino ogni contatto da questa ricerca molto prezioso, perché chi cerca pubblicità ha già un budget da spendere. È un'ipotesi; può anche bastare un piccolo gruppo di agenzie che si contendono la stessa posizione per far salire il prezzo.",
+    "Per un'azienda che cerca un'agenzia vuol dire che i primi risultati a pagamento non rappresentano tutto il mercato: dietro gli annunci ci sono poche agenzie, quelle più disposte a investire su Google."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "La pubblicità padovana ha una domanda per agenzia nella media, sesta tra le città, e nessuna agenzia lavora soprattutto per grandi marchi. Tra i servizi della città è terza per domanda, dopo comunicazione e marketing.",
-    "Il confronto con Bologna mostra due mercati simili per dimensione delle agenzie, ma a Padova la pubblicità è meno offerta e meno cercata. È probabile che molte imprese padovane, abituate a vendere ad altre aziende, considerino la pubblicità meno importante delle fiere e della rete commerciale.",
-    "L'ingrosso è il settore padovano in cui la pubblicità ha il ruolo più chiaro, spesso cofinanziata dai produttori dei marchi distribuiti. Per la meccanica e la plastica serve pubblicità tecnica, su riviste e fiere. Una piccola agenzia locale può seguire bene il primo caso, il secondo richiede conoscenza dei mercati esteri."
+    "Rispetto a Bologna, con poco più di ricerche (140 al mese), Padova ha un costo per clic più che doppio: 5,42 euro contro 2,38. Solo Napoli si avvicina, con 5,13 euro.",
+    "Le agenzie padovane che fanno pubblicità offrono quasi tutte anche social (circa il 90%) e siti (circa l'85%): più che a Verona, dove le pubblicitarie sono più legate alla grafica."
    ]
   },
   {
@@ -1581,15 +1581,15 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "voci": [
     [
      "Prodotti in metallo",
-     "Pubblicità tecnica su riviste e portali di settore, inserzioni nei cataloghi delle fiere, campagne digitali rivolte agli uffici acquisti di paesi precisi. Il messaggio punta su dati verificabili: tempi di consegna, precisione, certificazioni."
+     "La pubblicità per un'officina conto terzi è mirata e piccola: annunci sulle riviste e sui portali della meccanica, presenza nei cataloghi delle fiere di subfornitura, campagne su LinkedIn verso i responsabili acquisti di settori precisi."
     ],
     [
      "Gomma e plastica",
-     "Campagne per far conoscere un materiale o un processo a nuovi settori clienti, dall'automotive al medicale. La pubblicità si appoggia a casi concreti e a contenuti tecnici scaricabili."
+     "Si lavora soprattutto sulla stampa tecnica e sulle fiere di settore, con annunci che puntano su materiali, certificazioni e capacità produttiva. Le campagne al grande pubblico sono rare, salvo per chi produce oggetti di consumo con un marchio proprio."
     ],
     [
      "Commercio all'ingrosso",
-     "Per un grossista la pubblicità si rivolge ai rivenditori e agli artigiani che comprano da lui: promozioni, campagne sui marchi distribuiti, presenza nelle fiere locali. Spesso è cofinanziata dai produttori."
+     "Per un grossista la pubblicità serve a farsi conoscere dai rivenditori: campagne sulle riviste di categoria, materiali per i punti vendita dei clienti, promozioni stagionali comunicate alla rete e annunci digitali mirati per zona."
     ]
    ]
   }
@@ -2059,23 +2059,23 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "La pubblicità a Verona",
    "paragrafi": [
-    "Le ricerche di un'agenzia pubblicitaria a Verona sono circa 140 al mese, quante a Bologna e Napoli. Il picco è in novembre, legato alle campagne natalizie, soprattutto alimentari. Per ogni agenzia della rilevazione che offre il servizio si contano più di cinque ricerche mensili.",
-    "L'Istat conta in provincia circa 510 sedi di agenzie pubblicitarie, in proporzione esattamente quante la media italiana, con poco meno di due addetti ciascuna."
+    "Su Google la keyword «agenzia pubblicitaria verona» ha in media 140 ricerche al mese. Nella rilevazione di AgenziaGiusta.it, 27 agenzie veronesi su 86 si presentano anche come pubblicitarie: circa il 30%.",
+    "Le agenzie con clienti indicati sono poche, quindici: circa il 35% lavora soprattutto con PMI, circa il 5% soprattutto con grandi marchi."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "Le ricerche di pubblicità a Verona hanno il picco in novembre, un'anomalia rispetto al resto d'Italia. La spiegazione più probabile è l'industria alimentare: dolci da ricorrenza, vino, prodotti da regalo concentrano i propri investimenti nelle settimane prima di Natale, e chi deve preparare le campagne cerca un'agenzia in autunno.",
-    "Le sedi censite dall'Istat sono esattamente nella media nazionale, con meno di due addetti. Solo il 7% delle agenzie lavora soprattutto per grandi marchi: i grandi gruppi alimentari veronesi hanno probabilmente rapporti con agenzie nazionali, mentre il mercato locale serve le imprese medie."
+    "A Verona la pubblicità ha il picco di ricerche a novembre, a differenza della comunicazione, che lo ha a gennaio. Novembre è il mese in cui molte imprese preparano il budget dell'anno successivo e le campagne di Natale.",
+    "Cercando pubblicità soprattutto in autunno, è probabile che le imprese veronesi la vedano come una spesa da pianificare a calendario, legata a stagioni di vendita precise come le feste e le fiere di primavera. È un'ipotesi, che le richieste del sito permetteranno di verificare.",
+    "Il costo per clic, 2,81 euro stimati, è nella media delle dieci città. Le agenzie che fanno pubblicità sono legate soprattutto alla grafica (circa l'85%) e ai social (circa l'80%)."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Verona è quarta in Italia per domanda di pubblicità per agenzia, ma tra le ultime per diffusione del servizio tra le agenzie, meno di una su tre. È uno dei mercati con il divario più ampio tra ricerche e offerta dichiarata.",
-    "Rispetto a Bologna e Napoli, che hanno le stesse ricerche, Verona ha meno agenzie pubblicitarie e una domanda per agenzia più alta. Il picco di novembre è un tratto unico, legato alla pubblicità alimentare natalizia.",
-    "L'industria alimentare è il settore veronese che investe di più in pubblicità, con campagne stagionali e promozioni nei supermercati. La logistica la usa soprattutto per il reclutamento, il marmo su riviste di architettura. Per un'impresa alimentare veronese conviene cercare agenzie con esperienza nella grande distribuzione, che conoscano i tempi e le regole delle promozioni."
+    "Rispetto a Padova, che ha meno ricerche, Verona ha un costo per clic molto più basso: 2,81 euro contro 5,42. Con circa il 30% di agenzie che offrono pubblicità, Verona è alla pari con Torino tra le città dove il servizio è meno diffuso.",
+    "La clientela è simile a quella delle altre città del Nord-Est, con molte agenzie che dichiarano clienti di ogni dimensione."
    ]
   },
   {
@@ -2084,15 +2084,15 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "voci": [
     [
      "Logistica",
-     "La pubblicità serve meno a vendere che a farsi trovare dai candidati: autisti, magazzinieri, carrellisti. Campagne locali e digitali per il reclutamento sono oggi uno degli investimenti principali del settore."
+     "Le imprese logistiche usano la pubblicità soprattutto per farsi conoscere dalle aziende che spediscono e per assumere: spazi sulle riviste di trasporti, annunci sui portali di settore, campagne di reclutamento per autisti e magazzinieri nelle zone dei poli logistici."
     ],
     [
-     "Industria alimentare",
-     "Il calendario segue le occasioni di consumo: Natale, Pasqua, estate. La pubblicità alimentare lavora su televisione e digitale per i marchi più grandi, su promozioni nei punti vendita e su campagne all'estero per chi esporta."
+     "Industria alimentare e delle bevande",
+     "È il settore veronese che fa più pubblicità al consumatore: campagne nei periodi di vendita più forti, come il Natale per il dolciario, materiali per i punti vendita, annunci nelle guide e nelle riviste di vino per le cantine."
     ],
     [
-     "Marmo e pietra",
-     "Inserzioni su riviste di architettura e design, presenza nelle fiere internazionali di settore, che hanno a Verona una delle loro sedi storiche. Pochi mezzi, grande cura dell'immagine."
+     "Macchinari",
+     "La pubblicità segue il calendario fieristico: annunci sulle riviste tecniche prima delle grandi fiere, spazi nei cataloghi, campagne digitali per invitare i clienti allo stand."
     ]
    ]
   }
@@ -2559,23 +2559,23 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "La pubblicità a Roma",
    "paragrafi": [
-    "Con circa 390 ricerche al mese Roma è seconda dopo Milano per un'agenzia pubblicitaria; gennaio è il mese più cercato. Le sedi di agenzie pubblicitarie in provincia sono circa 3.100 secondo l'Istat, il 10% di quelle italiane, con un peso superiore di un terzo a quello della capitale sul totale delle imprese.",
-    "Sei agenzie su dieci, tra quelle della rilevazione con una data di fondazione, sono nate tra il 2000 e il 2010: un mercato cresciuto tutto insieme in quel decennio."
+    "Su Google la keyword «agenzia pubblicitaria roma» ha in media 390 ricerche al mese. Nella rilevazione di AgenziaGiusta.it, 48 agenzie romane su 117 si presentano anche come pubblicitarie: circa il 40%.",
+    "È un mercato nato in gran parte tra il 2000 e il 2010, quando è stato fondato circa il 60% delle agenzie pubblicitarie romane: nessun'altra città, tra quelle con abbastanza agenzie per calcolarlo, ha una quota così alta in quel decennio."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "La concentrazione delle nascite in un solo decennio è un dato insolito, che fa pensare a una generazione di agenzie fondate insieme, forse da professionisti usciti dalle grandi strutture in un periodo di ristrutturazione del settore. È anche il decennio in cui il digitale ha abbassato i costi di avvio di un'agenzia.",
-    "L'Istat mostra un peso del settore superiore di un terzo alla media, ma con sedi un po' più piccole. Roma ospita grandi investitori, dalle telecomunicazioni all'energia, che però si appoggiano spesso ai gruppi internazionali con sede a Milano. Il mercato romano locale sembra quindi fatto di molte agenzie medio-piccole al servizio di imprese e istituzioni del territorio."
+    "Le agenzie pubblicitarie romane sono le più integrate: circa il 95% fa anche grafica e circa il 95% gestisce i social. A Roma la pubblicità si vende quasi sempre insieme agli altri servizi.",
+    "Essendo nate in gran parte negli anni del primo web, è probabile che queste agenzie abbiano costruito la propria offerta mettendo insieme pubblicità tradizionale e digitale fin dall'inizio, senza la separazione che si vede nei mercati più anziani. È un'ipotesi: l'età del mercato e l'ampiezza dell'offerta la rendono plausibile.",
+    "Il costo per clic, 3,70 euro stimati, è tra i più alti, ma sotto quello della «web agency roma» (4,98): anche per la pubblicità, a Roma la concorrenza più forte resta quella sul sito."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Roma è seconda in Italia per domanda di pubblicità per agenzia, dopo Milano, e quarta per presenza del servizio nell'offerta delle agenzie. Tra i servizi della città la pubblicità è quarta per domanda. Metà delle agenzie lavora con piccole imprese, una quota più alta di Milano.",
-    "Rispetto a Milano, Roma ha agenzie più piccole, con poco più di due addetti contro quasi sei, e nate quasi tutte nello stesso decennio. La capitale ha un mercato pubblicitario ampio ma meno concentrato, con molte agenzie medie.",
-    "Le telecomunicazioni sono uno dei settori che investono di più in pubblicità in Italia, il cinema concentra i budget nelle settimane di uscita, gli studi professionali hanno forti limiti deontologici. Il cinema rappresenta il caso in cui la pubblicità romana ha una specializzazione unica in Italia, grazie alla vicinanza con produzioni e distributori."
+    "Rispetto a Milano, Roma ha più agenzie pubblicitarie che lavorano soprattutto con PMI (circa il 50% contro circa il 25%) e meno con i grandi marchi (circa il 15% contro circa il 25%).",
+    "Rispetto a Napoli, che ha un mercato nato nello stesso periodo, Roma ha più grandi clienti: circa il 15% contro circa il 5%."
    ]
   },
   {
@@ -2583,16 +2583,16 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "paragrafi": [],
    "voci": [
     [
-     "Cinema e audiovisivo",
-     "La pubblicità di un film concentra il budget in poche settimane: affissioni, trailer al cinema e in rete, campagne sui social, eventi di anteprima. L'agenzia coordina tutto intorno a una data che non si può spostare."
+     "Software e servizi informatici",
+     "Per chi vende alla pubblica amministrazione la pubblicità serve poco; per chi vende alle imprese contano gli annunci digitali mirati e le sponsorizzazioni di convegni ed eventi di settore, molto frequenti a Roma."
     ],
     [
-     "Telecomunicazioni",
-     "Uno dei settori che investe di più in pubblicità in Italia. Campagne nazionali continue, promozioni che cambiano ogni mese, presenza su tutti i mezzi. L'agenzia lavora su volumi enormi di materiali e su tempi di produzione molto stretti."
+     "Servizi di supporto alle imprese",
+     "Gli organizzatori di eventi e fiere usano la pubblicità per riempire le sale: campagne digitali, affissioni nei giorni dell'evento, accordi con le testate di settore. I call center la usano soprattutto per le campagne di reclutamento."
     ],
     [
      "Studi legali e commercialisti",
-     "La pubblicità degli avvocati è consentita entro le regole deontologiche: informativa, non comparativa, non suggestiva. Un'agenzia esperta propone formati adatti, come guide, eventi e sponsorizzazioni culturali, invece degli annunci tradizionali."
+     "La pubblicità classica è poco usata e va fatta con misura: si preferiscono la presenza nelle guide professionali, le sponsorizzazioni di convegni e gli articoli firmati sulla stampa economica."
     ]
    ]
   }
@@ -3060,22 +3060,23 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "La pubblicità a Firenze",
    "paragrafi": [
-    "Le ricerche di un'agenzia pubblicitaria a Firenze sono circa 110 al mese, come a Padova, con il picco a gennaio. L'Istat registra in provincia circa 630 sedi di agenzie pubblicitarie, con 1,6 addetti ciascuna contro i 2,4 della media nazionale: molti studi piccoli, spesso a conduzione familiare o individuale."
+    "Su Google la keyword «agenzia pubblicitaria firenze» ha in media 110 ricerche al mese. Nella rilevazione di AgenziaGiusta.it, 31 agenzie fiorentine su 86 si presentano anche come pubblicitarie: circa il 35%.",
+    "Le agenzie con clienti indicati sono diciotto: circa il 45% lavora soprattutto con PMI, circa il 15% soprattutto con grandi marchi."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "Le ricerche di pubblicità a Firenze sono nella media delle città medie, e le sedi censite dall'Istat sono in linea con la media nazionale per numero, ma più piccole. Quasi una su cinque delle agenzie della rilevazione lavora soprattutto per grandi marchi, una quota alta per una città di queste dimensioni. È probabile che la moda abbia un ruolo: i marchi del lusso con laboratori e uffici in Toscana comprano servizi anche da agenzie locali.",
-    "Per una piccola impresa la presenza di agenzie abituate a clienti del lusso è un'opportunità, perché porta in città competenze alte, ma richiede di chiarire budget e aspettative fin dal primo incontro."
+    "Firenze ha una quota di agenzie pubblicitarie orientate ai grandi marchi più alta di quanto ci si aspetterebbe da un mercato di questa dimensione: circa il 15%, come Roma. I numeri sono piccoli, ma il segnale è coerente con la città.",
+    "Avendo in provincia molti marchi della moda e del lusso e un turismo internazionale, è probabile che una parte delle agenzie pubblicitarie fiorentine lavori per marchi noti, soprattutto su campagne fotografiche e materiali per i negozi. È un'ipotesi, che si basa su diciotto agenzie.",
+    "Il costo per clic, 2,55 euro stimati, è basso: come per la comunicazione, a Firenze poche agenzie pagano per farsi trovare."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Firenze è sesta in Italia per domanda di pubblicità per agenzia, e la pubblicità è il terzo servizio della città. Poco più di un'agenzia su tre offre il servizio, e quasi metà lavora con piccole imprese.",
-    "Rispetto a Padova, che ha le stesse ricerche, Firenze ha più agenzie che lavorano per grandi marchi. La moda e il lusso portano in città clienti che altrove non ci sono, e le agenzie pubblicitarie fiorentine ne beneficiano.",
-    "Per la pelletteria la pubblicità è soprattutto digitale e su riviste di moda, per gli alberghi si misura in prenotazioni, per gli studi tecnici è rara. Gli alberghi sono il settore in cui la pubblicità fiorentina ha più clienti, con campagne continue sui motori di ricerca e sui metamotori di viaggio."
+    "Rispetto a Bologna, Firenze ha più agenzie pubblicitarie con grandi clienti (circa il 15% contro circa il 5%). Rispetto alle città del Sud ha meno agenzie che lavorano soprattutto con PMI: circa il 45% contro circa il 65% a Napoli.",
+    "L'offerta è centrata su grafica (circa l'80%) e siti (circa il 75%), meno integrata che a Roma."
    ]
   },
   {
@@ -3084,15 +3085,15 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "voci": [
     [
      "Pelletteria",
-     "Per un marchio emergente la pubblicità si fa soprattutto in digitale, con campagne mirate per paese e per fascia di prezzo, e su riviste di moda nelle settimane delle sfilate. Il budget va concentrato: meglio poche uscite di qualità che una presenza diffusa e anonima."
+     "Per chi ha un marchio proprio la pubblicità è soprattutto immagine: campagne fotografiche, pagine sulle riviste di moda, materiali per i negozi e per le fiere. La qualità della fotografia conta più della quantità di spazi comprati."
     ],
     [
-     "Alberghi e strutture ricettive",
-     "Campagne sui motori di ricerca e sui social per intercettare chi sta organizzando un viaggio, annunci sui metamotori che confrontano i prezzi, promozioni per pacchetti e periodi specifici. La pubblicità alberghiera si misura in prenotazioni e in ricavo per camera."
+     "Alberghi",
+     "Per gli alberghi la pubblicità passa molto dagli accordi: tour operator, riviste e siti di viaggio, pacchetti con eventi e mostre della città. Le campagne si concentrano nei mesi in cui si prenota, non in quelli in cui si viaggia."
     ],
     [
      "Studi di architettura e ingegneria",
-     "La pubblicità vera e propria è rara. Funzionano la presenza su riviste di settore, le sponsorizzazioni di eventi di architettura, gli annunci locali per servizi rivolti ai privati come ristrutturazioni e pratiche edilizie."
+     "La pubblicità classica è poco usata: gli studi preferiscono le pubblicazioni sulle riviste di architettura e la presenza a mostre e premi, che hanno più credibilità di un annuncio."
     ]
    ]
   }
@@ -3559,23 +3560,23 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "La pubblicità a Napoli",
    "paragrafi": [
-    "Le ricerche di un'agenzia pubblicitaria a Napoli sono circa 140 al mese, con il picco a novembre, in vista dello shopping natalizio. L'Istat conta in provincia circa 1.600 unità locali di agenzie pubblicitarie, il 5,4% del totale italiano, ma con una media di 1,5 addetti per sede contro i 2,4 nazionali: molti studi piccoli e molti professionisti singoli.",
-    "Tra le agenzie della rilevazione che indicano l'anno di nascita, circa una su cinque esisteva prima del 2000; l'età mediana è intorno ai vent'anni, la seconda più alta tra le dieci città per questo servizio."
+    "Su Google la keyword «agenzia pubblicitaria napoli» ha in media 140 ricerche al mese. Nella rilevazione di AgenziaGiusta.it, 40 agenzie napoletane su 95 si presentano anche come pubblicitarie: circa il 40%.",
+    "Circa il 65% di queste agenzie lavora soprattutto con piccole e medie imprese, la quota più alta delle dieci città, e circa la metà è stata fondata nel primo decennio degli anni 2000."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "Le agenzie pubblicitarie napoletane sono le seconde più esperte d'Italia, ma lavorano quasi solo per piccole e medie imprese. L'Istat descrive un settore numeroso, con un peso superiore di un quarto alla media, ma frammentato, con 1,5 addetti per sede. Molti professionisti singoli, pochi studi strutturati.",
-    "Il picco di novembre è coerente con il peso del commercio al dettaglio in città: lo shopping natalizio è il momento più importante dell'anno per i negozi, che preparano le campagne in autunno. È plausibile che una parte consistente della domanda venga proprio dal commercio."
+    "Con poche ricerche, «agenzia pubblicitaria napoli» costa molto: 5,13 euro per clic stimati, il secondo valore più alto dopo Padova. Molte agenzie napoletane si contendono questa ricerca.",
+    "Lavorando quasi solo con piccole imprese, è probabile che per queste agenzie ogni nuovo cliente valga molto, e che Google sia uno dei canali principali per trovarne. È un'ipotesi coerente con un mercato giovane, nato con il web, dove le agenzie hanno meno relazioni storiche su cui contare.",
+    "Per un'azienda napoletana vuol dire che le agenzie in cima agli annunci sono quelle che investono di più per trovare clienti, non necessariamente le più adatte. Conviene confrontare almeno tre proposte."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Napoli è prima tra le dieci città per peso di agenzie pubblicitarie che hanno clienti soprattutto tra le PMI, due su tre, ed è terza per diffusione del servizio tra le agenzie. La domanda per agenzia è nella media, sesta tra le città.",
-    "Rispetto a Bologna e Verona, che hanno le stesse ricerche, Napoli ha più agenzie pubblicitarie e una clientela più piccola. È un mercato molto frammentato, con molti professionisti singoli.",
-    "Per il commercio la pubblicità è stagionale e locale, per la sartoria lavora sull'immagine, per la formazione segue il calendario delle iscrizioni. Il commercio è il settore che genera più lavoro per la pubblicità napoletana, con picchi a novembre e nei periodi dei saldi."
+    "Rispetto a Roma, Napoli ha più agenzie pubblicitarie che lavorano soprattutto con PMI (circa il 65% contro circa il 50%) e meno grandi clienti (circa il 5% contro circa il 15%).",
+    "Le agenzie pubblicitarie napoletane sono le più legate al sito: circa il 90% realizza siti, quanto fa grafica."
    ]
   },
   {
@@ -3584,15 +3585,15 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "voci": [
     [
      "Commercio al dettaglio",
-     "La pubblicità per i negozi è stagionale e locale: saldi, feste, aperture. Funzionano le campagne sui social con un raggio di pochi chilometri, le affissioni nei quartieri giusti, le promozioni legate a un giorno preciso. La misura del successo è semplice: quante persone entrano in negozio."
+     "Per un negozio la pubblicità è locale: campagne digitali su un raggio di pochi chilometri, volantini e affissioni nel quartiere, promozioni legate a saldi e festività. Il budget è piccolo e va concentrato nei periodi in cui si vende di più."
     ],
     [
      "Abbigliamento e sartoria",
-     "Qui la pubblicità lavora sull'immagine: servizi fotografici, campagne di stagione, collaborazioni con fotografi e creator. Per i marchi che esportano conta la presenza nelle città estere dove vivono i clienti, con campagne digitali mirate per paese."
+     "Le sartorie con un marchio proprio usano la pubblicità soprattutto per farsi conoscere fuori città: campagne digitali mirate su un pubblico interessato all'artigianato di qualità, presenza nelle riviste di moda maschile, materiali per le fiere."
     ],
     [
      "Scuole e formazione",
-     "La pubblicità segue il calendario delle iscrizioni, con i picchi a fine estate e a inizio anno. Le campagne parlano a due pubblici diversi, gli studenti e le loro famiglie, e vanno costruite con messaggi e canali diversi per ciascuno."
+     "La pubblicità segue il calendario delle iscrizioni: campagne digitali, affissioni e annunci sulle radio locali nei mesi che precedono l'inizio dei corsi, con messaggi diversi per studenti e genitori."
     ]
    ]
   }
@@ -4060,22 +4061,23 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "La pubblicità a Bari",
    "paragrafi": [
-    "Le ricerche di un'agenzia pubblicitaria a Bari sono circa 90 al mese, come a Palermo, con il picco ad aprile. L'Istat registra in provincia circa 600 sedi di agenzie pubblicitarie, con più di quattro addetti ciascuna, quasi il doppio della media italiana: a Bari il settore ha strutture più grandi che nel resto del Paese."
+    "Su Google la keyword «agenzia pubblicitaria bari» ha in media 90 ricerche al mese, con il picco ad aprile. Nella rilevazione di AgenziaGiusta.it, 27 agenzie baresi su 80 si presentano anche come pubblicitarie: circa il 35%.",
+    "Le agenzie con clienti indicati sono poche, quindici: circa il 55% lavora soprattutto con piccole e medie imprese."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "Il dato più sorprendente di Bari viene dall'Istat: le agenzie pubblicitarie hanno più di quattro addetti per sede, quasi il doppio della media italiana. È il valore più alto dopo Milano. Una spiegazione possibile è la presenza di alcune agenzie strutturate che lavorano per tutto il Mezzogiorno, insieme a concessionarie e operatori della pubblicità esterna che hanno sede in città.",
-    "Le agenzie della rilevazione lavorano però per più della metà con aziende piccole e medie. Il mercato barese sembra quindi unire poche strutture grandi, rivolte a clienti regionali e nazionali, e molti studi piccoli per le imprese locali. Il picco di aprile anticipa le campagne estive."
+    "A Bari la pubblicità si cerca poco perché quasi tutta la domanda passa da «agenzia comunicazione bari», che ha quattro volte le ricerche. Anche chi vuole una campagna, probabilmente, scrive «comunicazione».",
+    "Il costo per clic di «agenzia pubblicitaria bari», 3,89 euro stimati, è comunque alto. Avendo pochissime ricerche, è probabile che a farlo salire bastino poche agenzie che si contendono la stessa posizione: è un'ipotesi, perché con volumi così bassi il dato è poco stabile.",
+    "Le agenzie baresi che fanno pubblicità offrono quasi tutte anche grafica (circa il 90%) e siti (circa l'80%): la pubblicità è un servizio dentro un'offerta più ampia."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Penultima per ricerche in rapporto alle agenzie, Bari ha poche agenzie che si presentano come pubblicitarie, ma quelle che lo fanno sono strutturate: per addetti medi delle sedi, l'Istat la mette subito dietro Milano. Più della metà serve soprattutto PMI.",
-    "Rispetto a Palermo, che ha le stesse ricerche, Bari ha meno agenzie pubblicitarie ma più grandi. Due modelli opposti nel sud: a Palermo molti studi piccoli, a Bari poche strutture più solide.",
-    "Per il mobile la pubblicità è nazionale per i grandi marchi e condivisa con i rivenditori per i piccoli, per l'alimentare legata alla distribuzione, per la ristorazione locale e misurata in coperti. Il mobile è il settore che giustifica le strutture più grandi presenti in città, con campagne televisive e digitali di respiro nazionale."
+    "Rispetto a Palermo, che ha le stesse ricerche, Bari ha un costo per clic quasi cinque volte più alto: 3,89 euro contro 0,80. La concorrenza online tra agenzie è più forte, come per la comunicazione.",
+    "Sulla clientela Bari è vicina a Palermo, con circa il 55% di agenzie che lavorano soprattutto con PMI, e lontana da Milano (circa il 25%)."
    ]
   },
   {
@@ -4084,15 +4086,15 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "voci": [
     [
      "Mobili e arredo",
-     "La pubblicità dei grandi marchi del distretto è nazionale e internazionale, con campagne televisive e digitali. Per i produttori più piccoli si lavora con i rivenditori: campagne condivise, materiali per i negozi, promozioni locali."
+     "Per i produttori di divani e poltrone la pubblicità passa dai rivenditori: materiali per i negozi, campagne in collaborazione con i punti vendita, presenza nelle riviste di arredamento e negli spazi delle fiere internazionali."
     ],
     [
-     "Industria alimentare",
-     "Campagne di prodotto nei supermercati, promozioni stagionali, pubblicità all'estero nei paesi di esportazione. La pubblicità alimentare lavora spesso in collaborazione con la distribuzione e con i consorzi di tutela."
+     "Industria alimentare e delle bevande",
+     "Per i marchi che vendono al consumatore si lavora su campagne stagionali, promozioni nella grande distribuzione e materiali per il punto vendita; per chi esporta, sugli annunci nelle riviste di settore dei paesi di destinazione."
     ],
     [
-     "Ristorazione",
-     "Annunci sui social con un raggio limitato, promozioni per le serate meno frequentate, presenza su guide e piattaforme di prenotazione. La pubblicità di un ristorante si misura in coperti."
+     "Software e servizi informatici",
+     "La pubblicità è digitale e mirata: annunci di ricerca per chi cerca una soluzione, campagne su LinkedIn per ruolo e settore, sponsorizzazioni di eventi tecnologici in Puglia."
     ]
    ]
   }
@@ -4558,23 +4560,23 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "La pubblicità a Palermo",
    "paragrafi": [
-    "Le ricerche di un'agenzia pubblicitaria a Palermo sono circa 90 al mese, come a Bari, con il massimo a marzo. Il servizio è offerto da quasi metà delle agenzie censite, una quota più alta che in altre città.",
-    "L'Istat conta in provincia circa 430 sedi di agenzie pubblicitarie, con 1,6 addetti ciascuna, meno della media italiana di 2,4: studi piccoli, spesso legati a un solo titolare."
+    "Su Google la keyword «agenzia pubblicitaria palermo» ha in media 90 ricerche al mese. Nella rilevazione di AgenziaGiusta.it, 30 agenzie palermitane su 66 si presentano anche come pubblicitarie: circa il 45%, la quota più alta delle dieci città insieme a Milano.",
+    "Circa il 55% di queste agenzie lavora soprattutto con piccole e medie imprese."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "Quasi metà delle agenzie palermitane offre pubblicità, una quota più alta che in molte città del nord. Le sedi censite dall'Istat sono in linea con la media, ma piccole. L'ipotesi è che a Palermo la parola \"pubblicità\" sia ancora quella con cui le agenzie si presentano più spesso, in un mercato meno segmentato tra comunicazione, digitale e creatività.",
-    "Le agenzie lavorano per più della metà con imprese di dimensione contenuta. Il picco di marzo coincide con la preparazione della stagione turistica e degli eventi primaverili, momenti in cui commercio e ristorazione investono di più."
+    "A Palermo la pubblicità è molto diffusa tra le agenzie e poco cercata, e il costo per clic è il più basso delle dieci città: 0,80 euro stimati. Quasi nessuna agenzia paga per comparire su questa ricerca.",
+    "Offrendola circa il 45% delle agenzie, è probabile che a Palermo sia rimasta un servizio di base del mestiere, legato a affissioni, stampa locale e materiali promozionali, più che una specializzazione. È un'ipotesi coerente con un mercato di piccole imprese che comprano soprattutto pubblicità locale.",
+    "Per un'agenzia palermitana, con un costo per clic così basso, anche un piccolo investimento su Google basterebbe a comparire in cima. Per un'azienda vuol dire che gli annunci mostrano pochissimo del mercato."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Palermo ha più di ogni altra città, in proporzione, agenzie che offrono pubblicità, quasi una su due, ma la domanda per agenzia più bassa. È seconda per quota di agenzie pubblicitarie che lavorano con piccole imprese.",
-    "Rispetto a Bari, che ha le stesse ricerche, Palermo ha più agenzie pubblicitarie ma più piccole. La pubblicità palermitana è un mestiere diffuso, svolto da molti piccoli studi.",
-    "Per la sanità privata la pubblicità è regolata, per il trasporto marittimo stagionale, per il commercio legata alle promozioni. Il trasporto marittimo rappresenta il caso con le campagne più ampie, ma spesso affidate ad agenzie nazionali; sanità e commercio sono i clienti più frequenti del mercato locale."
+    "Palermo e Milano hanno la stessa quota di agenzie che offrono pubblicità, circa il 45%, ma con clienti opposti: a Palermo circa il 55% lavora soprattutto con PMI, a Milano circa il 25%.",
+    "Le agenzie pubblicitarie palermitane offrono anche grafica e siti, entrambi intorno all'85%."
    ]
   },
   {
@@ -4583,15 +4585,15 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "voci": [
     [
      "Studi medici e sanità privata",
-     "La pubblicità sanitaria è consentita ma regolata: informazioni corrette, nessuna promessa di risultato, rispetto della deontologia medica. Funzionano campagne locali per servizi precisi, come un nuovo esame diagnostico o un centro di fisioterapia, su social, motori di ricerca e radio."
-    ],
-    [
-     "Trasporto marittimo",
-     "Campagne stagionali per le tratte estive, promozioni per famiglie e residenti, pubblicità nei porti e negli aeroporti. Il calendario è dettato dalla stagione turistica."
+     "Gli studi usano poca pubblicità tradizionale: la scelta di un medico passa dal passaparola e dalle recensioni. Funzionano gli annunci digitali sulle ricerche locali per una prestazione precisa e la presenza curata nei portali di prenotazione."
     ],
     [
      "Commercio al dettaglio",
-     "Promozioni per saldi e feste, campagne digitali con un raggio di pochi chilometri, affissioni nei quartieri. Per il commercio palermitano la sfida è competere con i centri commerciali alle porte della città."
+     "Per i negozi palermitani la pubblicità resta molto tradizionale: affissioni, volantini, stampa e radio locali, promozioni per saldi e feste. L'agenzia aiuta a dare a questi materiali un'immagine coerente e a scegliere i periodi in cui conviene investire."
+    ],
+    [
+     "Costruzione di edifici",
+     "Per chi costruisce e vende, la pubblicità segue le fasi del cantiere: annunci sui portali immobiliari all'apertura delle vendite, inserzioni sulla stampa locale, giornate di visita all'appartamento campione."
     ]
    ]
   }
