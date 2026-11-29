@@ -131,42 +131,41 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
  ],
  "media/milano": [
   {
-   "titolo": "Chi cerca un centro media a Milano",
+   "titolo": "I centri media a Milano",
    "paragrafi": [
-    "Le ricerche di un'agenzia media a Milano sono circa 50 al mese, con il picco a febbraio, quando le aziende chiudono i piani dell'anno, e il minimo ad agosto. Sono numeri piccoli in assoluto ma cinque volte quelli di Roma, Torino e Bologna: altrove questo servizio quasi non si cerca per città, perché chi compra spazi pubblicitari in quantità si rivolge di solito ai grandi gruppi, che hanno sede proprio qui.",
-    "Lo conferma l'Istat. In provincia di Milano ci sono 427 unità locali di concessionarie e centri media, quasi il 20% di quelle italiane, con una media di 7 addetti contro i 3,5 del resto del Paese. È l'unico mercato italiano in cui la pianificazione è un'industria con strutture grandi, e non un mestiere svolto da piccoli studi."
+    "Su Google la keyword «centro media milano» ha in media 50 ricerche al mese, poche in assoluto ma cinque volte quelle di Roma, Torino e Bologna, dove si ferma a una decina. Nella rilevazione di AgenziaGiusta.it, 23 agenzie milanesi su 133 dichiarano di pianificare e acquistare spazi pubblicitari: circa il 15%.",
+    "Milano è l'unica città con abbastanza agenzie media da dire qualcosa sui clienti: circa il 25% lavora soprattutto con grandi marchi, circa il 20% soprattutto con piccole e medie imprese."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "I numeri di Milano sono quelli di un'industria: quasi un quinto delle sedi italiane del settore e sette addetti per sede, il doppio della media. La spiegazione è economica. La pianificazione pubblicitaria funziona per volumi: chi compra molto spazio ottiene condizioni migliori, e questo favorisce strutture grandi e concentrate, vicine ai clienti che investono di più.",
-    "Le ricerche online restano basse perché chi ha budget da centro media raramente lo cerca su Google: lo seleziona con una gara. Il dato più interessante è un altro: le agenzie milanesi della rilevazione che offrono il servizio lo abbinano quasi sempre a social e grafica. È il segno di un mercato a due velocità, con i grandi centri media per i grandi investitori e agenzie più piccole che pianificano per conto delle imprese medie."
+    "Il costo per clic di «centro media milano» è basso, 1,62 euro stimati, nonostante sia l'unica città in cui la ricerca ha un volume misurabile. Pochi centri media comprano annunci su questa ricerca.",
+    "Lavorando soprattutto per grandi clienti, che scelgono il centro media con gare e consulenti, è probabile che i centri media milanesi non abbiano bisogno di Google per trovare clienti. È un'ipotesi coerente con il mestiere: la pianificazione conviene a chi compra molto spazio, e i grandi inserzionisti hanno a Milano le loro direzioni marketing.",
+    "Le agenzie della rilevazione che offrono pianificazione sono quasi sempre agenzie integrate, che fanno anche social e grafica (circa l'85% ciascuno). Per un'azienda media è questo il tipo di fornitore più probabile: un'agenzia che pianifica i mezzi insieme alla campagna."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Milano è l'unica città con abbastanza agenzie per descrivere i clienti dei centri media: una su quattro lavora soprattutto per grandi marchi, una su cinque per piccole imprese. Tra i servizi milanesi la pianificazione è il meno offerto, meno di un'agenzia su cinque, ma Milano ha comunque la quota più alta d'Italia dopo Bologna.",
-    "Il confronto con Roma, secondo polo del settore, mostra differenze di scala: a Milano le sedi sono il doppio, con quasi sette addetti contro quattro. Le ricerche online sono cinque volte quelle romane, ma restano piccole in assoluto: questo è un mercato di gare, non di ricerche.",
-    "Dei tre settori della città, la finanza è quello che giustifica più chiaramente un centro media, per volumi e numero di mezzi. Il software e il design possono spesso farne a meno, pianificando direttamente sulle piattaforme digitali o affidandosi all'agenzia che già cura la comunicazione."
+    "Con circa il 15% di agenzie che pianificano media, Milano è vicina a Roma e Verona e dietro Bologna (circa il 20%). La differenza è nel peso delle ricerche: altrove la pianificazione quasi non si cerca per città."
    ]
   },
   {
-   "titolo": "Il centro media e le imprese milanesi",
+   "titolo": "La pianificazione media e le imprese milanesi",
    "paragrafi": [],
    "voci": [
     [
      "Finanza e assicurazioni",
-     "Banche, compagnie e società di gestione investono su campagne lunghe, con molti mezzi insieme: televisione, digitale, stampa economica, affissioni nelle stazioni. Il lavoro del centro media qui è soprattutto di controllo: verificare che ogni euro raggiunga il pubblico giusto, misurare la frequenza con cui lo stesso messaggio arriva alla stessa persona e spostare il budget quando un mezzo rende meno del previsto. In un settore regolato conta anche il rispetto delle regole sulle comunicazioni finanziarie, che limitano formati e promesse."
+     "Le banche e le assicurazioni sono tra i grandi investitori pubblicitari. Il centro media lavora su campagne di marca su televisione, digitale e stampa economica, e su campagne di prodotto con obiettivi di contatti e aperture di conti, misurate in costo per cliente acquisito."
     ],
     [
      "Software e servizi digitali",
-     "Le aziende tecnologiche comprano spesso per conto proprio sulle piattaforme. Un centro media serve quando la spesa cresce e si disperde su troppi canali: ricompone i dati, toglie le sovrapposizioni tra campagne e aiuta a capire quale parte dell'investimento porta clienti e quale porta solo visite."
+     "Gli investimenti vanno quasi tutti sul digitale: LinkedIn, Google, siti di settore, podcast. Il centro media serve a gestire budget su molte piattaforme e a confrontare i risultati con gli stessi criteri."
     ],
     [
-     "Design e servizi professionali",
-     "Studi di design, fotografi, traduttori, consulenti: budget piccoli, spesso concentrati sulle settimane delle fiere, come il Salone del Mobile. Qui la pianificazione è chirurgica: pochi mezzi scelti bene, riviste di settore, uscite mirate nei giorni in cui il pubblico giusto è in città."
+     "Design, fotografia e altri servizi professionali",
+     "I budget sono piccoli e la pianificazione si concentra su pochi momenti dell'anno, come la Design Week, con affissioni nelle zone dell'evento e pagine sulle riviste di settore."
     ]
    ]
   }
@@ -637,39 +636,39 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "I centri media a Torino",
    "paragrafi": [
-    "Le ricerche di un centro media a Torino sono circa dieci al mese, come a Bologna e Roma. Anche le agenzie che offrono il servizio sono poche, circa il 5% di quelle della rilevazione. L'Istat conta in provincia circa 95 unità locali di concessionarie e centri media, con quasi 5 addetti ciascuna, più della media italiana: poche strutture ma di dimensioni discrete."
+    "«centro media torino» viene cercata su Google una decina di volte al mese in media. E tra le 114 agenzie torinesi della rilevazione, solo 6 comprano spazi pubblicitari per i clienti: circa il 5%, la quota più bassa delle dieci città.",
+    "Sono troppo poche per dire con che clienti lavorano."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "Solo il 5% delle agenzie torinesi della rilevazione offre pianificazione media, la quota più bassa tra le dieci città. Eppure le sedi del settore censite dall'Istat sono più grandi della media italiana. Le due cose si spiegano insieme: il lavoro è concentrato in poche strutture specializzate, probabilmente legate ai grandi investitori del territorio, mentre le agenzie di comunicazione raramente se ne occupano.",
-    "Le poche agenzie che offrono il servizio lo abbinano soprattutto alla creatività e al marketing, non al digitale. È un profilo diverso da quello di Milano, che fa pensare a un mestiere più tradizionale, legato a stampa, radio e affissioni locali."
+    "A Torino la pianificazione media è quasi assente tra le agenzie visibili su Google. Quelle che la offrono sono soprattutto agenzie creative, legate a campagne e marketing.",
+    "Avendo i grandi gruppi industriali della città i loro budget pubblicitari gestiti spesso da centri media nazionali e internazionali, è probabile che a Torino resti poco spazio per agenzie media locali. È un'ipotesi, coerente con la quota molto bassa.",
+    "Per un'impresa torinese che vuole pianificare una campagna, la strada più comune è affidarsi a un'agenzia di comunicazione che coordini anche l'acquisto degli spazi, o rivolgersi direttamente alle concessionarie dei mezzi locali."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Torino ha la quota più bassa d'Italia di agenzie che offrono pianificazione media, appena il 5%. Tra le quattro città con ricerche misurabili è seconda per domanda per agenzia, segno che le poche agenzie che lo fanno ricevono comunque una domanda proporzionalmente buona.",
-    "Rispetto a Bologna, che ha molte piccole sedi di pianificazione, Torino ne ha meno ma più grandi, con quasi cinque addetti ciascuna. Il mercato è concentrato in poche strutture, probabilmente legate agli investitori storici del territorio.",
-    "L'automotive è il settore torinese che più giustifica un centro media, con campagne per concessionarie e marchi su radio, affissioni e digitale. L'aerospazio pianifica raramente, l'edilizia con budget locali piccoli. Per questi ultimi la pianificazione può essere affidata all'agenzia di comunicazione, senza un centro media dedicato."
+    "Torino ha meno agenzie media di tutte le altre città: circa il 5%, contro circa il 20% a Bologna e circa il 15% a Milano e Roma."
    ]
   },
   {
-   "titolo": "Il centro media e le imprese torinesi",
+   "titolo": "La pianificazione media e le imprese torinesi",
    "paragrafi": [],
    "voci": [
     [
      "Automotive",
-     "Il settore auto è da sempre uno dei grandi investitori pubblicitari. Per concessionarie e gruppi di vendita locali il centro media pianifica radio, affissioni, digitale e stampa nelle settimane delle promozioni, e misura quante visite in salone ogni campagna produce."
+     "Per i concessionari e i fornitori locali la pianificazione riguarda soprattutto radio e affissioni nell'area metropolitana, stampa locale e campagne digitali nei periodi di lancio dei modelli."
     ],
     [
-     "Aerospazio e ferroviario",
-     "Investimenti rari e mirati: campagne istituzionali, presenza su testate economiche e di settore in occasione di fiere o anniversari. Il centro media seleziona pochi mezzi autorevoli invece di inseguire la copertura."
+     "Prodotti in metallo",
+     "La pianificazione è soprattutto stampa tecnica e portali di settore, con un calendario legato alle fiere. Raramente serve un centro media: basta un'agenzia che conosca le testate giuste."
     ],
     [
-     "Imprese edili specializzate",
-     "Budget piccoli, da concentrare bene. Radio locali, affissioni nei quartieri in cui l'impresa lavora, annunci digitali con un raggio preciso: la pianificazione evita di disperdere i soldi su un pubblico troppo ampio."
+     "Software e servizi informatici",
+     "Si pianifica quasi solo sul digitale: LinkedIn, Google, newsletter di settore. Conta la capacità di dividere il budget tra piattaforme in base ai risultati."
     ]
    ]
   }
@@ -1137,39 +1136,39 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "I centri media a Bologna",
    "paragrafi": [
-    "Le ricerche di un centro media a Bologna sono una decina al mese, come a Torino e a Roma. L'Istat conta in provincia circa 60 unità locali di concessionarie e centri media, con meno di due addetti ciascuna contro i 3,5 della media italiana: strutture piccole, spesso legate a mezzi locali."
+    "Su Google la keyword «centro media bologna» si ferma a una decina di ricerche al mese. Nella rilevazione di AgenziaGiusta.it, però, 16 agenzie bolognesi su 85 dichiarano di pianificare e acquistare spazi pubblicitari: circa il 20%, la quota più alta delle dieci città.",
+    "Le agenzie con clienti indicati sono nove, troppo poche per una percentuale affidabile."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "Le sedi di pianificazione media a Bologna sono piccole, meno di due addetti in media contro i 3,5 nazionali, ma più numerose di quanto la provincia farebbe pensare. È probabile che si tratti soprattutto di concessionarie di mezzi locali, radio, stampa e affissioni, più che di centri media che pianificano campagne nazionali.",
-    "Quasi un'agenzia su cinque della rilevazione offre il servizio, una quota alta, e lo abbina a grafica e siti. A Bologna la pianificazione sembra quindi un servizio integrato nell'offerta delle agenzie di comunicazione, adatto alle imprese che vogliono un unico interlocutore anche per l'acquisto degli spazi."
+    "Bologna ha la quota più alta di agenzie che pianificano media, più di Milano. È un dato inatteso per una città di queste dimensioni.",
+    "Avendo un sistema di mezzi locali solido, con quotidiani, radio e televisioni regionali, è probabile che molte agenzie bolognesi abbiano mantenuto la pianificazione come parte del mestiere, per clienti che fanno pubblicità soprattutto in Emilia-Romagna. È un'ipotesi coerente con un mercato di agenzie anziane, formate sulla pubblicità tradizionale.",
+    "Le agenzie che pianificano media sono legate soprattutto alla grafica (circa l'80%) e ai siti (circa il 75%): sono agenzie integrate, non centri media specializzati."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Bologna ha la quota più alta d'Italia di agenzie che offrono pianificazione media, quasi una su cinque, ma la domanda per agenzia più bassa tra le quattro città misurabili. È un servizio molto offerto e poco cercato.",
-    "Rispetto a Torino, che ha poche strutture grandi, Bologna ha molte sedi piccole, con meno di due addetti. È probabile che molte agenzie di comunicazione bolognesi includano l'acquisto degli spazi nel proprio servizio, senza che i clienti lo cerchino separatamente.",
-    "Per i macchinari e il packaging la pianificazione riguarda soprattutto fiere e stampa tecnica internazionale. L'elettronica pianifica su portali specializzati, la farmaceutica con autorizzazioni e vincoli. In tutti e tre i casi i mezzi sono specialistici, e un'agenzia che conosce le testate di settore vale più di un centro media generalista."
+    "Rispetto a Milano, dove la pianificazione è fatta anche da grandi strutture specializzate, a Bologna è un servizio delle agenzie di comunicazione. La quota di agenzie che lo offrono è più alta, circa il 20% contro circa il 15%."
    ]
   },
   {
-   "titolo": "Il centro media e le imprese bolognesi",
+   "titolo": "La pianificazione media e le imprese bolognesi",
    "paragrafi": [],
    "voci": [
     [
      "Macchinari e packaging",
-     "Gli investimenti pubblicitari si concentrano sulle fiere internazionali e sulla stampa di settore. Il centro media pianifica le uscite nei numeri speciali delle riviste, gli spazi nelle aree fieristiche e le campagne digitali rivolte ai visitatori registrati."
+     "La pianificazione è internazionale e di nicchia: riviste tecniche in più lingue, portali di settore, spazi pubblicitari nelle grandi fiere. Serve un'agenzia che conosca i mezzi dei settori clienti, dall'alimentare al farmaceutico."
     ],
     [
-     "Elettronica e apparecchiature elettriche",
-     "Pianificazione su portali tecnici, newsletter specializzate, piattaforme professionali. Pochi mezzi, molto mirati, e una misurazione precisa del costo di ogni contatto qualificato."
+     "Software e servizi informatici",
+     "Investimenti quasi tutti digitali, con budget divisi tra piattaforme e misurati in contatti. La pianificazione locale serve soprattutto per gli eventi in città."
     ],
     [
-     "Chimica e farmaceutica",
-     "Per i prodotti da banco la pianificazione segue regole e autorizzazioni; per i marchi istituzionali conta la stampa economica. Il centro media conosce i vincoli e sceglie i mezzi che li rispettano."
+     "Logistica",
+     "Le imprese logistiche pianificano poco al pubblico: stampa di settore, portali dei trasporti e, per chi assume molto, campagne di reclutamento su radio e siti locali."
     ]
    ]
   }
@@ -1639,40 +1638,37 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "I centri media a Padova",
    "paragrafi": [
-    "Le ricerche di un centro media a Padova sono troppo poche per essere misurate. L'Istat conta in provincia circa 50 sedi di concessionarie e centri media, con una media di due addetti e mezzo: un peso in proporzione superiore alla media nazionale, legato ai mezzi locali e regionali del Veneto.",
-    "Anche nella rilevazione il servizio è raro: lo offre circa un'agenzia su dieci."
+    "A Padova nessuno cerca su Google la keyword «centro media padova»: il volume è sotto la soglia misurabile. Tra le 84 agenzie padovane della rilevazione, sono 9 quelle che comprano spazi pubblicitari per i clienti, circa il 10%. Solo cinque indicano i propri clienti, e con cinque casi non si può calcolare una quota."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "Il contrasto tra poche agenzie che pianificano e molte sedi del settore si spiega guardando ai mezzi: il Veneto ha televisioni, radio e quotidiani regionali che contano ancora molto, e che generano un mercato di concessionarie locali più che di centri media.",
-    "Le poche agenzie che offrono pianificazione la abbinano a social e grafica. Per un'impresa padovana la pianificazione di mezzi locali può avere senso quando la clientela è regionale, come per i grossisti e la distribuzione; per chi esporta conviene un approccio diverso, orientato al digitale e alle fiere."
+    "A Padova nessuno cerca un centro media per nome. Le poche agenzie che pianificano lo fanno dentro un'offerta più ampia: circa il 90% gestisce anche i social, circa l'80% fa grafica.",
+    "Mancando una domanda esplicita, è probabile che per le imprese padovane la pianificazione sia una parte del lavoro dell'agenzia di comunicazione o di marketing, e non un servizio da cercare a parte. È un'ipotesi coerente con un mercato di imprese medie, con budget pubblicitari che raramente giustificano un fornitore dedicato."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Padova non mostra ricerche sufficienti per i centri media, e solo un'agenzia su dieci offre il servizio, una quota nella media. È il servizio meno diffuso della città. Le sedi censite dall'Istat sono invece più numerose della media, legate ai mezzi regionali.",
-    "Rispetto a Verona, l'altra città veneta, Padova ha sedi più piccole: due persone e mezza contro quattro. È probabile che a Verona i grandi investitori alimentari sostengano strutture più grandi, mentre a Padova il mercato sia fatto di concessionarie locali.",
-    "Per l'ingrosso la pianificazione su mezzi regionali ha senso, perché la clientela è spesso locale. Per la meccanica e la plastica, che esportano, la pianificazione riguarda soprattutto testate tecniche internazionali e fiere. Due mondi diversi che difficilmente lo stesso fornitore copre bene."
+    "Nel Nord-Est la pianificazione è più presente a Verona (circa il 15%) che a Padova. In Emilia, Bologna arriva a circa il 20%, il doppio."
    ]
   },
   {
-   "titolo": "Il centro media e le imprese padovane",
+   "titolo": "La pianificazione media e le imprese padovane",
    "paragrafi": [],
    "voci": [
     [
      "Prodotti in metallo",
-     "Le aziende meccaniche comprano spazi soprattutto in occasione delle fiere e sulle riviste tecniche. Il centro media confronta tariffe e diffusione reale delle testate, negozia pacchetti annuali e verifica le uscite."
+     "Si pianificano soprattutto riviste tecniche, portali della meccanica e cataloghi delle fiere di subfornitura. I budget sono piccoli e concentrati."
     ],
     [
      "Gomma e plastica",
-     "Pianificazione su portali e newsletter specializzate in materiali, con attenzione ai mercati esteri di destinazione. Pochi mezzi, scelti per la qualità del pubblico più che per i numeri."
+     "Pianificazione simile alla meccanica, con più attenzione alle testate dei settori clienti, come automotive, packaging e medicale, che a quelle della plastica."
     ],
     [
      "Commercio all'ingrosso",
-     "Per un grande grossista la pianificazione può includere radio e televisioni locali, affissioni lungo le strade industriali, campagne digitali per zona. Il centro media coordina i mezzi con le promozioni."
+     "La pianificazione serve a raggiungere i rivenditori: riviste di categoria, portali di settore, campagne digitali per zona geografica durante le promozioni stagionali."
     ]
    ]
   }
@@ -2142,39 +2138,37 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "I centri media a Verona",
    "paragrafi": [
-    "Le ricerche di un centro media a Verona non raggiungono la soglia minima di misura. L'Istat registra in provincia circa 35 sedi di concessionarie e centri media, con quattro addetti in media, poco più della media nazionale."
+    "Per la keyword «centro media verona» Google non registra un volume di ricerche apprezzabile. Eppure 11 delle 86 agenzie veronesi della rilevazione acquistano spazi per conto dei clienti, circa il 15%, una quota da città più grande. Sei di loro dichiarano con che clienti lavorano: troppo poche per una statistica."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "La dimensione delle sedi, superiore alla media, è il dato da cui partire. È probabile che si tratti di strutture legate ai grandi investitori alimentari del territorio, che hanno bisogno di pianificazione televisiva e radiofonica e possono sostenere strutture stabili. Una piccola provincia con pochi pianificatori ma ben strutturati è il segno di un mercato trainato da pochi clienti importanti.",
-    "Le agenzie della rilevazione che offrono il servizio lo abbinano soprattutto al web marketing: un segnale che anche a Verona la pianificazione si sta spostando verso il digitale, dove l'acquisto di spazi e la gestione delle campagne coincidono."
+    "Le agenzie veronesi che pianificano media sono legate soprattutto al web marketing (circa l'80%) e alla grafica (circa il 75%). Più che centri media tradizionali, sono agenzie che comprano spazi soprattutto sul digitale.",
+    "Avendo un tessuto di imprese alimentari e del vino che fanno pubblicità al consumatore, è probabile che a Verona ci sia più domanda di pianificazione che in altre città del Nord-Est, soprattutto nei periodi di vendita più forti. È un'ipotesi, coerente con la quota di agenzie che offrono il servizio, più alta di Padova."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Ricerche non misurabili, ma Verona è terza per presenza della pianificazione tra le agenzie, e le poche sedi censite dall'Istat sono grandi, quattro addetti in media.",
-    "Rispetto a Padova, Verona ha sedi più grandi e più agenzie che offrono pianificazione. È probabile che i grandi investitori alimentari della provincia sostengano strutture di pianificazione più solide, mentre Padova ha un mercato di concessionarie locali.",
-    "L'alimentare è il settore che più giustifica un centro media a Verona, con campagne televisive e radiofoniche nelle settimane chiave. La logistica pianifica per il reclutamento, il marmo su testate internazionali. Per i marchi alimentari veronesi la pianificazione è un mestiere specializzato, che richiede capacità di negoziazione con le concessionarie nazionali."
+    "Con circa il 15% di agenzie che pianificano media, Verona è alla pari con Milano e Roma e sopra Padova (circa il 10%)."
    ]
   },
   {
-   "titolo": "Il centro media e le imprese veronesi",
+   "titolo": "La pianificazione media e le imprese veronesi",
    "paragrafi": [],
    "voci": [
     [
      "Logistica",
-     "Pianificazione orientata al reclutamento e alla notorietà locale: radio, affissioni lungo le arterie di traffico, campagne digitali per area. Il centro media misura la resa in candidature."
+     "Pianificazione limitata: stampa di settore e campagne di reclutamento nelle zone dei poli logistici, su radio, siti e social locali."
     ],
     [
-     "Industria alimentare",
-     "È il settore veronese che investe di più in mezzi pubblicitari. Il centro media pianifica televisione, radio e digitale nelle settimane chiave, coordina le campagne con le promozioni nei supermercati e verifica che gli spazi acquistati vadano davvero in onda."
+     "Industria alimentare e delle bevande",
+     "È il settore che pianifica di più: televisione e radio per i marchi più grandi, digitale per tutti, stampa specializzata del vino, materiali nei punti vendita. Il calendario segue le stagioni di vendita."
     ],
     [
-     "Marmo e pietra",
-     "Riviste internazionali di architettura, cataloghi delle fiere, piattaforme digitali per progettisti. Il centro media negozia spazi in più paesi e lingue."
+     "Macchinari",
+     "Si pianifica attorno alle fiere: riviste tecniche nei mesi precedenti, spazi nei cataloghi, campagne digitali per portare visitatori allo stand."
     ]
    ]
   }
@@ -2642,39 +2636,38 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "I centri media a Roma",
    "paragrafi": [
-    "Le ricerche di un centro media a Roma sono una decina al mese. La struttura del settore è però importante: l'Istat conta in provincia circa 240 sedi di concessionarie e centri media, l'11% del totale italiano, con più di quattro addetti ciascuna."
+    "A Roma la keyword «centro media roma» raccoglie su Google appena una decina di ricerche al mese. Tra le 117 agenzie romane analizzate, 15 offrono la pianificazione degli spazi pubblicitari: circa il 15%.",
+    "Le agenzie con clienti indicati sono dieci: un numero piccolo, ma con un segnale chiaro, perché circa il 40% lavora soprattutto con grandi marchi."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "Il peso di Roma nella pianificazione si spiega con la presenza della televisione pubblica e di molti editori, insieme a grandi investitori pubblicitari come telecomunicazioni ed energia. È un settore che vive vicino ai mezzi, più che vicino ai clienti.",
-    "Le agenzie della rilevazione che offrono pianificazione la abbinano spesso alla pubblicità tradizionale, più che al digitale. È un profilo coerente con un mercato in cui televisione e radio contano ancora molto. Le ricerche online restano basse, perché questo tipo di servizio si assegna con gare e relazioni dirette."
+    "A Roma le agenzie che pianificano media sono più vicine ai grandi clienti di quanto accada per gli altri servizi. Sono legate alla pubblicità (circa l'85%) e alla grafica (circa l'85%): agenzie che seguono le campagne dall'idea all'acquisto degli spazi.",
+    "Avendo a Roma sede molte aziende pubbliche e grandi gruppi, oltre a una parte importante della televisione nazionale, è probabile che una quota delle agenzie media romane lavori per inserzionisti di grandi dimensioni, anche nella comunicazione istituzionale. È un'ipotesi, che si basa su dieci agenzie."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Roma è terza tra le quattro città misurabili per domanda di pianificazione per agenzia, e terza per parte di agenzie che offrono il servizio. È il servizio meno diffuso della città, come quasi ovunque.",
-    "Rispetto a Milano, Roma ha metà delle sedi e strutture più piccole, ma resta il secondo polo italiano. Le agenzie romane abbinano la pianificazione alla pubblicità tradizionale più che al digitale, coerentemente con il peso della televisione nella capitale.",
-    "Le telecomunicazioni sono il settore con i budget di pianificazione più alti, il cinema concentra gli investimenti nelle uscite, gli studi professionali pianificano poco. Per un'impresa media romana la pianificazione può essere affidata all'agenzia pubblicitaria, che a Roma spesso offre anche questo servizio."
+    "Roma ha la stessa quota di agenzie media di Milano, circa il 15%, ma le ricerche per città sono cinque volte meno. Rispetto a Napoli, la pianificazione è più legata ai grandi clienti."
    ]
   },
   {
-   "titolo": "Il centro media e le imprese romane",
+   "titolo": "La pianificazione media e le imprese romane",
    "paragrafi": [],
    "voci": [
     [
-     "Cinema e audiovisivo",
-     "La pianificazione di un'uscita cinematografica è intensa e breve: affissioni nelle grandi città, spazi nei cinema, campagne digitali, televisione per i titoli più grandi. Il centro media negozia spazi con settimane di anticipo e li sposta se la data cambia."
+     "Software e servizi informatici",
+     "Per chi vende alle imprese si pianifica sul digitale; per chi lavora con la pubblica amministrazione contano soprattutto la presenza agli eventi e le testate specializzate sull'innovazione pubblica."
     ],
     [
-     "Telecomunicazioni",
-     "Budget tra i più alti d'Italia, distribuiti su tutti i mezzi. Il lavoro del centro media è di ottimizzazione continua: dove si raggiunge il pubblico al costo più basso, quale mezzo porta più attivazioni, come cambiano le abitudini di visione."
+     "Servizi di supporto alle imprese",
+     "Gli organizzatori di eventi pianificano per riempire le sale: digitale mirato, affissioni nei giorni dell'evento, accordi con testate di settore. I call center pianificano soprattutto campagne di reclutamento."
     ],
     [
      "Studi legali e commercialisti",
-     "Investimenti limitati e mirati: stampa economica e giuridica, eventi, sponsorizzazioni. Il centro media sceglie testate autorevoli più che di grande diffusione."
+     "Pianificazione minima: guide professionali, stampa economica e giuridica, sponsorizzazioni di convegni."
     ]
    ]
   }
@@ -3142,39 +3135,37 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "I centri media a Firenze",
    "paragrafi": [
-    "Nessuno, a Firenze, cerca un centro media abbastanza spesso da comparire nelle statistiche di Google. Chi pianifica spazi pubblicitari in città lavora in strutture minuscole: una cinquantina di sedi in tutta la provincia, con un paio di persone ciascuna, poco più della metà della dimensione tipica italiana. Tra le agenzie fiorentine censite, appena una su otto si occupa di acquisto di spazi."
+    "«centro media firenze» è una ricerca che su Google quasi non esiste. Delle 86 agenzie fiorentine che abbiamo analizzato, 10 offrono pianificazione e acquisto di spazi, circa il 10%; sui loro clienti abbiamo informazioni solo per quattro, quindi non diamo percentuali."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "Su Google nessuno cerca un pianificatore di spazi a Firenze in modo misurabile, e le sedi del settore sono minuscole, due persone in media. Chi lo offre, tra le agenzie fiorentine, lo lega alla pubblicità classica: un mestiere tarato sui mezzi locali più che sulle grandi campagne.",
-    "Per i settori fiorentini la pianificazione media ha esigenze molto diverse: il lusso compra spazi su riviste internazionali, gli alberghi su piattaforme di viaggio digitali, gli studi professionali quasi niente. Un'ipotesi è che queste esigenze vengano coperte da centri media milanesi o da piattaforme digitali gestite internamente, lasciando poco spazio a un mercato locale."
+    "Le agenzie fiorentine che pianificano media sono legate soprattutto alla pubblicità (circa l'80%): sono agenzie pubblicitarie che comprano anche gli spazi per i propri clienti.",
+    "Avendo la città una forte domanda turistica internazionale, è probabile che per molte imprese fiorentine la pianificazione più importante sia quella digitale verso l'estero, che spesso gestiscono direttamente o con agenzie web. È un'ipotesi, coerente con la scarsa presenza di centri media tra le agenzie."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Nessuna ricerca misurabile e una diffusione del servizio nella media: a Firenze la pianificazione di spazi è un'attività marginale, che le poche agenzie interessate affiancano quasi sempre alla pubblicità classica.",
-    "Rispetto a Verona, che ha strutture di pianificazione più grandi legate all'alimentare, Firenze ha sedi piccole e un mercato frammentato. I settori fiorentini hanno esigenze di pianificazione molto diverse tra loro, difficili da servire per un'unica struttura locale.",
-    "Per la pelletteria la pianificazione riguarda riviste di moda internazionali, per gli alberghi piattaforme di viaggio digitali, per gli studi tecnici quasi niente. La pelletteria con un marchio proprio rappresenta il caso con più bisogno di pianificazione professionale, perché deve muoversi su mercati esteri con budget limitati."
+    "Rispetto a Bologna, che ha circa il doppio di agenzie che pianificano media, Firenze ha un mercato in cui questo lavoro resta dentro le agenzie pubblicitarie."
    ]
   },
   {
-   "titolo": "Il centro media e le imprese fiorentine",
+   "titolo": "La pianificazione media e le imprese fiorentine",
    "paragrafi": [],
    "voci": [
     [
      "Pelletteria",
-     "I marchi emergenti pianificano su riviste di moda italiane ed estere, piattaforme digitali e affissioni nelle città delle sfilate. Il centro media negozia spazi in più paesi e verifica che le uscite arrivino al pubblico giusto."
+     "Per i marchi propri la pianificazione è selettiva: riviste di moda, digitale mirato su pubblici interessati al lusso, spazi nelle fiere. Contano la qualità del contesto e delle testate più del numero di uscite."
     ],
     [
-     "Alberghi e strutture ricettive",
-     "La pianificazione si concentra sul digitale e sui metamotori di viaggio, con budget distribuiti per mercato di provenienza degli ospiti e per stagione. Il centro media analizza il rendimento di ogni canale in prenotazioni."
+     "Alberghi",
+     "La pianificazione è quasi tutta digitale e internazionale: campagne sui mercati da cui arrivano i turisti, nei mesi in cui prenotano."
     ],
     [
      "Studi di architettura e ingegneria",
-     "Investimenti rari: spazi su riviste specializzate in occasione di premi o mostre, presenza nei cataloghi degli eventi. La pianificazione è selettiva."
+     "Pianificazione quasi assente: gli studi preferiscono pubblicazioni e premi agli spazi a pagamento."
     ]
    ]
   }
@@ -3642,39 +3633,37 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "I centri media a Napoli",
    "paragrafi": [
-    "Una novantina di sedi tra concessionarie e pianificatori, con circa tre persone ciascuna: il mercato napoletano della compravendita di spazi pubblicitari è ridotto rispetto alla dimensione della provincia. Online, la domanda di un centro media non raggiunge un volume rilevabile, e solo un'agenzia su dieci tra quelle analizzate offre il servizio."
+    "La keyword «centro media napoli» non arriva a un volume misurabile su Google. Delle 95 agenzie napoletane della rilevazione, 10 dichiarano di acquistare spazi pubblicitari per i clienti; ne conosciamo i clienti solo per sette, un numero che non permette percentuali."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "Le sedi di pianificazione media a Napoli sono meno di quanto la provincia farebbe pensare, e solo un'agenzia su dieci offre il servizio. Le ricerche non sono misurabili. La spiegazione più probabile è che gli investitori più grandi del territorio pianifichino con centri media nazionali, mentre le imprese piccole comprano direttamente sulle piattaforme digitali o sui mezzi locali.",
-    "Le poche agenzie che offrono pianificazione la abbinano a siti e grafica. È un servizio integrato, adatto a chi vuole un unico fornitore anche per gli spazi pubblicitari locali, come radio e affissioni."
+    "A Napoli le agenzie che pianificano media sono soprattutto web agency: circa il 90% realizza anche siti. La pianificazione si fa soprattutto sul digitale, con campagne sui social e su Google.",
+    "Lavorando con clienti piccoli e medi, è probabile che le agenzie napoletane pianifichino soprattutto budget contenuti, dove non serve un centro media ma un'agenzia capace di gestire le piattaforme digitali. È un'ipotesi coerente con la clientela del mercato napoletano."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Napoli non ha ricerche misurabili per i centri media ed è tra le ultime città per quota di agenzie che offrono il servizio, una su dieci. È il servizio meno diffuso della città.",
-    "Rispetto a Bari, l'altra grande città del sud, Napoli ha sedi di pianificazione meno numerose in proporzione. Le grandi imprese campane pianificano probabilmente con centri media nazionali.",
-    "Per il commercio la pianificazione riguarda radio, affissioni e digitale locale, per la sartoria riviste di moda internazionali, per la formazione social e radio nei mesi delle iscrizioni. Le catene commerciali sono il cliente più tipico di un centro media napoletano, con campagne concentrate nei periodi di maggiore spesa."
+    "Rispetto a Roma, a Napoli la pianificazione è più digitale e meno legata ai grandi clienti; rispetto a Palermo, dove resta tradizionale, è più vicina al web."
    ]
   },
   {
-   "titolo": "Il centro media e le imprese napoletane",
+   "titolo": "La pianificazione media e le imprese napoletane",
    "paragrafi": [],
    "voci": [
     [
      "Commercio al dettaglio",
-     "Radio locali, affissioni, digitale geolocalizzato: per le catene di negozi e i centri commerciali il centro media costruisce piani concentrati nelle settimane di maggiore spesa, come i saldi e il Natale."
+     "La pianificazione è locale: campagne digitali su un raggio di pochi chilometri, radio locali, affissioni nelle zone commerciali, concentrate nei periodi di saldi e festività."
     ],
     [
      "Abbigliamento e sartoria",
-     "I marchi più strutturati pianificano su riviste di moda e piattaforme digitali internazionali. Il centro media seleziona mercati e testate in base ai paesi in cui l'azienda vende."
+     "Si pianifica soprattutto sul digitale, con campagne mirate a un pubblico interessato all'artigianato e al vestire su misura, anche fuori dall'Italia."
     ],
     [
      "Scuole e formazione",
-     "Pianificazione stagionale su social, motori di ricerca e radio locali nei mesi delle iscrizioni. Il centro media distribuisce il budget tra pubblici diversi e misura il costo per iscrizione."
+     "La pianificazione segue il calendario delle iscrizioni: digitale, radio e affissioni nei mesi che precedono i corsi."
     ]
    ]
   }
@@ -4142,39 +4131,37 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "I centri media a Bari",
    "paragrafi": [
-    "Le ricerche di un centro media a Bari sono così rare da non essere conteggiate. Il settore esiste comunque: una cinquantina di sedi tra concessionarie e pianificatori, di dimensione vicina alla media italiana e con un peso sulle imprese locali superiore a quello nazionale, legato alla radio e alla televisione regionale."
+    "Su Google, a Bari, la keyword «centro media bari» non viene cercata in modo misurabile. Delle 80 agenzie baresi analizzate, 9 si occupano anche di acquisto degli spazi; solo quattro indicano i clienti, e sulla clientela non si può dire niente di solido."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "Le sedi di pianificazione media a Bari sono più numerose della media italiana in proporzione alle imprese, con dimensioni vicine alla media. È probabile che si tratti di concessionarie di televisioni e radio regionali, che in Puglia hanno un pubblico ampio e fedele, e di operatori dell'affissione.",
-    "Le agenzie della rilevazione che offrono pianificazione sono poche, circa una su dieci, e la abbinano a grafica e web marketing. Per i grandi marchi del mobile, che investono su mezzi nazionali, la pianificazione è probabilmente affidata a centri media di Milano."
+    "A Bari la pianificazione media è un servizio di poche agenzie, legate soprattutto alla grafica (circa l'80%) e al web marketing (circa il 65%).",
+    "Concentrandosi quasi tutta la domanda di agenzie sulla ricerca «agenzia comunicazione bari», è probabile che anche chi ha bisogno di pianificare una campagna cerchi un'agenzia di comunicazione e non un centro media. È un'ipotesi coerente con il comportamento di ricerca della città."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Bari non ha ricerche misurabili per i centri media, e la proporzione di agenzie che hanno in listino il servizio è nella media. Le sedi censite dall'Istat sono più numerose della media, con dimensioni vicine a quella nazionale.",
-    "Rispetto a Napoli e Palermo, Bari ha un mercato della pianificazione più sviluppato in proporzione alle imprese, probabilmente sostenuto dalle televisioni e radio regionali pugliesi.",
-    "Per il mobile la pianificazione è nazionale, per l'alimentare legata alla distribuzione, per la ristorazione locale. I grandi marchi del mobile sono il cliente che giustifica un centro media, ma pianificano spesso con strutture milanesi; il mercato locale serve soprattutto le imprese medie."
+    "Come a Napoli, anche a Bari la pianificazione è un servizio di poche agenzie integrate. Manca però il legame con il sito che si vede a Napoli: qui contano di più la grafica e il web marketing."
    ]
   },
   {
-   "titolo": "Il centro media e le imprese baresi",
+   "titolo": "La pianificazione media e le imprese baresi",
    "paragrafi": [],
    "voci": [
     [
      "Mobili e arredo",
-     "I grandi marchi del distretto pianificano televisione e digitale a livello nazionale, con campagne nei periodi delle promozioni. Il centro media coordina gli spazi con le offerte dei negozi e misura le visite generate."
+     "La pianificazione segue i rivenditori e le fiere: riviste di arredamento, campagne congiunte con i negozi, digitale per chi vende anche al pubblico."
     ],
     [
-     "Industria alimentare",
-     "Pianificazione su mezzi nazionali per i marchi più noti e su mezzi esteri per l'export. Il centro media lavora spesso insieme alla distribuzione per le campagne nei punti vendita."
+     "Industria alimentare e delle bevande",
+     "Per chi vende al consumatore si pianificano radio, digitale e materiali per la grande distribuzione; per chi esporta, stampa di settore nei paesi di destinazione."
     ],
     [
-     "Ristorazione",
-     "Radio locali, affissioni, digitale geolocalizzato per i gruppi di ristorazione con più locali. Budget piccoli, gestiti con precisione."
+     "Software e servizi informatici",
+     "Pianificazione quasi solo digitale, con LinkedIn e Google come canali principali."
     ]
    ]
   }
@@ -4640,39 +4627,37 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "I centri media a Palermo",
    "paragrafi": [
-    "A Palermo il mercato della pianificazione pubblicitaria è il più piccolo tra le dieci città: una trentina di sedi in tutta la provincia, con due o tre persone ciascuna. Le ricerche online di un centro media non arrivano a un volume misurabile."
+    "A Palermo la keyword «centro media palermo» non ha un volume rilevabile su Google. Tra le 66 agenzie della città che abbiamo analizzato, 7 comprano spazi per i propri clienti; tre soltanto indicano chi sono i clienti."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "Un mercato minuscolo, fatto di poche agenzie che abbinano la pianificazione alla pubblicità tradizionale: un profilo legato a radio, televisioni locali e affissioni, più che al digitale.",
-    "L'ipotesi è che gli investitori siciliani più grandi, come le compagnie di navigazione e la grande distribuzione, pianifichino con centri media nazionali, mentre le imprese piccole comprano direttamente gli spazi. Per un'impresa locale la pianificazione resta utile quando si coordinano più mezzi nello stesso periodo, come per un'apertura o una campagna stagionale."
+    "A Palermo le agenzie che pianificano media sono soprattutto agenzie pubblicitarie: circa l'85% offre anche pubblicità. Il servizio resta legato ai mezzi tradizionali.",
+    "Avendo Palermo molte agenzie pubblicitarie rispetto alle altre città, è probabile che la pianificazione su affissioni, radio e televisioni locali sia ancora una parte importante del mestiere, per imprese che comunicano soprattutto in Sicilia. È un'ipotesi coerente con un mercato di piccole imprese locali."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Nessuna domanda misurabile e un'offerta nella media: a Palermo la pianificazione è un servizio di contorno, che le poche agenzie interessate legano alla pubblicità classica.",
-    "Rispetto a Bari, dove la pianificazione è più sviluppata grazie ai mezzi regionali, Palermo resta indietro. Gli investitori siciliani più grandi pianificano probabilmente con strutture nazionali.",
-    "Per la sanità privata la pianificazione riguarda i gruppi con più sedi, per il trasporto marittimo i mercati esteri da cui arrivano i turisti, per il commercio i centri commerciali. Il trasporto marittimo rappresenta il caso con le esigenze di pianificazione più complesse, con campagne mesi prima della stagione."
+    "Rispetto a Napoli, a Palermo la pianificazione è più tradizionale: le agenzie che la offrono vengono dalla pubblicità, non dal web."
    ]
   },
   {
-   "titolo": "Il centro media e le imprese palermitane",
+   "titolo": "La pianificazione media e le imprese palermitane",
    "paragrafi": [],
    "voci": [
     [
      "Studi medici e sanità privata",
-     "Per i gruppi sanitari con più sedi il centro media pianifica radio, stampa locale e digitale, con attenzione alle regole sulla pubblicità sanitaria. Le campagne si concentrano su servizi e periodi precisi."
-    ],
-    [
-     "Trasporto marittimo",
-     "Pianificazione stagionale su mezzi nazionali ed esteri, per raggiungere chi organizza le vacanze in Sicilia mesi prima della partenza. Il centro media distribuisce il budget tra mercati e canali in base alle prenotazioni."
+     "Pianificazione minima e soprattutto digitale, sulle ricerche locali e nei portali di prenotazione; i mezzi tradizionali si usano poco."
     ],
     [
      "Commercio al dettaglio",
-     "Radio e televisioni locali, affissioni, digitale per i negozi con più punti vendita e i centri commerciali. Budget piccoli, concentrati nei periodi di maggiore spesa."
+     "Affissioni, radio e televisioni locali restano importanti, insieme al digitale. La pianificazione si concentra su saldi, feste e stagione turistica."
+    ],
+    [
+     "Costruzione di edifici",
+     "Si pianifica all'apertura delle vendite: portali immobiliari, stampa locale, affissioni nella zona del cantiere."
     ]
    ]
   }
