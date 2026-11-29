@@ -3,7 +3,7 @@ import { citta, cittaComplete, completa, percorsoCitta, percorsoLocale } from "@
 import { percorsi, sito } from "@/content/sito";
 import { completo, verticali } from "@/content/verticali";
 
-const modificaPagineCitta = "2026-11-25";
+const modificaPagineCitta = "2026-11-30";
 
 // Sitemap generata dagli elenchi: verticali e pagine tipo + città entrano solo quando
 // sono complete (quelle con i segnaposto hanno il noindex e restano fuori).
