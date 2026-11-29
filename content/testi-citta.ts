@@ -255,42 +255,41 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
  ],
  "branding/milano": [
   {
-   "titolo": "Branding a Milano: la domanda più alta d'Italia",
+   "titolo": "Grafica e branding a Milano",
    "paragrafi": [
-    "Con circa 260 ricerche al mese Milano supera di quasi tre volte Roma, seconda. Il picco cade a dicembre, quando molte aziende preparano il rinnovo dell'immagine per l'anno nuovo. L'offerta è altrettanto concentrata: l'Istat conta in provincia circa 2.650 unità locali di grafici, quasi il 13% di quelle italiane.",
-    "Tra le agenzie di branding che indicano la data di fondazione, più di una su tre era attiva prima del 2000. La più antica risale agli anni Sessanta."
+    "A Milano la keyword «agenzia grafica milano» ha su Google in media 260 ricerche al mese, «agenzia branding milano» 90. Delle 133 agenzie milanesi della rilevazione, 89 offrono grafica e branding: circa il 65%.",
+    "Circa il 25% di queste agenzie lavora soprattutto con grandi marchi, la quota più alta delle dieci città."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "Milano domina le ricerche di branding con quasi tre volte il volume di Roma, e ha una concentrazione di grafici superiore di due terzi alla media nazionale. Le due cose si alimentano: dove ci sono molte aziende che lanciano prodotti, marchi e servizi, cresce una comunità di professionisti dell'immagine, che a sua volta attira altri clienti e altri talenti, anche dalle scuole di design della città.",
-    "Il picco di dicembre è un dettaglio interessante. Una spiegazione plausibile è che il rinnovo dell'immagine venga deciso a fine anno, quando si approvano i budget, per essere pronto con l'anno nuovo e con le fiere di inizio anno. Le aziende che pensano a un nuovo marchio farebbero bene a muoversi prima, quando gli studi sono meno carichi."
+    "Milano è l'unica città in cui «branding» è una ricerca con un volume vero: 90 al mese, contro una decina a Roma e quasi niente altrove. Nelle altre città chi ha bisogno di un'identità visiva cerca «grafica», o un'agenzia di comunicazione.",
+    "Usandosi la parola «branding» quasi solo a Milano, è probabile che qui ci sia una parte di aziende abituate a ragionare sull'identità di marca come progetto strategico, con naming, architettura dei marchi e linee guida, e non solo come logo. È un'ipotesi coerente con la quota di agenzie che lavorano per grandi marchi.",
+    "I costi per clic sono contenuti, 2,99 euro per la grafica e 2,88 per il branding: molto meno della web agency (5,41)."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Milano domina il branding per domanda assoluta e per ricerche per agenzia, prima tra le dieci città. Ha però una quota di agenzie che offrono branding tra le più basse, perché qui molte agenzie si specializzano su altri servizi e il branding è fatto da studi dedicati. Anche la clientela è diversa: meno di tre agenzie su dieci lavorano soprattutto con piccole imprese, la quota più bassa d'Italia.",
-    "Rispetto agli altri servizi della città il branding è a metà classifica per domanda. Il picco di dicembre lo distingue da comunicazione e pubblicità, che hanno il massimo a gennaio: il marchio viene deciso prima delle campagne.",
-    "Il software e le startup sono probabilmente i clienti più frequenti di branding a Milano, perché nascono e si rinnovano spesso. La finanza rinnova il marchio raramente ma con progetti grandi, il design ne fa una questione di identità professionale. Tre tempi diversi per lo stesso servizio."
+    "Rispetto a Torino, seconda città per grandi clienti (circa il 20%), Milano ha più ricerche e più agenzie orientate ai grandi marchi. Rispetto al Sud la distanza è netta: a Napoli e Bari quasi nessuna agenzia di grafica lavora soprattutto con grandi marchi."
    ]
   },
   {
-   "titolo": "Il branding e le imprese milanesi",
+   "titolo": "Grafica, branding e imprese milanesi",
    "paragrafi": [],
    "voci": [
     [
      "Finanza e assicurazioni",
-     "Il marchio di un istituto finanziario deve trasmettere solidità senza sembrare distante. Il lavoro di branding riguarda spesso i rinnovi dopo una fusione o un cambio di nome: nuovo logo, sistema cromatico, regole d'uso per filiali, app, documenti contrattuali e comunicazioni ai clienti."
+     "I progetti di identità del settore sono grandi e lunghi: rinnovo del marchio dopo una fusione, sistemi di identità per reti di filiali, linee guida per centinaia di materiali. Serve un'agenzia abituata a gestire molti interlocutori interni."
     ],
     [
      "Software e servizi digitali",
-     "Per una startup il branding arriva presto, spesso prima del prodotto finito. Nome, logo, interfaccia e tono di voce devono funzionare insieme, perché il marchio vive soprattutto dentro lo schermo: icone, colori dei pulsanti, messaggi di errore."
+     "Il branding di una software house lavora su nome, logo, interfaccia e illustrazioni in modo coerente, perché il prodotto stesso fa parte dell'identità. Spesso servono sistemi grafici pensati per crescere con l'azienda."
     ],
     [
-     "Design e servizi professionali",
-     "In una città piena di designer, il branding di uno studio professionale è una prova di competenza. Un'identità pulita, un sito che mostra il metodo, materiali coerenti per fiere e presentazioni dicono al cliente come lavorerà lo studio prima ancora del primo incontro."
+     "Design, fotografia e altri servizi professionali",
+     "Per gli studi l'identità visiva è un biglietto da visita professionale: deve essere coerente con il tipo di lavoro che fanno e con il gusto dei clienti che vogliono attirare."
     ]
    ]
   }
@@ -756,42 +755,40 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
  ],
  "branding/torino": [
   {
-   "titolo": "Il branding a Torino",
+   "titolo": "Grafica e branding a Torino",
    "paragrafi": [
-    "Torino è la terza città per ricerche di un'agenzia di branding, circa 70 al mese, con il picco a ottobre. I grafici sono numerosi: l'Istat ne conta in provincia circa 1.100 unità locali, oltre il 5% del totale italiano, un terzo in più di quanto peserebbe sulle imprese della provincia.",
-    "Tra le agenzie della rilevazione che dichiarano la nascita, circa una su quattro esiste da prima del 2000, ma l'età mediana è tra le più basse d'Italia: il ricambio è stato forte nell'ultimo decennio."
+    "A Torino la keyword «agenzia grafica torino» ha su Google in media 70 ricerche al mese; «agenzia branding torino» non ha un volume misurabile. Delle 114 agenzie torinesi della rilevazione, 84 offrono grafica e branding: circa il 75%.",
+    "Circa il 20% lavora soprattutto con grandi marchi, la seconda quota dopo Milano."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "Torino è terza per ricerche di branding e ha più grafici della media italiana. La tradizione del design industriale torinese, dalle carrozzerie alla grafica dei grandi marchi del Novecento, ha probabilmente lasciato in città una cultura del progetto visivo che sostiene ancora il mestiere.",
-    "Le agenzie però sono giovani, e il rapporto tra ricerche e offerta è basso. È un mercato in cui chi cerca ha molta scelta. Il picco di ottobre, come per la comunicazione, sembra legato al calendario delle imprese locali, che preparano nuove identità e cataloghi per le fiere dell'anno successivo."
+    "Il costo per clic di «agenzia grafica torino», 3,41 euro stimati, è il più alto delle dieci città per questa ricerca, più che a Milano (2,99), con un volume molto più basso.",
+    "Pagando così tanto per una ricerca rara, è probabile che le agenzie torinesi considerino la grafica un modo per entrare in un'azienda, da cui poi far nascere progetti più grandi. È un'ipotesi coerente con l'offerta: circa l'80% fa anche siti e circa l'80% gestisce i social."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Torino è terza in Italia per ricerche di branding, ma la domanda per agenzia è bassa, meno di una ricerca al mese, perché tre agenzie su quattro offrono il servizio. Quattro su dieci si rivolgono per lo più alle PMI, una quota inferiore alla media.",
-    "Tra i servizi della città il branding è uno dei più diffusi, terzo, ma nono per domanda per agenzia. Chi cerca un'identità visiva a Torino ha molta scelta, più che chi cerca comunicazione o marketing.",
-    "L'automotive rappresenta il caso in cui il branding torinese ha una tradizione storica, ma oggi il lavoro si sposta sui fornitori che vogliono farsi riconoscere. L'aerospazio chiede sistemi di identità rigorosi, l'edilizia identità semplici e visibili da lontano. Tre problemi grafici diversi, che le agenzie della città, con la loro tradizione nel design industriale, sono in grado di affrontare."
+    "Torino ha un mercato della grafica più giovane di Milano: circa il 45% delle agenzie è nato tra il 2011 e il 2020, e circa il 25% esisteva prima del 2000."
    ]
   },
   {
-   "titolo": "Il branding e le imprese torinesi",
+   "titolo": "Grafica, branding e imprese torinesi",
    "paragrafi": [],
    "voci": [
     [
      "Automotive",
-     "Torino ha una lunga storia di design industriale, e il branding nel settore auto ne porta il segno. Oggi il lavoro riguarda spesso i fornitori che vogliono farsi riconoscere: un marchio chiaro sugli imballi, sulla documentazione tecnica, sugli stand delle fiere internazionali."
+     "Per i fornitori della filiera la grafica riguarda soprattutto cataloghi tecnici, schede di prodotto, stand fieristici e presentazioni. Per chi lancia prodotti per l'elettrico o per nuovi settori, a volte serve un'identità nuova."
     ],
     [
-     "Aerospazio e ferroviario",
-     "Identità sobrie, precise, applicate a contesti molto diversi: documenti di gara, componenti marchiati, divise, veicoli. Il manuale d'uso del marchio diventa un documento tecnico vero e proprio, che fornitori e partner devono rispettare."
+     "Prodotti in metallo",
+     "Molte imprese hanno marchi disegnati decenni fa. Un lavoro di grafica spesso parte dal rinnovo del logo e prosegue con cataloghi, carta intestata, divise e insegne coerenti."
     ],
     [
-     "Imprese edili specializzate",
-     "Per un'impresa edile il branding si vede per strada: furgoni, ponteggi, cartelli di cantiere, abbigliamento da lavoro. Un'identità semplice e leggibile da lontano trasforma ogni cantiere in una pubblicità gratuita."
+     "Software e servizi informatici",
+     "L'identità visiva delle software house lavora molto sull'interfaccia del prodotto e sulle illustrazioni, oltre che sul logo. Servono agenzie che sappiano dialogare con designer di prodotto e sviluppatori."
     ]
    ]
   }
@@ -1254,42 +1251,40 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
  ],
  "branding/bologna": [
   {
-   "titolo": "Il branding a Bologna",
+   "titolo": "Grafica e branding a Bologna",
    "paragrafi": [
-    "Le ricerche online di un'agenzia di branding a Bologna sono circa 30 al mese, come a Firenze, con un picco in ottobre. L'Istat conta in provincia circa 530 unità locali di grafici, il 2,5% del totale italiano, un peso superiore di circa un terzo a quello di Bologna sulle imprese.",
-    "Le agenzie bolognesi di branding sono le più esperte tra le dieci città: età mediana di quasi venticinque anni, e circa il 30% di quelle che dichiarano la nascita era attivo prima del 2000."
+    "La keyword «agenzia grafica bologna» ha su Google circa 30 ricerche al mese. Delle 85 agenzie bolognesi della rilevazione, 63 offrono grafica e branding: circa il 75%.",
+    "Sono agenzie con una lunga storia: età media di circa 25 anni, la più alta delle dieci città per questo servizio."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "Le agenzie di branding bolognesi sono le più esperte d'Italia e i grafici della provincia sono più numerosi della media. È plausibile che il packaging, uno dei settori forti del territorio, abbia sostenuto per decenni una domanda costante di grafica: chi costruisce macchine per confezionare lavora con aziende che hanno bisogno di confezioni progettate.",
-    "Le ricerche online sono poche. In un mercato in cui le agenzie hanno clienti storici, il branding probabilmente passa più per le relazioni che per Google. L'abbinamento con la realizzazione di siti, nove agenzie su dieci, indica che l'identità visiva viene spesso progettata insieme alla presenza online."
+    "A Bologna la grafica si cerca pochissimo con il proprio nome e costa poco: 1,36 euro per clic stimati. È un servizio che quasi tutte le agenzie offrono e che pochi clienti cercano a parte.",
+    "Essendo agenzie anziane, è probabile che molte siano nate come studi grafici e siano poi diventate agenzie di comunicazione e web: oggi circa il 90% di quelle che offrono grafica realizza anche siti. È un'ipotesi coerente con l'età del mercato."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Quinta per domanda in rapporto alle agenzie e quarta per presenza del servizio, Bologna ha un mercato della grafica equilibrato. A distinguerla sono gli anni di attività, i più alti d'Italia, e una clientela divisa quasi a metà tra imprese piccole e clienti misti.",
-    "Rispetto a Firenze, l'altra città con agenzie di branding molto esperte e molti grafici, Bologna ha un orientamento più industriale: packaging e cataloghi tecnici, più che moda e ospitalità. Due tradizioni grafiche diverse, entrambe radicate nel territorio.",
-    "Per i macchinari il branding deve funzionare su prodotti che durano decenni, per l'elettronica su ciò che resta visibile di componenti nascosti, per la farmaceutica su confezioni regolate. Tra i tre settori, la chimica e farmaceutica è quello in cui la grafica ha i vincoli più severi, e richiede studi abituati a lavorare con le norme sull'etichettatura."
+    "Bologna ha meno agenzie di grafica orientate ai grandi marchi rispetto a Torino (circa il 5% contro circa il 20%) e una clientela simile a Firenze e Padova, con circa il 45-50% che lavora soprattutto con PMI."
    ]
   },
   {
-   "titolo": "Il branding e le imprese bolognesi",
+   "titolo": "Grafica, branding e imprese bolognesi",
    "paragrafi": [],
    "voci": [
     [
      "Macchinari e packaging",
-     "Il marchio di un costruttore compare su macchine che restano in funzione per vent'anni in fabbriche di tutto il mondo. Il branding deve essere riconoscibile su una targhetta metallica come su un'interfaccia touch, e reggere il passaggio delle aziende da una generazione all'altra."
+     "Per i costruttori di macchine la grafica è soprattutto informazione tecnica resa leggibile: cataloghi, manuali, interfacce delle macchine, stand. Per chi produce macchine per il packaging conta anche saper parlare di confezioni con i clienti."
     ],
     [
-     "Elettronica e apparecchiature elettriche",
-     "Molti prodotti finiscono dentro quelli di altri marchi. Il branding lavora su ciò che resta visibile: imballi, manuali, software di configurazione, portale per i rivenditori."
+     "Software e servizi informatici",
+     "Identità visive pensate per il digitale: logo, colori e sistemi grafici che funzionino su interfacce, presentazioni e social."
     ],
     [
-     "Chimica e farmaceutica",
-     "Il packaging è parte del prodotto e della sicurezza: etichette con informazioni obbligatorie, simboli di pericolo, codici per la tracciabilità. Il lavoro grafico deve conciliare riconoscibilità del marchio e norme stringenti."
+     "Logistica",
+     "Un'identità chiara si vede su mezzi, magazzini e divise. Il lavoro di grafica riguarda la decorazione della flotta, la segnaletica dei magazzini e una presentazione aziendale coerente."
     ]
    ]
   }
@@ -1752,42 +1747,40 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
  ],
  "branding/padova": [
   {
-   "titolo": "Il branding a Padova",
+   "titolo": "Grafica e branding a Padova",
    "paragrafi": [
-    "Una ventina di ricerche al mese, come a Napoli: la domanda di un'agenzia di branding a Padova è modesta, con un massimo a febbraio. I grafici della provincia sono circa 430 sedi secondo l'Istat, in proporzione poco più della media nazionale.",
-    "Il branding è il servizio padovano con le agenzie di più lunga esperienza. L'agenzia a metà della classifica ha circa ventidue anni, e le nate prima del 2000, tra il 2000 e il 2010 e dopo il 2010 si dividono quasi in parti uguali, un terzo ciascuna."
+    "La keyword «agenzia grafica padova» ha su Google circa 20 ricerche al mese. Delle 84 agenzie padovane della rilevazione, 62 offrono grafica e branding: circa il 75%.",
+    "Circa il 45% lavora soprattutto con piccole e medie imprese, circa il 10% soprattutto con grandi marchi."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "Le tre generazioni di agenzie quasi della stessa dimensione sono un segno di continuità: le storiche resistono, e ogni decennio ne sono nate di nuove. È un equilibrio raro, che altrove si è rotto a favore delle agenzie digitali più recenti. La domanda bassa fa invece pensare a imprese che cambiano raramente marchio, e che quando lo fanno si rivolgono a chi conoscono già.",
-    "Un'ipotesi sulla domanda bassa è che molte imprese padovane abbiano marchi nati decenni fa e li considerino parte della propria storia, rinviando il rinnovo. Quando lo affrontano, di solito in occasione di un passaggio generazionale o dell'ingresso in nuovi mercati, cercano agenzie che sappiano modernizzare senza cancellare."
+    "Il costo per clic di «agenzia grafica padova» è il più basso delle dieci città: 0,99 euro stimati. Quasi nessuna agenzia paga per farsi trovare su questa ricerca.",
+    "A Padova le agenzie che fanno grafica gestiscono quasi tutte anche i social (circa il 90%). Lavorando con imprese medie, è probabile che la grafica venga venduta soprattutto come produzione continua di materiali per i social e per le fiere, più che come progetto di identità. È un'ipotesi coerente con l'offerta."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Il branding padovano ha una domanda per agenzia tra le più basse, settima tra le città, e tre agenzie su quattro lo offrono. È uno dei servizi meno cercati della città, nono su undici misurabili.",
-    "Rispetto a Verona, l'altra città veneta, Padova ha più agenzie di branding in proporzione e meno ricerche. Il branding sembra un servizio molto offerto e poco richiesto, forse perché le imprese padovane rinnovano raramente il proprio marchio.",
-    "Per la meccanica il branding accompagna la modernizzazione di nomi storici, per la plastica dà forma a promesse di qualità e sostenibilità, per l'ingrosso trasmette affidabilità. I terzisti della meccanica sono probabilmente il pubblico con più potenziale, perché molti stanno passando da fornitori anonimi a marchi riconoscibili."
+    "Rispetto a Verona, Padova ha agenzie di grafica più legate ai social e meno anziane (circa il 30% esisteva prima del 2000, contro circa il 40%)."
    ]
   },
   {
-   "titolo": "Il branding e le imprese padovane",
+   "titolo": "Grafica, branding e imprese padovane",
    "paragrafi": [],
    "voci": [
     [
      "Prodotti in metallo",
-     "Molte imprese della meccanica padovana hanno nomi che sono sigle o cognomi, nati quando bastava il passaparola. Il branding lavora sul passaggio a un'identità moderna senza perdere la riconoscibilità costruita in decenni: un logo ridisegnato, un sistema per cataloghi e targhe, un sito coerente."
+     "Il lavoro di grafica più richiesto è il catalogo delle lavorazioni, insieme a una presentazione aziendale che faccia capire competenze e parco macchine."
     ],
     [
      "Gomma e plastica",
-     "Prodotti spesso anonimi, venduti ad altre industrie. Il branding dà forma a una promessa precisa, come la qualità costante o il materiale riciclato, e la rende visibile su imballi, schede tecniche e stand."
+     "Schede tecniche, cataloghi dei materiali, grafica per le fiere. Per chi produce oggetti di consumo con un proprio marchio, anche confezioni ed etichette."
     ],
     [
      "Commercio all'ingrosso",
-     "Il marchio di un grossista si vede su furgoni, magazzini, cataloghi, portale ordini. Un'identità ordinata trasmette affidabilità ai clienti, che scelgono un fornitore soprattutto per la puntualità."
+     "Per un distributore la grafica riguarda cataloghi stagionali, listini, materiali per i punti vendita dei clienti e una presentazione coerente dei marchi distribuiti."
     ]
    ]
   }
@@ -2250,42 +2243,40 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
  ],
  "branding/verona": [
   {
-   "titolo": "Il branding a Verona",
+   "titolo": "Grafica e branding a Verona",
    "paragrafi": [
-    "A Verona le ricerche di un'agenzia di branding sono circa 40 al mese, quarte in Italia, con il massimo a ottobre. L'Istat registra in provincia circa 410 sedi di grafici, una presenza leggermente superiore alla media nazionale.",
-    "Tra le agenzie veronesi di branding con una data di fondazione, quasi quattro su dieci sono attive dagli anni Novanta o prima. Le altre sono nate soprattutto dopo il 2010."
+    "La keyword «agenzia grafica verona» ha su Google circa 40 ricerche al mese, «agenzia branding verona» una decina. Delle 86 agenzie veronesi della rilevazione, 57 offrono grafica e branding: circa il 65%.",
+    "Circa il 40% esisteva già prima del 2000, la quota più alta delle dieci città per questo servizio."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "Le agenzie di branding veronesi lavorano quasi solo per piccole e medie imprese o per clientela mista: appena il 3% serve soprattutto grandi marchi. Le ricerche sono discrete per una città media, quarte in Italia, e i grafici sono un po' più numerosi della media.",
-    "L'ipotesi è che il branding a Verona sia trainato dal packaging alimentare e dai materiali per le fiere, due ambiti in cui l'immagine conta molto anche per le imprese piccole. Il picco di ottobre coincide con la preparazione delle confezioni e dei cataloghi per l'anno successivo."
+    "A Verona le agenzie di grafica sono le più anziane e le più legate al web marketing: circa l'85% lo offre, oltre al sito (circa il 90%). È una combinazione che non si vede nelle altre città, dove al secondo posto ci sono i social.",
+    "Essendo agenzie nate prima del web che hanno aggiunto presto le campagne online, è probabile che a Verona la grafica sia vista soprattutto come parte di un lavoro di marketing per vendere, legato ai prodotti e alle fiere. È un'ipotesi coerente con un tessuto di imprese alimentari e manifatturiere."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Verona ha la quota più bassa d'Italia di agenzie che offrono branding, due su tre, ma è quarta per domanda per agenzia. È un servizio relativamente raro e relativamente cercato. Un terzo delle agenzie lavora con piccole imprese, una quota bassa.",
-    "Rispetto a Padova, che ha più agenzie di branding e meno ricerche, Verona ha un mercato più equilibrato. Il packaging alimentare e i materiali per le fiere sostengono una domanda costante di grafica.",
-    "Per l'alimentare il branding è soprattutto packaging, per la logistica identità leggibili sui mezzi, per il marmo cataloghi e showroom. L'alimentare è il comparto in cui il branding ha l'impatto più diretto sulle vendite, perché la confezione decide l'acquisto sullo scaffale in pochi secondi."
+    "Verona ha meno agenzie di grafica che lavorano soprattutto con PMI rispetto a Padova (circa il 35% contro circa il 45%), e quasi nessuna con grandi marchi."
    ]
   },
   {
-   "titolo": "Il branding e le imprese veronesi",
+   "titolo": "Grafica, branding e imprese veronesi",
    "paragrafi": [],
    "voci": [
     [
      "Logistica",
-     "Camion, rimorchi, capannoni, divise: il marchio di un operatore logistico viaggia per le strade d'Europa. Il branding deve essere leggibile in movimento e da lontano, con pochi colori e forme semplici."
+     "Identità visiva per mezzi, magazzini e documenti. Per gli operatori che crescono per acquisizioni, serve unificare marchi diversi in un'immagine sola."
     ],
     [
-     "Industria alimentare",
-     "Il packaging decide la vendita sullo scaffale in pochi secondi. Il lavoro di branding comprende il marchio, la famiglia di confezioni, le informazioni obbligatorie in etichetta e l'adattamento ai mercati esteri, con lingue e regole diverse."
+     "Industria alimentare e delle bevande",
+     "È il settore in cui la grafica conta di più: etichette, confezioni, cataloghi. Per il vino l'etichetta è spesso il primo motivo per cui una bottiglia viene scelta, e deve rispettare regole precise su cosa riportare."
     ],
     [
-     "Marmo e pietra",
-     "L'identità di un'azienda della pietra parla di materia e di durata. Cataloghi stampati con cura, campionari, allestimenti degli showroom: il branding tocca oggetti fisici che i progettisti tengono sulla scrivania."
+     "Macchinari",
+     "Cataloghi tecnici, grafica per le fiere, manuali e interfacce. Per chi esporta, materiali adattati alle lingue e alle abitudini dei mercati principali."
     ]
    ]
   }
@@ -2747,42 +2738,41 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
  ],
  "branding/roma": [
   {
-   "titolo": "Il branding a Roma",
+   "titolo": "Grafica e branding a Roma",
    "paragrafi": [
-    "Seconda solo a Milano, Roma registra circa 90 ricerche al mese per un'agenzia di branding, con il massimo in ottobre. Nella provincia lavorano circa 1.700 sedi di grafici secondo l'Istat, l'8% del totale italiano.",
-    "Le agenzie romane di branding sono nate quasi tutte dopo il 2000: metà nel primo decennio del secolo, quasi quattro su dieci in quello successivo. Quelle con radici nel Novecento sono circa una su dieci."
+    "A Roma la keyword «agenzia grafica roma» ha su Google in media 90 ricerche al mese, «agenzia branding roma» una decina. Delle 117 agenzie romane della rilevazione, 85 offrono grafica e branding: circa il 75%.",
+    "Circa il 55% lavora soprattutto con piccole e medie imprese, circa il 15% soprattutto con grandi marchi. Solo circa il 10% esisteva prima del 2000."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "Le agenzie di branding romane sono molto giovani: quasi nove su dieci sono nate dopo il 2000. Le ricerche sono seconde solo a Milano, e i grafici sono in linea con la media nazionale. Il mercato sembra essersi formato con l'arrivo del digitale, più che dalla tradizione della grafica editoriale.",
-    "Quasi tutte le agenzie offrono anche siti e social, e lavorano per metà con imprese di dimensione contenuta. Per il cinema e l'audiovisivo, settore forte della città, il branding ha invece esigenze specifiche, come titoli, locandine e identità di festival, e richiede studi con esperienza nel settore."
+    "A Roma la grafica è un mestiere del primo web: circa il 50% delle agenzie è nato tra il 2000 e il 2010, e circa il 90% offre anche siti e social.",
+    "Essendo nate quando grafica e web andavano già insieme, è probabile che le agenzie romane vendano l'identità visiva come parte di un progetto digitale, con logo, sito e profili social realizzati insieme. È un'ipotesi coerente con l'età e con l'offerta.",
+    "Il costo per clic, 2,52 euro stimati, è basso rispetto alle altre ricerche romane: la concorrenza tra agenzie si concentra sul sito."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Roma è seconda in Italia per domanda di branding per agenzia, dopo Milano, ma tra le ultime per esperienza delle agenzie. Tra i servizi della città il branding è nono per domanda. Più della metà delle agenzie ha clienti soprattutto tra le PMI.",
-    "Rispetto a Milano, Roma ha meno della metà della domanda per agenzia e agenzie molto più giovani. Il branding romano sembra essersi sviluppato con il digitale, mentre quello milanese ha una tradizione più lunga legata al design.",
-    "Per il cinema il branding riguarda titoli, locandine e festival, per le telecomunicazioni sistemi di identità enormi, per gli studi professionali identità sobrie. Il cinema è l'ambito dove il branding romano ha competenze che altrove non si trovano, perché richiede di conoscere i codici visivi del settore."
+    "Roma ha agenzie di grafica molto più giovani di Milano (circa il 10% nate prima del 2000 contro circa il 35%) e meno orientate ai grandi marchi (circa il 15% contro circa il 25%)."
    ]
   },
   {
-   "titolo": "Il branding e le imprese romane",
+   "titolo": "Grafica, branding e imprese romane",
    "paragrafi": [],
    "voci": [
     [
-     "Cinema e audiovisivo",
-     "Ogni film, serie o festival ha la sua identità: titolo disegnato, palette, locandina, materiali per la stampa. Le case di produzione hanno a loro volta bisogno di un marchio che funzioni nei titoli di testa, sui siti di settore e nei mercati internazionali dei diritti."
+     "Software e servizi informatici",
+     "Identità visive per imprese che lavorano spesso con la pubblica amministrazione: chiare, sobrie, adatte a presentazioni e documenti di gara, oltre che al sito."
     ],
     [
-     "Telecomunicazioni",
-     "Marchi usati da milioni di persone ogni giorno, su schermi, bollette, negozi, router. Il branding qui è un sistema enorme di regole, che deve restare coerente quando cambiano offerte, tecnologie e canali."
+     "Servizi di supporto alle imprese",
+     "Per gli organizzatori di eventi la grafica è il prodotto: identità dell'evento, materiali, allestimenti, segnaletica. Serve un'agenzia veloce e capace di lavorare su molti formati."
     ],
     [
      "Studi legali e commercialisti",
-     "Molti studi nascono dall'unione di professionisti e portano nel nome una lista di cognomi. Il branding aiuta a trovare un'identità più semplice e riconoscibile, adatta al sito, ai documenti e alla carta intestata, senza perdere la sobrietà richiesta dalla professione."
+     "Identità sobria e riconoscibile per studi che vogliono distinguersi in un mercato molto affollato: logo, carta, presentazioni, sito."
     ]
    ]
   }
@@ -3244,40 +3234,38 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "Grafica e branding a Firenze",
    "paragrafi": [
-    "Le richieste su Google di un'agenzia di branding a Firenze sono poche, circa 30 al mese, con un picco insolito ad agosto, quando molte aziende pensano al rinnovo dell'immagine per la stagione successiva. L'offerta invece è ampia: secondo l'Istat la provincia conta circa 570 unità locali di grafici, quasi il 3% di quelle italiane e un terzo in più di quanto peserebbe sul totale delle imprese.",
-    "Le agenzie che offrono il servizio sono tra le più esperte d'Italia: età mediana superiore ai vent'anni, seconda tra le dieci città, e circa il 30% nata prima del 2000."
+    "La keyword «agenzia grafica firenze» ha su Google circa 30 ricerche al mese, con un picco insolito ad agosto. Delle 86 agenzie fiorentine della rilevazione, 65 offrono grafica e branding: circa il 75%.",
+    "Circa il 50% lavora soprattutto con piccole e medie imprese."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "Seconde in Italia per anni di attività, le agenzie fiorentine di grafica lavorano in una provincia che conta un terzo di grafici in più della media. Le scuole di design, moda e arte della città formano ogni anno nuovi professionisti dell'immagine, e una parte resta ad aprire il proprio studio.",
-    "Il picco delle ricerche in agosto è unico tra le città. Un'ipotesi è il legame con la moda e l'artigianato: le collezioni e i cataloghi dell'anno successivo si progettano in estate, e i laboratori che vogliono un'identità nuova devono averla pronta per i saloni autunnali e invernali."
+    "A Firenze la grafica è uno dei servizi più diffusi, e il costo per clic è tra i più bassi: 1,23 euro stimati.",
+    "Avendo il picco di ricerche ad agosto, è probabile che una parte della domanda venga da attività turistiche e commerciali che preparano materiali per la stagione autunnale, o da imprese che approfittano della pausa estiva per rinnovare l'immagine. È un'ipotesi, che con 30 ricerche al mese va presa con cautela."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Firenze è terza in Italia per percentuale di agenzie che propongono branding, e il branding è il secondo servizio più diffuso della città. La domanda per agenzia è nella media, quinta tra le città.",
-    "Rispetto a Bologna, l'altra città con agenzie di branding molto esperte, Firenze ha un orientamento più legato a moda, ospitalità e arte. Il picco estivo delle ricerche la distingue da tutte le altre città.",
-    "Per la pelletteria il branding crea marchi propri, per gli alberghi identità coerenti in ogni dettaglio, per gli studi tecnici identità rigorose. La pelletteria è il settore in cui il branding fiorentino può creare più valore, perché un marchio proprio permette a un terzista di vendere a prezzi molto più alti."
+    "Firenze ha una clientela simile a Bologna, con circa il 50% di agenzie di grafica che lavorano soprattutto con PMI e circa il 5% con grandi marchi."
    ]
   },
   {
-   "titolo": "Il branding e le imprese fiorentine",
+   "titolo": "Grafica, branding e imprese fiorentine",
    "paragrafi": [],
    "voci": [
     [
      "Pelletteria",
-     "Il passaggio più difficile per un'azienda che produce per altri è creare un marchio proprio. Il branding parte dalla storia dell'azienda e dalle sue lavorazioni per costruire un nome, un logo, un sistema di etichette e confezioni che regga il confronto con i marchi per cui l'azienda ha sempre lavorato."
+     "Per chi crea un marchio proprio, il lavoro di branding è decisivo: nome, logo, etichette, scatole e sacchetti devono comunicare qualità artigianale e reggere il confronto con marchi molto noti."
     ],
     [
-     "Alberghi e strutture ricettive",
-     "L'identità di un albergo si vede in ogni dettaglio: insegna, sito, menu, biglietti, cartellonistica interna. Un sistema grafico coerente rende riconoscibile una struttura anche piccola, e la distingue nelle foto che gli ospiti pubblicano."
+     "Alberghi",
+     "L'identità visiva di un albergo si vede in ogni dettaglio: logo, segnaletica, menu, materiali in camera, sito. Deve raccontare il carattere della struttura in una città con molta concorrenza."
     ],
     [
      "Studi di architettura e ingegneria",
-     "Il branding di uno studio di progettazione è asciutto e rigoroso: un logotipo, una griglia per le tavole di progetto, un modello per le presentazioni ai concorsi. La coerenza grafica comunica il metodo prima ancora dei progetti."
+     "Identità sobrie, spesso tipografiche, coerenti con lo stile progettuale dello studio, e impaginazione curata di portfolio e presentazioni per i concorsi."
     ]
    ]
   }
@@ -3738,42 +3726,40 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
  ],
  "branding/napoli": [
   {
-   "titolo": "Il branding a Napoli",
+   "titolo": "Grafica e branding a Napoli",
    "paragrafi": [
-    "Una ventina di ricerche al mese, come a Padova: la domanda di un'agenzia di branding a Napoli è contenuta, con il massimo a febbraio. Anche l'offerta di grafici è più bassa di quanto la dimensione della provincia farebbe pensare: l'Istat ne conta circa 550 sedi, il 2,6% del totale italiano, ma Napoli pesa molto di più sulle imprese del Paese.",
-    "Metà delle agenzie di branding con una data di fondazione è nata tra il 2000 e il 2010; circa una su sette lavorava già prima."
+    "La keyword «agenzia grafica napoli» ha su Google circa 20 ricerche al mese. Delle 95 agenzie napoletane della rilevazione, 77 offrono grafica e branding: circa l'80%, la quota più alta delle dieci città insieme a Bari.",
+    "Circa il 65% lavora soprattutto con piccole e medie imprese."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "Le agenzie di branding napoletane lavorano per due terzi con imprese di dimensione contenuta, e i grafici della provincia sono molto meno di quanto ci si aspetterebbe: il peso di Napoli sulle imprese italiane è più di una volta e mezza quello dei suoi grafici. Le ricerche sono poche.",
-    "L'ipotesi è che molte piccole imprese napoletane non considerino ancora il branding un investimento, e si affidino a soluzioni rapide o fatte in casa. Il mercato ha quindi spazio per crescere, soprattutto nel commercio e nella sartoria, dove un'identità curata fa una differenza visibile sul prezzo che il cliente è disposto a pagare."
+    "A Napoli quasi tutte le agenzie che fanno grafica realizzano anche siti (circa il 95%) e gestiscono i social (circa il 90%). La grafica non si vende da sola: è parte di un pacchetto.",
+    "Per una piccola impresa che parte da zero, l'agenzia napoletana fa probabilmente tutto insieme: logo, sito, profili social, in un unico progetto di avvio. È un'ipotesi, suggerita dalla clientela e da un mercato cresciuto nel primo decennio del web."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Napoli ha più di ogni altra città, in proporzione, agenzie che offrono branding, più di otto su dieci, e la quota più alta di agenzie di branding che servono soprattutto aziende piccole e medie. La domanda per agenzia è bassa, settima tra le città.",
-    "Rispetto a Firenze, che ha più grafici e agenzie più esperte, Napoli ha un mercato del branding molto diffuso tra le agenzie ma poco sostenuto dai professionisti indipendenti. Il branding è offerto quasi da tutte le agenzie, raramente da studi dedicati.",
-    "Per il commercio il branding rinnova insegne storiche, per la sartoria costruisce sistemi eleganti, per la formazione rende riconoscibili le scuole. La sartoria è l'ambito dove il branding napoletano può aumentare di più il valore, perché un'identità curata giustifica prezzi più alti sui mercati esteri."
+    "Napoli e Bari hanno la stessa quota di agenzie che offrono grafica, circa l'80%, e la stessa clientela. Le agenzie napoletane sono però più legate al sito."
    ]
   },
   {
-   "titolo": "Il branding e le imprese napoletane",
+   "titolo": "Grafica, branding e imprese napoletane",
    "paragrafi": [],
    "voci": [
     [
      "Commercio al dettaglio",
-     "Molti negozi napoletani sono attività di famiglia con insegne storiche. Il branding può rinnovarle senza cancellarne la memoria: un logo ridisegnato, una vetrina coerente, buste e confezioni che il cliente riconosce e porta in giro per la città."
+     "Insegne, vetrine, sacchetti, biglietti da visita, grafica per i social: per un negozio l'identità visiva si vede soprattutto in strada."
     ],
     [
      "Abbigliamento e sartoria",
-     "Un marchio sartoriale vive di dettagli: etichetta interna, gruccia, scatola, biglietto. Il branding costruisce un sistema elegante e coerente che comunichi artigianalità e prezzo senza bisogno di spiegarli."
+     "Per una sartoria il marchio deve parlare di tradizione e qualità: logo, etichette cucite, scatole, materiali per i clienti. È spesso il primo investimento quando si passa dal lavoro per terzi al proprio marchio."
     ],
     [
      "Scuole e formazione",
-     "Un'identità chiara rende una scuola riconoscibile tra molte offerte simili: logo, colori, modelli per presentazioni, materiali didattici, divise. Il branding serve anche a dare coerenza a sedi diverse."
+     "Identità riconoscibile per scuole ed enti di formazione, con materiali chiari per le famiglie: brochure dei corsi, segnaletica, grafica per gli open day."
     ]
    ]
   }
@@ -4233,42 +4219,40 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
  ],
  "branding/bari": [
   {
-   "titolo": "Il branding a Bari",
+   "titolo": "Grafica e branding a Bari",
    "paragrafi": [
-    "Le volte in cui si cerca un'agenzia di branding a Bari sono una decina al mese, come a Palermo. I grafici della provincia sono circa 310 sedi secondo l'Istat, meno di quanti ne avrebbe la provincia in proporzione alle imprese italiane.",
-    "Il profilo delle agenzie è diviso: un terzo esisteva prima del 2000, ma l'età mediana è tra le più basse d'Italia, perché molte sono nate dopo il 2010."
+    "A Bari quasi nessuno cerca su Google «agenzia grafica bari»: una decina di ricerche al mese. Ma 64 delle 80 agenzie baresi analizzate lavorano anche sulla grafica, circa l'80%, come a Napoli: nessuna città ha una quota più alta.",
+    "Circa il 65% lavora soprattutto con piccole e medie imprese. Il mercato è giovane: circa il 45% delle agenzie è nato tra il 2011 e il 2020."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "Otto agenzie baresi su dieci offrono grafica e branding, una delle quote più alte d'Italia, ma i grafici censiti dall'Istat sono meno della media. Le due cose si spiegano: il servizio è offerto quasi da tutte le agenzie di comunicazione, mentre i professionisti indipendenti sono meno numerosi che al nord.",
-    "Le agenzie lavorano per due terzi con piccole e medie imprese. Per il distretto del mobile, che vende in tutto il mondo, il branding è una leva importante per uscire dalla concorrenza sul prezzo. Un'ipotesi è che i grandi marchi del distretto lavorino con studi di Milano, e che le agenzie locali seguano soprattutto i produttori più piccoli."
+    "A Bari la grafica è il servizio di base di quasi tutte le agenzie, e si cerca solo attraverso «agenzia comunicazione bari». Anche le agenzie di comunicazione baresi, del resto, offrono quasi tutte grafica.",
+    "Essendo il mercato della grafica più giovane di quello della comunicazione in città, è probabile che a Bari molte agenzie recenti siano nate come studi grafici e si presentino oggi come agenzie di comunicazione. È un'ipotesi coerente con l'età e con le ricerche."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "In nessuna delle dieci città la grafica è così orientata ai clienti piccoli: quasi sette agenzie baresi di branding su dieci lavorano soprattutto per PMI. Solo Napoli ha una percentuale più alta di agenzie che offrono il servizio. La domanda online, al contrario, è tra le più deboli.",
-    "Rispetto a Napoli, che ha un mercato simile, Bari ha agenzie con un profilo di età doppio, con molte agenzie storiche e molte recenti. I grafici indipendenti sono meno numerosi della media in entrambe le città.",
-    "Per il mobile il branding distingue i produttori più piccoli, per l'alimentare lavora sulle etichette per l'estero, per la ristorazione costruisce identità fotografabili. Il mobile è l'ambito dove il branding barese ha il potenziale economico più alto, perché un marchio riconoscibile permette di uscire dalla concorrenza sul prezzo."
+    "Rispetto a Napoli, Bari ha agenzie di grafica più giovani nel decennio recente (circa il 45% nate tra il 2011 e il 2020) ma anche una quota più alta di agenzie storiche (circa il 35% prima del 2000, contro circa il 15%)."
    ]
   },
   {
-   "titolo": "Il branding e le imprese baresi",
+   "titolo": "Grafica, branding e imprese baresi",
    "paragrafi": [],
    "voci": [
     [
      "Mobili e arredo",
-     "Nel distretto del mobile imbottito convivono marchi internazionali e piccoli produttori. Il branding aiuta i secondi a distinguersi: un nome, un'identità, un catalogo che regga il confronto nei saloni del mobile, e materiali per i negozi che espongono i prodotti."
+     "Cataloghi, listini con varianti di tessuti, grafica per gli spazi espositivi dei rivenditori e per le fiere. Per chi vende con il proprio marchio, anche etichette e confezioni."
     ],
     [
-     "Industria alimentare",
-     "L'etichetta è il primo contatto con il consumatore, spesso straniero. Il branding lavora su confezioni che raccontino l'origine pugliese in modo credibile, rispettando le regole sulle denominazioni e sulle informazioni obbligatorie."
+     "Industria alimentare e delle bevande",
+     "Etichette e confezioni per pasta, olio, vino e conserve, che devono funzionare sullo scaffale e rispettare le regole su cosa riportare. Per chi esporta, adattamenti per i mercati esteri."
     ],
     [
-     "Ristorazione",
-     "Insegna, menu, piatti, divise, social: l'identità di un ristorante si vede ovunque. Un sistema coerente lo rende riconoscibile e fotografabile, due qualità che oggi portano clienti."
+     "Software e servizi informatici",
+     "Identità visive per imprese giovani che vogliono presentarsi come solide: logo, presentazioni, sito, materiali per gli eventi."
     ]
    ]
   }
@@ -4728,40 +4712,37 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "Grafica e branding a Palermo",
    "paragrafi": [
-    "A Palermo le ricerche di un'agenzia di branding sono molto poche, circa 10 al mese. Anche l'offerta di grafici è più contenuta che altrove: l'Istat conta in provincia circa 230 unità locali, circa l'1% del totale italiano, meno di quanto peserebbe in proporzione alle imprese.",
-    "Le agenzie della rilevazione che offrono il servizio hanno un'età mediana vicina ai vent'anni, e circa il 30% di quelle che indicano la data di nascita esisteva prima del 2000."
+    "Su Google la ricerca «agenzia grafica palermo» è quasi assente, una decina di volte al mese. Tra le agenzie palermitane analizzate la grafica è invece un servizio comune: la offrono 47 agenzie su 66, circa il 70%, e circa il 65% di queste lavorano in prevalenza per piccole e medie imprese."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "I grafici della provincia di Palermo sono meno della media nazionale, e le ricerche sono minime. Le agenzie che offrono branding, sette su dieci, lavorano per due terzi con le PMI, e il branding è il secondo servizio della città per esperienza delle agenzie.",
-    "L'ipotesi è che molte piccole imprese palermitane, soprattutto nel commercio, non considerino ancora l'identità visiva un investimento. Le occasioni non mancano: il centro storico rinnovato e la crescita turistica hanno portato nuovi negozi e locali, che hanno bisogno di un'immagine riconoscibile in un contesto molto competitivo."
+    "A Palermo la grafica è offerta quasi sempre insieme al sito: circa il 95% delle agenzie che la fanno realizza anche siti. È la combinazione più stretta delle dieci città, insieme a Napoli.",
+    "Lavorando con imprese piccole e locali, è probabile che a Palermo il lavoro di grafica riguardi soprattutto materiali concreti, come insegne, menu, volantini, grafica per i social, più che progetti di identità complessi. È un'ipotesi coerente con la clientela."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Palermo è penultima in Italia per domanda di branding per agenzia, e la presenza del servizio nei listini delle agenzie è sotto la media. È terza per quota di agenzie di branding che hanno clienti soprattutto tra le PMI.",
-    "Rispetto a Bari, Palermo ha meno agenzie di branding e grafici indipendenti ancora meno numerosi in proporzione. Il branding palermitano è un servizio poco sviluppato.",
-    "Per la sanità privata il branding è funzionale, per il trasporto marittimo un sistema di regole su superfici molto diverse, per il commercio insegne e vetrine. Il trasporto marittimo è l'ambito con il lavoro di branding più complesso, mentre il commercio del centro storico è quello con più clienti potenziali."
+    "Palermo ha meno agenzie che offrono grafica di Napoli e Bari (circa il 70% contro circa l'80%), con la stessa clientela fatta in prevalenza di PMI."
    ]
   },
   {
-   "titolo": "Il branding e le imprese palermitane",
+   "titolo": "Grafica, branding e imprese palermitane",
    "paragrafi": [],
    "voci": [
     [
      "Studi medici e sanità privata",
-     "Uno studio medico o un centro diagnostico ha bisogno di un'immagine che trasmetta fiducia: un logo chiaro, una segnaletica interna che orienti i pazienti, moduli e referti leggibili. Il branding in sanità è più funzionale che decorativo."
-    ],
-    [
-     "Trasporto marittimo",
-     "Compagnie di navigazione, servizi portuali, agenzie marittime. L'identità visiva deve funzionare su superfici molto diverse: la fiancata di una nave, un biglietto, un'app, un'uniforme. Il lavoro grafico qui richiede un sistema di regole rigoroso, pensato per durare decenni."
+     "Identità chiare e rassicuranti per poliambulatori e studi: logo, segnaletica interna, materiali informativi per i pazienti."
     ],
     [
      "Commercio al dettaglio",
-     "Per un negozio il branding è l'insegna, la vetrina, la busta, il cartellino del prezzo. Un'identità ben progettata rende riconoscibile anche una piccola attività in una via piena di negozi."
+     "Insegne, vetrine e materiali per i negozi, con attenzione a chi arriva in città da turista: grafica leggibile anche da chi non parla italiano."
+    ],
+    [
+     "Costruzione di edifici",
+     "Nome e identità dei progetti immobiliari, grafica dei cartelloni di cantiere, brochure di vendita con piantine e finiture."
     ]
    ]
   }
