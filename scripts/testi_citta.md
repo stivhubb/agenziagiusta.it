@@ -168,33 +168,29 @@ Sull'età, le web agency milanesi sono più anziane di quelle torinesi (circa il
 
 ### Il web marketing a Milano
 
-A Milano un'agenzia di web marketing si cerca circa 110 volte al mese, meno che a Roma ma più che in ogni altra città. La domanda ha il picco a gennaio. Rispetto alle agenzie che offrono il servizio è contenuta: poco più di una ricerca al mese ciascuna, segno di un mercato molto affollato.
+La keyword «agenzia web marketing milano» viene cercata su Google in media 110 volte al mese. Delle 133 agenzie milanesi della rilevazione, 97 offrono web marketing: circa il 75%.
 
-Tra le agenzie che dichiarano la nascita, una su tre era attiva prima del 2000; l'età mediana resta sotto i vent'anni.
-
+Circa il 20% di queste agenzie lavora soprattutto con grandi marchi, circa il 35% soprattutto con piccole e medie imprese.
 
 ### La nostra lettura
 
-Il contrasto è netto: tre agenzie su quattro offrono web marketing, ma le ricerche sono poco più di una per agenzia. A Milano il servizio è diventato una componente standard dell'offerta, e chi lo cerca trova una concorrenza fortissima. È probabile che molte imprese non cerchino "web marketing" come servizio a sé, ma lo trovino incluso quando chiedono un sito o una campagna.
+Il web marketing a Milano è offerto da circa il 75% delle agenzie, ma cercato con questo nome pochissimo: 110 ricerche al mese, contro 720 per «web agency milano». Chi vuole campagne online cerca più spesso un'agenzia di marketing o una web agency.
 
-L'abbinamento quasi totale con la realizzazione di siti conferma questa lettura. Per un'azienda la conseguenza pratica è che la scelta di un'agenzia di web marketing a Milano si gioca meno sulla presenza del servizio, che quasi tutti dichiarano, e più sulla capacità di misurare i risultati e di collegare le campagne alle vendite.
+Il costo per clic, però, è altissimo: 7,06 euro stimati. Su una ricerca così rara, un prezzo così alto indica che le agenzie la considerano tra le più vicine a un contratto. È probabile che chi la usa sappia già cosa vuole, campagne misurabili con un budget, e che per questo valga molto. È un'ipotesi coerente con il prezzo.
 
+Per un'azienda milanese conviene chiedere fin dall'inizio come verranno misurati i risultati: costo per contatto o per vendita, non solo clic e visite.
 
 ### I confronti
 
-Il web marketing a Milano ha la seconda domanda per agenzia tra le città, ma è il decimo servizio della città su dodici per questo indicatore. In altre parole, è un mercato grande ma affollato. Tre agenzie su quattro lo offrono, e più di un terzo lavora con aziende piccole e medie, una quota bassa rispetto al resto d'Italia.
-
-Il confronto con Roma è utile: a Roma le ricerche sono di più e le agenzie lavorano più spesso con piccole imprese. Milano sembra avere un web marketing più orientato ad aziende medie e grandi, con campagne complesse e budget più alti.
-
-Dei settori milanesi, il software è quello in cui il web marketing pesa di più, con metriche precise e test continui. La finanza lo usa con molti vincoli, il design con budget piccoli. Un'azienda tecnologica trova a Milano il mercato più competente, uno studio professionale rischia di pagare competenze che non le servono.
+Milano ha la quota più alta di agenzie di web marketing orientate ai grandi marchi, circa il 20%, contro circa il 10% di Roma e quasi nessuna a Napoli e Bari. Il costo per clic è secondo solo a Roma (8,22).
 
 ### Il web marketing e le imprese milanesi
 
-**Finanza e assicurazioni.** Il web marketing finanziario è fatto di imbuti lunghi: un contenuto informativo, un simulatore, una richiesta di consulenza, un appuntamento. Le campagne vanno misurate fino al contratto firmato, collegando i dati pubblicitari a quelli commerciali, e rispettando i limiti delle piattaforme sulla pubblicità di prodotti finanziari.
+**Finanza e assicurazioni.** Le campagne del settore sono soggette a regole sulle piattaforme, che chiedono verifiche per pubblicizzare servizi finanziari, e a vincoli sui messaggi. L'agenzia deve gestire budget alti con tracciamento preciso delle richieste di prodotti.
 
-**Software e servizi digitali.** Qui il web marketing è quasi una scienza: prove gratuite, sequenze di email, campagne di ritorno per chi ha visitato la pagina dei prezzi, test continui su testi e pagine. L'agenzia lavora su metriche precise, come il costo per cliente acquisito e il tempo necessario a rientrare dell'investimento.
+**Software e servizi digitali.** È il terreno classico del web marketing: campagne su Google e LinkedIn, contenuti scaricabili in cambio di contatti, automazioni che seguono il potenziale cliente fino alla demo. Si misura tutto in costo per opportunità commerciale.
 
-**Design e servizi professionali.** Campagne piccole e mirate per farsi trovare da chi cerca una competenza specifica, newsletter per mantenere i rapporti con i clienti, contenuti su LinkedIn per costruire autorevolezza.
+**Design, fotografia e altri servizi professionali.** Budget piccoli, campagne locali sulle ricerche di servizio e sui social con contenuti visivi. Conta saper scegliere pochi canali e misurare bene.
 
 ---
 
@@ -564,33 +560,29 @@ Torino ha più del doppio delle ricerche di Bologna e Padova, e un costo per cli
 
 ### Il web marketing a Torino
 
-Le ricerche di un'agenzia di web marketing a Torino sono circa 40 al mese, quante a Verona, con il massimo a febbraio. L'offerta è ampia rispetto alla domanda: mezza ricerca al mese per agenzia.
+A Torino la keyword «agenzia web marketing torino» ha in media 40 ricerche al mese su Google. Delle 114 agenzie torinesi della rilevazione, 78 offrono web marketing: circa il 70%.
 
-Le agenzie torinesi di web marketing sono le più giovani tra le dieci città. Metà di quelle che dichiarano la nascita è comparsa tra il 2011 e il 2020, e solo circa il 15% esisteva prima del 2000.
-
+Circa il 60% lavora soprattutto con piccole e medie imprese.
 
 ### La nostra lettura
 
-Due agenzie su tre offrono web marketing, ma le ricerche sono meno di una ogni due agenzie. Torino conferma la tendenza delle città del nord: il servizio è ovunque, ma raramente viene cercato con questo nome. Le agenzie che lo offrono lavorano quasi tutte con imprese di dimensione contenuta, il 58%, e quasi tutte realizzano anche siti.
+A Torino il web marketing è un servizio delle web agency: praticamente tutte le agenzie che lo offrono fanno anche siti, e circa il 90% gestisce i social. Il mercato è giovane, con un'età media di circa 16 anni.
 
-La giovane età delle agenzie, metà nate dopo il 2010, è coerente con un servizio che è cresciuto insieme alle piattaforme pubblicitarie digitali. La lettura pratica: a Torino il web marketing è spesso venduto come complemento del sito, e chi cerca campagne continuative dovrebbe chiedere come vengono misurati i risultati nel tempo.
+Offrendolo quasi sempre insieme al sito, è probabile che le agenzie torinesi propongano il web marketing come seguito naturale del progetto web: prima il sito, poi le campagne per portarci visitatori. È un'ipotesi coerente con l'offerta e con le ricerche, che a Torino vanno molto più su «web agency torino» (480).
 
+Il costo per clic, 4,84 euro stimati, è alto per 40 ricerche al mese.
 
 ### I confronti
 
-Il web marketing torinese ha una domanda per agenzia bassa, mezza ricerca al mese, quinta tra le dieci città, ed è tra i servizi della città con meno domanda. Le agenzie che lo offrono sono due su tre, meno che in quasi tutte le altre città, e lavorano per quasi sei su dieci con piccole imprese.
-
-Il confronto con Padova è utile: una quota simile di agenzie con piccole imprese, ma a Padova le ricerche sono quasi il doppio con meno della metà degli abitanti. Il web marketing torinese sembra più spesso venduto insieme al sito che cercato come servizio autonomo.
-
-Per il reclutamento nell'aerospazio e nella filiera dell'auto, il web marketing ha un'utilità spesso sottovalutata: campagne mirate per competenze tecniche. Per l'edilizia serve a portare richieste di preventivo, purché filtrate bene. Due usi molto pratici, diversi dalle campagne di vendita classiche.
+Rispetto a Milano, Torino ha più agenzie di web marketing che lavorano soprattutto con PMI (circa il 60% contro circa il 35%) e pochissime con grandi marchi, circa il 5%.
 
 ### Il web marketing e le imprese torinesi
 
-**Automotive.** Per una concessionaria il web marketing è un lavoro quotidiano: annunci dell'usato, campagne per i test drive, gestione dei contatti che arrivano dai portali. Per i fornitori della filiera, invece, si tratta di campagne su LinkedIn rivolte agli uffici acquisti e di contenuti scaricabili in cambio di un contatto.
+**Automotive.** Per i fornitori della filiera il web marketing è soprattutto LinkedIn e Google, con campagne mirate su ingegneri e responsabili acquisti di settori precisi, in più paesi e lingue.
 
-**Aerospazio e ferroviario.** Le campagne servono soprattutto a trovare persone: ingegneri, tecnici, saldatori certificati. Il web marketing lavora su annunci mirati per competenza e territorio, pagine carriere ben costruite e misura del costo di ogni candidatura.
+**Prodotti in metallo.** Campagne sulle ricerche di lavorazioni specifiche, come taglio laser o stampaggio, nella propria area e nei mercati vicini. Funzionano bene perché chi cerca una lavorazione precisa ha già un pezzo da far produrre.
 
-**Imprese edili specializzate.** Annunci su Google per le ricerche di lavori in casa, con pagine dedicate e moduli brevi. Il punto critico è la qualità dei contatti: filtrare le richieste fuori zona o fuori budget prima che arrivino al telefono del titolare.
+**Software e servizi informatici.** Contenuti utili in cambio di contatti, campagne per ruolo e settore, automazioni. Per chi vende ad aziende serve misurare quanti contatti diventano davvero clienti.
 
 ---
 
@@ -954,33 +946,29 @@ Tra le tre città con 210 ricerche al mese, Bologna ha il costo per clic più al
 
 ### Il web marketing a Bologna
 
-Le volte in cui si cerca un'agenzia di web marketing a Bologna sono circa 20 al mese, come a Napoli, con il picco a dicembre. La domanda è piccola rispetto all'offerta: tre agenzie su quattro della rilevazione offrono il servizio.
+La keyword «agenzia web marketing bologna» si ferma su Google a circa 20 ricerche al mese. Delle 85 agenzie bolognesi della rilevazione, 65 offrono web marketing: circa il 75%.
 
-Le agenzie bolognesi sono le più esperte d'Italia anche in questo campo: età mediana intorno ai ventiquattro anni, e quasi metà di quelle che indicano la data di nascita è nata nel primo decennio del secolo.
-
+Le agenzie di web marketing bolognesi sono anziane rispetto alle altre città: età media di circa 24 anni. Circa il 50% è nato tra il 2000 e il 2010.
 
 ### La nostra lettura
 
-Un servizio molto offerto e poco cercato, come in molte città del nord: il web marketing è ormai parte dell'offerta standard. A Bologna però colpisce l'età delle agenzie, le più alte d'Italia in questo campo. Molte sono nate nel primo decennio del secolo per fare siti, e hanno aggiunto le campagne quando le piattaforme pubblicitarie si sono diffuse, senza lasciare spazio a nuovi specialisti.
+A Bologna il web marketing è molto offerto e quasi mai cercato con questo nome. Il costo per clic, 3,79 euro stimati, è più basso che a Milano e Roma.
 
-L'ipotesi è che le agenzie nate con i primi siti abbiano seguito l'evoluzione del web, aggiungendo campagne e analisi dei dati, invece di lasciare spazio a nuovi specialisti. Il picco di dicembre è insolito, e potrebbe riflettere la pianificazione delle campagne di inizio anno legate alle fiere.
+Essendo agenzie nate in buona parte nel primo decennio del web, è probabile che a Bologna il web marketing sia cresciuto dentro agenzie di comunicazione e web già avviate, che lo hanno aggiunto ai clienti esistenti invece di cercarne di nuovi online. È un'ipotesi coerente con il basso investimento in annunci di tutte le agenzie della città.
 
+Circa il 95% di queste agenzie realizza anche siti e circa l'85% gestisce i social.
 
 ### I confronti
 
-Il web marketing bolognese ha una domanda per agenzia bassa, settima tra le città, ed è tra i servizi meno cercati della città, nonostante tre agenzie su quattro lo offrano.
-
-Rispetto a Verona, l'altra città con agenzie di web marketing molto esperte, Bologna ha meno ricerche e meno offerta. Le due città condividono un modello: agenzie nate con i primi siti, che hanno aggiunto il web marketing come estensione naturale del servizio.
-
-Dei settori bolognesi, i macchinari sono quelli che possono trarre più vantaggio da un web marketing ben fatto, con contatti alimentati nel tempo e consegnati alla rete commerciale. L'elettronica lavora su progettisti e uffici tecnici, la farmaceutica è limitata dalle piattaforme. Per quest'ultima il web marketing è più contenuto informativo che pubblicità.
+Bologna ha agenzie di web marketing più anziane di Torino (circa 24 anni contro circa 16) e una clientela simile a Padova, con circa il 50% che lavora soprattutto con PMI.
 
 ### Il web marketing e le imprese bolognesi
 
-**Macchinari e packaging.** I cicli di vendita durano mesi. Il web marketing alimenta il contatto nel tempo: un webinar tecnico, un caso di applicazione, una visita in fiera, una demo. Ogni passaggio viene tracciato, e la rete commerciale riceve contatti già informati.
+**Macchinari e packaging.** Campagne internazionali per paese e settore cliente, con contenuti tecnici, video delle macchine e moduli di contatto per i buyer. I risultati si misurano in richieste qualificate, non in volumi di traffico.
 
-**Elettronica e apparecchiature elettriche.** Campagne rivolte a progettisti e uffici tecnici, spesso su piattaforme professionali o su siti specializzati. Si misura quante schede tecniche vengono scaricate e quante richieste di campioni arrivano.
+**Software e servizi informatici.** Campagne su ricerche di soluzioni specifiche e su LinkedIn, con contenuti tecnici e webinar per generare contatti. Serve collegare le campagne al CRM per capire cosa porta clienti veri.
 
-**Chimica e farmaceutica.** Le piattaforme pubblicitarie limitano molto la promozione di farmaci e prodotti sanitari. Il web marketing lavora quindi su contenuti informativi, email agli operatori registrati e campagne istituzionali, sempre nel rispetto delle autorizzazioni.
+**Logistica.** Il web marketing di un operatore logistico lavora su ricerche molto precise, come magazzino conto terzi o trasporto refrigerato in una zona, e su campagne di reclutamento per autisti e magazzinieri.
 
 ---
 
@@ -1344,35 +1332,29 @@ Tra le tre città con lo stesso volume di ricerche, Padova (3,60 euro) sta tra F
 
 ## Padova · Agenzia di web marketing
 
-### Web marketing a Padova: ricerche e agenzie
+### Il web marketing a Padova
 
-Padova è terza in Italia per ricerche di un'agenzia di web marketing, con circa 70 al mese, dopo Roma e Milano. Il picco è a marzo e il minimo a dicembre: chi cerca questo servizio lo fa quando riparte la stagione commerciale. Le agenzie che lo offrono sono molte rispetto alla domanda, poco più di una ricerca al mese per agenzia.
+A Padova la keyword «agenzia web marketing padova» ha su Google in media 70 ricerche al mese, più che a Torino e Bologna. Delle 84 agenzie padovane della rilevazione, 66 offrono web marketing: circa l'80%.
 
-Circa una su cinque tra quelle che indicano l'anno di nascita esisteva prima del 2000; l'età mediana è intorno ai vent'anni, la quarta più alta tra le dieci città.
-
+Tutte, o quasi, realizzano anche siti, e circa il 90% gestisce i social. Circa il 50% lavora soprattutto con piccole e medie imprese.
 
 ### La nostra lettura
 
-Una domanda tra le più alte d'Italia in una città media, e un'offerta molto diffusa. È probabile che la forte presenza di imprese manifatturiere e commerciali di medie dimensioni crei una domanda di campagne misurabili, con budget contenuti e obiettivi chiari. Sono aziende abituate a ragionare su costi e risultati, e il web marketing offre proprio questo tipo di controllo.
+Padova cerca il web marketing più di città più grandi: 70 ricerche al mese contro 40 a Torino e 20 a Bologna. E paga molto per farsi trovare: 5,25 euro per clic stimati.
 
-Il picco di marzo e il minimo di dicembre seguono la stagione commerciale. Le agenzie realizzano quasi tutte anche siti: il web marketing viene spesso proposto come continuazione del progetto web. Per un'impresa che vende ad altre aziende conta la capacità di misurare i contatti fino all'ordine, un passaggio che molte campagne non arrivano a tracciare.
-
+Cercando di più il web marketing, è probabile che le imprese padovane abbiano più chiaro cosa vogliono dal digitale: contatti e vendite, più che immagine. È un'ipotesi coerente con il peso del marketing nelle ricerche della città.
 
 ### I confronti
 
-Padova è seconda in Italia per domanda di web marketing per agenzia, dopo Milano, e terza per quota di agenzie che lo offrono. Il web marketing padovano ha quindi un mercato vivace sia dal lato della domanda sia dell'offerta. Più della metà delle agenzie serve in prevalenza aziende piccole.
-
-Il confronto con Torino è utile: a Padova le ricerche sono quasi il doppio con meno della metà degli abitanti. In proporzione al numero di imprese, poche province esprimono una richiesta di campagne digitali così forte.
-
-Per la meccanica e la plastica le campagne cercano uffici acquisti di altre aziende, spesso oltre confine. Per l'ingrosso è soprattutto fidelizzazione dei clienti esistenti. La gomma e plastica rappresenta il caso in cui le campagne per paese e per lingua contano di più, insieme al lavoro prima e dopo le fiere.
+Rispetto a Verona, che ha meno ricerche, Padova ha agenzie di web marketing più giovani (circa il 20% esisteva prima del 2000, contro circa il 40%) e più orientate alle PMI.
 
 ### Il web marketing e le imprese padovane
 
-**Prodotti in metallo.** Carpenterie, minuterie, lavorazioni conto terzi: aziende che vivono di commesse da altre imprese. Il web marketing serve a generare contatti qualificati con campagne sulle ricerche tecniche, come il nome di una lavorazione o di una lega, e con pagine dedicate che raccolgono le richieste di offerta con disegni allegati.
+**Prodotti in metallo.** Campagne sulle ricerche di lavorazioni e materiali, schede su Google curate, campagne su LinkedIn per raggiungere i responsabili acquisti. Il punto è misurare quante richieste d'offerta arrivano davvero dalle campagne.
 
-**Gomma e plastica.** I clienti sono spesso esteri. Le campagne si fanno per paese e per lingua, misurando il costo di ogni contatto e quanti diventano davvero ordini. Contano le fiere di settore: il web marketing lavora prima, per fissare appuntamenti, e dopo, per riprendere i contatti raccolti allo stand.
+**Gomma e plastica.** Campagne internazionali sulle applicazioni del prodotto, non solo sul materiale: chi cerca un componente per l'automotive o per il medicale va raggiunto con il suo linguaggio.
 
-**Commercio all'ingrosso.** Per un grossista il web marketing è l'area riservata ai clienti, gli ordini online, le campagne email con i listini aggiornati. L'obiettivo è far ordinare di più e più spesso chi è già cliente, più che trovarne di nuovi.
+**Commercio all'ingrosso.** Per i grossisti con un negozio online per le imprese, il web marketing lavora su riacquisti e clienti inattivi: email automatiche, promozioni mirate, campagne per riportare chi ha smesso di ordinare.
 
 ---
 
@@ -1736,33 +1718,29 @@ Rispetto a Padova le web agency veronesi sono molto più anziane: circa il 45% n
 
 ### Il web marketing a Verona
 
-A Verona un'agenzia di web marketing si cerca circa 40 volte al mese, come a Torino, con il picco in marzo. L'offerta è ampia: quasi otto agenzie su dieci della rilevazione offrono il servizio.
+La keyword «agenzia web marketing verona» ha su Google in media 40 ricerche al mese. Delle 86 agenzie veronesi della rilevazione, 67 offrono web marketing: circa l'80%.
 
-Sono anche agenzie esperte, seconde in Italia per età mediana dopo Bologna. Quattro su dieci, tra quelle con una data di fondazione, lavoravano già prima del 2000.
-
+Sono agenzie con una storia lunga: circa il 40% esisteva prima del 2000.
 
 ### La nostra lettura
 
-Agenzie molto esperte, offerta ampia e poche ricerche: anche a Verona il web marketing è venduto soprattutto insieme al sito, a clienti già acquisiti. Per molte imprese il passaggio dal sito alle campagne avviene con la stessa agenzia, senza una nuova selezione, e questo spiega perché il servizio venga cercato poco online pur essendo molto praticato.
+A Verona, come per i siti, il web marketing è offerto da agenzie nate presto. Molte hanno aggiunto le campagne online a un lavoro di grafica e comunicazione cominciato prima del web.
 
-Un'ipotesi è che a Verona il web marketing sia stato aggiunto nel tempo da agenzie nate per fare siti, come estensione del servizio per clienti già acquisiti. Per la logistica e l'alimentare, dove i contatti vengono spesso da fiere e reti commerciali, il web marketing funziona meglio quando è collegato a questi momenti.
+Essendo agenzie anziane con clienti di lunga data, è probabile che a Verona il web marketing si venda soprattutto ai clienti già serviti, più che a nuovi clienti trovati online. È un'ipotesi; Google non indica un costo per clic per questa ricerca, segno che quasi nessuno compra annunci su di essa.
 
+Circa il 90% delle agenzie realizza anche siti, circa l'80% gestisce i social. Quasi nessuna lavora soprattutto con grandi marchi.
 
 ### I confronti
 
-Verona è quarta in Italia per domanda di web marketing per agenzia, e il web marketing è il secondo servizio più diffuso della città. Meno della metà delle agenzie lavora soprattutto per PMI.
-
-Rispetto a Bologna, che ha agenzie di web marketing ancora più esperte, Verona ha il doppio delle ricerche per agenzia. Il mercato veronese del web marketing è più vivace, probabilmente grazie all'alimentare che vende online.
-
-Per l'alimentare il web marketing segue la vendita online e il calendario delle feste, per la logistica richieste di quotazione e reclutamento, per il marmo campagne su architetti. L'alimentare è l'ambito dove il web marketing veronese ha più lavoro, con campagne che seguono il calendario delle feste.
+Verona ha agenzie di web marketing tra le più anziane, insieme a Bari, e una clientela più spostata sui clienti di ogni dimensione: circa il 45% lavora soprattutto con PMI.
 
 ### Il web marketing e le imprese veronesi
 
-**Logistica.** Campagne per raccogliere richieste di quotazione da aziende che cercano un nuovo partner, e campagne di reclutamento per i profili difficili da trovare. Il web marketing misura il costo di ogni contatto e quanti diventano contratti.
+**Logistica.** Campagne su ricerche di servizi precisi e zone, e campagne di reclutamento. Il web marketing serve anche a far conoscere i poli logistici alle aziende che cercano un magazzino.
 
-**Industria alimentare.** Per chi vende online il web marketing gestisce campagne sui marketplace e sui motori di ricerca, email ai clienti, promozioni stagionali. Per chi vende alla distribuzione lavora sulla notorietà del marchio nelle zone in cui il prodotto è presente.
+**Industria alimentare e delle bevande.** Per chi vende online, campagne sui prodotti nei periodi di regalo, email ai clienti, gestione dei marketplace. Per le cantine, campagne per visite e degustazioni.
 
-**Marmo e pietra.** Campagne mirate su architetti e studi di progettazione, per paese, con contenuti scaricabili come cataloghi e texture. Il web marketing alimenta la rete commerciale con contatti già interessati.
+**Macchinari.** Campagne internazionali in vista delle fiere per portare visitatori allo stand, e campagne continuative sui mercati esteri principali per raccogliere contatti.
 
 ---
 
@@ -2124,33 +2102,29 @@ Roma ha più del triplo delle ricerche di Milano, ma meno grandi clienti: circa 
 
 ### Il web marketing a Roma
 
-Roma è la prima città per ricerche di un'agenzia di web marketing, circa 170 al mese, con il picco in marzo. Il servizio è offerto da quasi nove agenzie su dieci nella nostra rilevazione.
+La keyword «agenzia web marketing roma» ha su Google in media 170 ricerche al mese, il volume più alto delle dieci città. Delle 117 agenzie romane della rilevazione, 101 offrono web marketing: circa l'85%, anche questa la quota più alta.
 
-Insieme a PR e video è il servizio romano con le agenzie di più lunga esperienza, anche se in assoluto restano giovani: la mediana è di circa vent'anni e solo una su sette lavorava prima del 2000.
-
+Circa il 60% lavora soprattutto con piccole e medie imprese, circa il 10% soprattutto con grandi marchi.
 
 ### La nostra lettura
 
-Roma è prima per ricerche di web marketing, ma il rapporto con l'offerta è basso, meno di due ricerche per agenzia: quasi nove agenzie su dieci offrono il servizio. È un mercato molto affollato, in cui il web marketing è diventato un servizio di base.
+Il costo per clic di «agenzia web marketing roma» è il più alto delle dieci città per questa ricerca: 8,22 euro stimati.
 
-Quasi sei agenzie su dieci lavorano con le PMI, e quasi tutte realizzano anche siti. L'ipotesi è che a Roma il web marketing sia richiesto soprattutto da attività locali, come studi professionali, cliniche, ristoranti e negozi, che vogliono contatti misurabili con budget contenuti.
+Pagando così tanto, è probabile che le agenzie romane considerino chi cerca web marketing un cliente pronto a spendere, con un budget pubblicitario da affidare. È un'ipotesi coerente con il mercato romano, dove le agenzie sono tante, molto simili tra loro (circa il 95% fa anche siti e social) e devono competere per ogni cliente.
 
+Per un'azienda romana, chiedere a più agenzie una proposta con obiettivi misurabili è il modo più semplice per distinguerle.
 
 ### I confronti
 
-Prima per domanda in rapporto alle agenzie e prima per diffusione del servizio: nel web marketing Roma guida entrambe le classifiche nazionali. Dentro la città, però, le campagne digitali sono solo all'ottavo posto per richieste, schiacciate dalla domanda enorme di siti.
-
-Rispetto a Padova, seconda per domanda tra le città, Roma ha più ricerche per agenzia e una clientela più orientata alle piccole imprese. Il web marketing romano è il più diffuso e il più cercato d'Italia.
-
-Per il cinema servono campagne di lancio costruite sugli interessi del pubblico, per le telecomunicazioni acquisizione su larga scala, per gli studi professionali campagne locali per servizi specifici. Le telecomunicazioni sono il settore con le campagne più industriali, gli studi professionali quello in cui un'agenzia piccola può dare risultati con budget contenuti.
+Roma ha più ricerche e un costo per clic più alto di Milano (110 ricerche, 7,06 euro). Ha però meno agenzie orientate ai grandi marchi: circa il 10% contro circa il 20%.
 
 ### Il web marketing e le imprese romane
 
-**Cinema e audiovisivo.** Campagne di lancio per film e serie, con pubblici costruiti sugli interessi: generi, attori, titoli simili. Il web marketing misura quante persone guardano il trailer, quante salvano la data di uscita, quante comprano un biglietto.
+**Software e servizi informatici.** Campagne su ricerche di soluzioni e su LinkedIn; per chi lavora con la pubblica amministrazione, presenza digitale mirata in vista di bandi ed eventi del settore pubblico.
 
-**Telecomunicazioni.** Campagne di acquisizione su larga scala, con test continui su offerte, testi e pagine di atterraggio. Ogni punto di conversione in più vale migliaia di nuovi clienti, e il lavoro è quasi industriale.
+**Servizi di supporto alle imprese.** Per gli organizzatori di eventi il web marketing serve a vendere iscrizioni e biglietti, con campagne a scadenza e promemoria automatici. Per i call center, soprattutto campagne di reclutamento.
 
-**Studi legali e commercialisti.** Campagne locali per servizi specifici, come una consulenza per partite IVA o una pratica di successione, pagine dedicate e richieste di contatto gestite rapidamente. Le regole deontologiche limitano i messaggi, non gli strumenti.
+**Studi legali e commercialisti.** Campagne locali sulle ricerche di materie precise, come diritto del lavoro o consulenza fiscale per imprese, con pagine dedicate e misura dei contatti.
 
 ---
 
@@ -2508,33 +2482,29 @@ Rispetto a Bologna, Firenze ha la stessa domanda e un costo per clic molto più 
 
 ### Il web marketing a Firenze
 
-A Firenze le ricerche di un'agenzia di web marketing sono circa 30 al mese, con il massimo a febbraio, quando gli albergatori preparano la stagione. Due agenzie su tre tra quelle censite offrono il servizio.
+La keyword «agenzia web marketing firenze» ha su Google in media 30 ricerche al mese. Delle 86 agenzie fiorentine della rilevazione, 58 offrono web marketing: circa il 65%, la quota più bassa delle dieci città.
 
-L'età mediana è di circa vent'anni, e circa un quarto delle agenzie con una data di fondazione esisteva prima del 2000.
-
+Circa il 50% lavora soprattutto con piccole e medie imprese.
 
 ### La nostra lettura
 
-Il picco di febbraio, quando gli albergatori preparano la stagione, è l'indizio più chiaro su chi cerca questo servizio a Firenze. Le agenzie che lo offrono lavorano soprattutto per piccole imprese, coerentemente con un tessuto di strutture ricettive e negozi.
+A Firenze il web marketing è meno diffuso tra le agenzie che altrove. È coerente con quello che si vede per altri servizi: le agenzie fiorentine offrono in media meno servizi di quelle delle altre città.
 
-Il turismo potrebbe spiegare la bassa domanda online: molte strutture ricettive affidano la propria visibilità digitale ai portali di prenotazione, pagando commissioni invece di investire in campagne proprie. Il web marketing diventa utile quando la struttura decide di ridurre la dipendenza dai portali, un passaggio che richiede competenze specifiche del settore alberghiero.
+Offrendo meno servizi per agenzia, è probabile che a Firenze un'impresa debba scegliere fornitori diversi per il sito e per le campagne più spesso che in altre città. È un'ipotesi, che conviene tenere presente quando si chiedono preventivi.
 
+Il costo per clic, 3,69 euro stimati, è basso rispetto a Milano e Roma.
 
 ### I confronti
 
-Firenze ha la quota più bassa d'Italia di agenzie che offrono web marketing, due su tre, ed è quinta per domanda per agenzia. Tra i servizi della città il web marketing è ottavo per domanda.
-
-Rispetto a Roma, dove il web marketing è offerto da quasi nove agenzie su dieci, Firenze ha un'offerta più ridotta. Coerentemente con il profilo delle web agency, le agenzie fiorentine sembrano più orientate all'immagine che alle campagne.
-
-Per la pelletteria il web marketing gestisce campagne per mercati esteri, per gli alberghi campagne stagionali e annunci di ritorno, per gli studi tecnici campagne locali. Gli alberghi sono il settore in cui il web marketing ha il ritorno più misurabile, confrontando il costo delle campagne con le commissioni dei portali.
+Rispetto a Bologna, Firenze ha meno agenzie che offrono web marketing (circa il 65% contro circa il 75%) e una clientela simile.
 
 ### Il web marketing e le imprese fiorentine
 
-**Pelletteria.** Per chi vende con un marchio proprio il web marketing gestisce campagne su social e motori di ricerca per mercati esteri, collaborazioni con creator, email ai clienti. Per chi produce per altri si concentra su LinkedIn e sulle fiere, con campagne prima degli eventi.
+**Pelletteria.** Per i marchi propri il web marketing lavora sulla vendita online internazionale: campagne sui prodotti per paese, gestione dei marketplace, recupero dei carrelli abbandonati.
 
-**Alberghi e strutture ricettive.** Il web marketing alberghiero è un lavoro stagionale e continuo: campagne di ricerca per date e tipologie di viaggio, annunci di ritorno per chi ha visitato il sito senza prenotare, gestione delle recensioni, email agli ospiti passati. Ogni euro investito va confrontato con la commissione che si sarebbe pagata a un portale.
+**Alberghi.** Campagne sulle ricerche degli alberghi e della città, nelle lingue dei mercati principali, per portare prenotazioni dirette. Si misura il costo di ogni prenotazione rispetto alla commissione dei portali.
 
-**Studi di architettura e ingegneria.** Campagne locali per i servizi ai privati, contenuti sui social professionali per farsi conoscere da altri progettisti e committenti, newsletter con i progetti recenti.
+**Studi di architettura e ingegneria.** Campagne mirate su servizi e zone, contenuti sui progetti realizzati. Budget piccoli, da concentrare dove arrivano davvero richieste.
 
 ---
 
@@ -2894,33 +2864,29 @@ Napoli ha la quota più alta di web agency delle dieci città e il costo per cli
 
 ### Il web marketing a Napoli
 
-A Napoli le ricerche di un'agenzia di web marketing sono una ventina al mese, come a Bologna, con il massimo in ottobre. Il servizio è offerto da oltre otto agenzie su dieci tra quelle censite, una delle quote più alte.
+La keyword «agenzia web marketing napoli» si ferma su Google a circa 20 ricerche al mese. Delle 95 agenzie napoletane della rilevazione, 77 offrono web marketing: circa l'80%.
 
-Meno di un'agenzia su dieci lavorava prima del 2000; più della metà è nata nel primo decennio del secolo.
-
+Circa il 75% lavora soprattutto con piccole e medie imprese e nessuna soprattutto con grandi marchi. Solo circa il 10% esisteva prima del 2000.
 
 ### La nostra lettura
 
-Più di otto agenzie su dieci offrono web marketing a Napoli, e quasi otto su dieci lavorano con le PMI. Le ricerche sono poche. Il servizio è diffuso e rivolto a un pubblico di imprese piccole.
+Le campagne online, a Napoli, le vende chi fa siti: tra le agenzie che offrono web marketing, praticamente nessuna rinuncia al sito. Con questo nome il servizio quasi non si cerca, e chi lo vuole passa da altre ricerche.
 
-Le agenzie sono nate quasi tutte dopo il 2000, e meno di una su dieci esisteva prima. È plausibile che il web marketing napoletano sia cresciuto con le piattaforme pubblicitarie dei social, molto usate dal commercio locale. Il picco di ottobre coincide con la preparazione delle campagne di fine anno e dei saldi.
+Con clienti piccoli e budget contenuti, le campagne finiscono probabilmente dentro un canone mensile che comprende anche social e manutenzione del sito, invece di essere vendute una per una. Lo diciamo come ipotesi: è quello che suggerisce un'offerta così compatta.
 
+Chi compra annunci su questa ricerca paga comunque 4,41 euro a clic, molto per una ventina di ricerche.
 
 ### I confronti
 
-Napoli è la città con la clientela più piccola per il web marketing, quasi otto agenzie su dieci servono PMI, ed è seconda per diffusione del servizio. In rapporto all'offerta, però, le ricerche sono poche: settimo posto su dieci.
-
-Rispetto a Palermo e Bari, che hanno mercati simili, Napoli ha il doppio delle ricerche, e rispetto a Bari agenzie un po' più giovani. Le tre città del sud condividono un web marketing rivolto alle piccole imprese, ma con storie diverse.
-
-Per il commercio il web marketing lavora su campagne locali, per la sartoria su clienti esteri, per la formazione su iscrizioni. Il commercio è l'ambito dove il web marketing napoletano ha più clienti, la sartoria quello in cui può dare i risultati economicamente più rilevanti.
+Napoli e Bari hanno la quota più alta di agenzie di web marketing che lavorano soprattutto con PMI, circa il 75%. Ma a Napoli le agenzie sono molto più giovani: circa il 10% esisteva prima del 2000, contro circa il 35% a Bari.
 
 ### Il web marketing e le imprese napoletane
 
-**Commercio al dettaglio.** Campagne con un raggio di pochi chilometri, annunci che portano in negozio, promozioni sui social per i saldi e le feste. Per chi vende anche online, campagne sui prodotti e gestione dei clienti che abbandonano il carrello.
+**Commercio al dettaglio.** Campagne locali per portare persone in negozio o sul negozio online, promozioni durante saldi e festività, email e messaggi ai clienti abituali.
 
-**Abbigliamento e sartoria.** Il web marketing porta clienti esteri: campagne in inglese su mercati scelti, pubblico costruito sugli interessi per la moda maschile e il su misura, email per i clienti che tornano a Napoli o ordinano a distanza.
+**Abbigliamento e sartoria.** Campagne sui prodotti per la vendita online, anche all'estero, con pubblici interessati all'artigianato e alla moda maschile su misura.
 
-**Scuole e formazione.** Campagne che seguono le finestre di iscrizione, pagine dedicate a ogni corso, risposte rapide alle richieste di informazioni. Si misura il costo di ogni iscritto, non solo dei contatti.
+**Scuole e formazione.** Campagne per raccogliere richieste di informazioni, con moduli brevi e risposte rapide. Si misura il costo per iscritto, non solo per contatto.
 
 ---
 
@@ -3280,33 +3246,27 @@ Rispetto a Napoli, Bari ha un quarto delle ricerche e un costo per clic che è c
 
 ### Il web marketing a Bari
 
-Le ricerche di un'agenzia di web marketing a Bari sono una decina al mese, come a Palermo. Il servizio è offerto da sette agenzie su dieci nella nostra rilevazione.
+Per la keyword «agenzia web marketing bari» Google stima una decina di ricerche al mese. Eppure 56 delle 80 agenzie baresi analizzate fanno campagne online, circa il 70%.
 
-Le agenzie sono esperte: terze in Italia per età mediana, con più di un terzo attivo già prima del 2000.
-
+Circa il 75% lavora soprattutto con piccole e medie imprese, e circa il 35% esisteva già prima del 2000.
 
 ### La nostra lettura
 
-Agenzie esperte e clienti piccoli, con un servizio offerto quasi sempre insieme al sito e cercato poco online: a Bari il web marketing è parte di un pacchetto, più che una specializzazione richiesta a parte.
+A Bari il web marketing quasi non si cerca con questo nome, e il costo per clic è il più basso delle dieci città: 1,37 euro stimati. Quasi nessuna agenzia compra annunci su questa ricerca.
 
-È plausibile che molte imprese baresi gestiscano direttamente le campagne sui social, con budget piccoli, e si rivolgano a un'agenzia solo quando i risultati non arrivano. Per la ristorazione e il commercio, il web marketing locale può dare risultati rapidi se ben impostato, con campagne geolocalizzate e misura delle prenotazioni.
-
+Concentrandosi la domanda di agenzie su «agenzia comunicazione bari», è probabile che a Bari il web marketing venga proposto dentro offerte di comunicazione più ampie, a clienti che non lo chiedono con questo nome. Lo fa pensare l'offerta, quasi sempre completa: siti nel 95% dei casi circa, social nel 90%. Ma è un'ipotesi.
 
 ### I confronti
 
-Tre agenzie baresi di campagne digitali su quattro lavorano per PMI, la seconda percentuale in Italia dopo Napoli. La domanda in rapporto all'offerta è invece la penultima, e il servizio è tra i meno cercati della città.
-
-Rispetto a Verona, che ha agenzie altrettanto esperte, Bari ha meno ricerche e una clientela più piccola. Le agenzie baresi di web marketing hanno la stessa storia di quelle veronesi, ma servono imprese di dimensioni diverse.
-
-Per il mobile il web marketing accompagna un ciclo di acquisto lungo, per l'alimentare gestisce la vendita online, per la ristorazione riempie i giorni vuoti. La ristorazione rappresenta il caso in cui il web marketing barese può dare risultati più rapidi, con campagne locali e misura delle prenotazioni.
+Bari ha, con Napoli, la quota più alta di agenzie di web marketing orientate alle PMI, ma agenzie più anziane, come Verona.
 
 ### Il web marketing e le imprese baresi
 
-**Mobili e arredo.** Campagne che portano i clienti nei negozi dei rivenditori, con localizzazione e offerte; per chi vende online, campagne di prodotto e gestione dei carrelli abbandonati. Il ciclo di acquisto di un divano è lungo, e il web marketing accompagna il cliente per settimane.
+**Mobili e arredo.** Campagne per i rivenditori e per il pubblico, con cataloghi online e campagne sui prodotti. Per chi vende all'estero, campagne per paese in vista delle fiere.
 
-**Industria alimentare.** Campagne sui marketplace e sui motori di ricerca per la vendita online, email ai clienti, promozioni nei periodi delle feste. Per l'estero, campagne per paese e lingua.
+**Industria alimentare e delle bevande.** Campagne per la vendita online, gestione dei marketplace, campagne sui mercati esteri per chi esporta.
 
-**Ristorazione.** Campagne locali per eventi e menu speciali, raccolta di contatti per le newsletter, gestione delle recensioni online. Si lavora sui giorni e sugli orari in cui il locale ha posti liberi.
+**Software e servizi informatici.** Campagne su ricerche di soluzioni e su LinkedIn per trovare clienti fuori dalla Puglia, con contenuti tecnici e casi di studio.
 
 ---
 
@@ -3662,31 +3622,27 @@ Palermo e Napoli hanno quasi la stessa quota di agenzie che fanno siti (circa il
 
 ### Il web marketing a Palermo
 
-Una decina di ricerche mensili, come a Bari, e un'offerta ampia: sette agenzie palermitane su dieci propongono campagne digitali, anche se pochi le cercano con questo nome.
+La keyword «agenzia web marketing palermo» ha su Google circa 10 ricerche al mese. Delle 66 agenzie palermitane della rilevazione, 47 offrono web marketing: circa il 70%.
 
+Circa il 65% lavora soprattutto con piccole e medie imprese, e il sito fa parte dell'offerta di tutte.
 
 ### La nostra lettura
 
-Sette agenzie palermitane su dieci offrono web marketing, e lavorano per due terzi con piccole e medie imprese. Le ricerche sono minime. Il servizio è diffuso e rivolto a imprese piccole.
+A Palermo il web marketing si cerca pochissimo, ma il costo per clic, 2,95 euro stimati, è più alto di quello di «agenzia comunicazione palermo» (1,63). Come per il marketing, le agenzie più digitali sono le più disposte a pagare per gli annunci.
 
-È plausibile che la domanda venga soprattutto dal turismo e dalla ristorazione, che hanno bisogno di campagne stagionali, e dalla sanità privata, che cerca pazienti per prestazioni specifiche. Con volumi di ricerca così bassi, è probabile che il servizio arrivi ai clienti più per passaparola e contatti diretti che attraverso Google.
-
+A Palermo le campagne arrivano probabilmente dopo il sito, quando l'impresa ha una vetrina online e vuole qualcuno che ci porti visitatori: lo suggerisce il fatto che le agenzie che le vendono fanno tutte anche siti, ma resta un'ipotesi.
 
 ### I confronti
 
-Palermo è nona per domanda di campagne digitali in rapporto alle agenzie, e terza per peso delle PMI tra i clienti di chi le offre.
-
-Rispetto a Napoli, che ha il doppio delle ricerche e una clientela ancora più piccola, Palermo ha un mercato del web marketing più ridotto. Le tre città del sud condividono un servizio rivolto alle piccole imprese.
-
-Per la sanità privata il web marketing lavora con piattaforme restrittive, per il trasporto marittimo sulle prenotazioni dirette, per il commercio con strumenti semplici. Il trasporto marittimo è il campo in cui il web marketing palermitano ha il valore economico più alto, perché ogni prenotazione diretta sottratta ai portali aumenta il margine.
+Palermo ha una clientela simile a Napoli e Bari, con circa il 65% di agenzie che lavorano soprattutto con PMI, e un costo per clic intermedio tra le due (4,41 a Napoli, 1,37 a Bari).
 
 ### Il web marketing e le imprese palermitane
 
-**Studi medici e sanità privata.** Campagne sui motori di ricerca per le prestazioni più richieste, pagine di prenotazione dedicate, promemoria per i controlli periodici ai pazienti che lo hanno chiesto. Le piattaforme pubblicitarie hanno regole restrittive sulla sanità, e un'agenzia esperta le conosce.
+**Studi medici e sanità privata.** Campagne locali su prestazioni precise, con pagine dedicate e prenotazione online. Le piattaforme pubblicitarie hanno regole specifiche per la salute, che l'agenzia deve conoscere.
 
-**Trasporto marittimo.** Il web marketing di una compagnia di navigazione lavora sulle prenotazioni dirette: campagne per tratta e per periodo, offerte per chi prenota in anticipo, email ai viaggiatori abituali. La concorrenza dei portali è forte, e conta ogni punto di conversione.
+**Commercio al dettaglio.** Campagne locali e, nelle zone turistiche, campagne in lingua per i visitatori nei mesi di maggiore afflusso.
 
-**Commercio al dettaglio.** Campagne locali sui social e su Google, raccolta di contatti con tessere fedeltà digitali, messaggi per le promozioni. Strumenti semplici e misurabili, adatti a budget piccoli.
+**Costruzione di edifici.** Campagne per raccogliere contatti di possibili acquirenti all'apertura delle vendite, con pagine di progetto e misura del costo per appuntamento.
 
 ---
 
