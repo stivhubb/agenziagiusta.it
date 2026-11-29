@@ -163,6 +163,9 @@ export default async function Pagina({ params }: PageProps<"/[slug]/[citta]">) {
         <p className="paragrafo">
           <Link href={`/${verticale.slug}/`}>Prezzi, attività e domande frequenti →</Link>
         </p>
+        <p className="paragrafo">
+          <Link href={`/${verticale.slug}/#cosa-chiedere`}>Cosa chiedere in un preventivo →</Link>
+        </p>
       </section>
 
       <BloccoBrief />

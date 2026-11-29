@@ -33,6 +33,13 @@ export const pubblicita: Testi = {
       "Il compenso dell'agenzia è distinto da due voci che spesso pesano di più: i costi di produzione, come le riprese di uno spot o la stampa dei manifesti, e l'acquisto degli spazi sui mezzi. Il costo dipende soprattutto dal numero di mezzi e di formati, dalla complessità della produzione e dalla durata della campagna. Per confrontare due preventivi conviene chiedere che le tre voci siano indicate separatamente.",
     ],
   },
+  preventivo: [
+    { termine: "Ideazione e produzione.", testo: "Il costo della creatività separato da quello di produzione di spot, foto e stampa." },
+    { termine: "Diritti d'uso.", testo: "Per quanto tempo, su quali mezzi e in quali paesi si possono usare immagini, musiche e volti di attori e modelli." },
+    { termine: "Acquisto degli spazi.", testo: "Chi compra i mezzi e con quale commissione." },
+    { termine: "Proposte e revisioni.", testo: "Quante idee vengono presentate e quante revisioni sono comprese." },
+    { termine: "Verifica dei risultati.", testo: "Come verrà misurato l'effetto della campagna." },
+  ],
   domande: [
     {
       domanda: "Che differenza c'è tra agenzia di pubblicità e agenzia di comunicazione?",

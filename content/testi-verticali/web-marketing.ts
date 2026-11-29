@@ -35,6 +35,13 @@ export const webMarketing: Testi = {
     ],
     nota: "Fasce elaborate da AgenziaGiusta.it, ottobre 2026: sono solo indicative e possono variare a seconda delle specifiche del servizio richiesto e dell'agenzia coinvolta.",
   },
+  preventivo: [
+    { termine: "Budget e account.", testo: "La spesa pubblicitaria separata dalla fee e gli account Google Ads e Meta intestati all'azienda." },
+    { termine: "Indicatori.", testo: "Costo per contatto o per vendita, non solo clic e visite." },
+    { termine: "Tracciamento.", testo: "Chi imposta il tracciamento delle conversioni e come viene verificato." },
+    { termine: "Ottimizzazione.", testo: "Ogni quanto le campagne vengono riviste e con quali test." },
+    { termine: "Durata e recesso.", testo: "Durata minima del contratto e preavviso per interromperlo." },
+  ],
   domande: [
     {
       domanda: "Che differenza c'è tra web agency e agenzia di web marketing?",

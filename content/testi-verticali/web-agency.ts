@@ -35,6 +35,13 @@ export const webAgency: Testi = {
     ],
     nota: "Fasce elaborate da AgenziaGiusta.it, ottobre 2026: sono solo indicative e possono variare a seconda delle specifiche del servizio richiesto e dell'agenzia coinvolta.",
   },
+  preventivo: [
+    { termine: "Piattaforma.", testo: "Quale CMS o piattaforma e-commerce viene usata, e perché." },
+    { termine: "Proprietà.", testo: "A chi restano dominio, hosting, codice, testi e accessi." },
+    { termine: "Dopo il lancio.", testo: "Costi di hosting, manutenzione e aggiornamenti di sicurezza." },
+    { termine: "SEO tecnica e misurazione.", testo: "Impostazione SEO, configurazione di Google Analytics 4 e banner per il consenso ai cookie conforme al GDPR." },
+    { termine: "Contenuti.", testo: "Chi scrive i testi e produce le immagini, e in quante lingue." },
+  ],
   domande: [
     {
       domanda: "Il sito resta di proprietà dell'azienda?",

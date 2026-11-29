@@ -39,6 +39,13 @@ export const videoFoto: Testi = {
     ],
     nota: "Fasce per i video elaborate da AgenziaGiusta.it, ottobre 2026: sono solo indicative e possono variare a seconda delle specifiche del servizio richiesto e della società di produzione coinvolta.",
   },
+  preventivo: [
+    { termine: "Riprese.", testo: "Quante giornate di ripresa e quali persone della troupe sono comprese." },
+    { termine: "Post-produzione.", testo: "Montaggio, musica, grafica, voce e numero di revisioni." },
+    { termine: "Formati.", testo: "Versioni consegnate per sito, social in verticale e televisione." },
+    { termine: "Diritti.", testo: "Musiche, attori, location e durata d'uso delle immagini." },
+    { termine: "Materiale grezzo.", testo: "Se le riprese non montate vengono consegnate." },
+  ],
   domande: [
     {
       domanda: "Che cosa incide di più sul costo di un video?",

@@ -34,6 +34,13 @@ export const creativita: Testi = {
       "Il compenso creativo è distinto dai costi di produzione dei materiali e dall'acquisto degli spazi pubblicitari. Dipende dal numero di formati e di mezzi, dal coinvolgimento di registi, fotografi o interpreti e dall'estensione dei diritti d'uso, cioè per quanto tempo, in quali paesi e su quali mezzi la campagna può essere diffusa.",
     ],
   },
+  preventivo: [
+    { termine: "Idee e revisioni.", testo: "Quante idee vengono proposte e quante revisioni sono comprese." },
+    { termine: "Cosa si consegna.", testo: "Solo il concept, bozzetti o file esecutivi pronti per la produzione." },
+    { termine: "Produzione.", testo: "Se è compresa o affidata ad altri fornitori, e a quali costi." },
+    { termine: "Diritti d'uso.", testo: "Della creatività e di immagini e musiche usate." },
+    { termine: "Chi lavora sul progetto.", testo: "Direttore creativo, copywriter, art director." },
+  ],
   domande: [
     {
       domanda: "Che differenza c'è tra agenzia creativa e agenzia di comunicazione?",

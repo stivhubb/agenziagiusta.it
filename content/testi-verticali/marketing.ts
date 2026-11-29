@@ -34,6 +34,13 @@ export const marketing: Testi = {
       "Il costo dipende dalle attività comprese, dal numero di canali e dalla durata dell'incarico. Restano a parte il budget pubblicitario e i costi di eventi, fiere e materiali. Per confrontare due proposte conviene chiedere il dettaglio delle attività e del tempo previsto per ciascuna.",
     ],
   },
+  preventivo: [
+    { termine: "Analisi iniziale.", testo: "Se l'analisi di mercato e dei concorrenti è compresa e che documento si riceve." },
+    { termine: "Il piano.", testo: "Obiettivi misurabili, canali, calendario e budget per canale." },
+    { termine: "Chi esegue.", testo: "Quali attività del piano realizza l'agenzia e quali fornitori esterni, a quali costi." },
+    { termine: "Budget dei mezzi.", testo: "La spesa pubblicitaria separata dal compenso dell'agenzia." },
+    { termine: "Report.", testo: "Indicatori seguiti e frequenza dei resoconti." },
+  ],
   domande: [
     {
       domanda: "Agenzia marketing o agenzia di comunicazione: che differenza c'è?",

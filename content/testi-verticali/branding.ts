@@ -34,6 +34,13 @@ export const branding: Testi = {
     ],
     nota: "Fasce elaborate da AgenziaGiusta.it, ottobre 2026: sono solo indicative e possono variare a seconda delle specifiche del servizio richiesto e dell'agenzia coinvolta.",
   },
+  preventivo: [
+    { termine: "Fasi e consegne.", testo: "Ricerca, eventuale naming, numero di proposte di logo e di revisioni." },
+    { termine: "Manuale d'uso.", testo: "Se il manuale del marchio è compreso e cosa contiene." },
+    { termine: "File consegnati.", testo: "Formati vettoriali e versioni per ogni uso, dalla stampa ai social." },
+    { termine: "Diritti e registrazione.", testo: "Cessione dei diritti sul marchio e verifica che sia registrabile, di solito con un consulente in proprietà industriale." },
+    { termine: "Applicazioni.", testo: "Se sono compresi biglietti da visita, sito, packaging o solo il logo." },
+  ],
   domande: [
     {
       domanda: "Che differenza c'è tra logo, identità visiva e brand?",

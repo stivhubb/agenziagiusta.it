@@ -34,6 +34,13 @@ export const prUfficioStampa: Testi = {
       "Il compenso dipende dal numero di notizie e di iniziative previste, dall'ampiezza dei media da seguire (locali, nazionali, di settore) e dall'organizzazione di eventi. Non è legato al numero di articoli usciti, perché la pubblicazione è una decisione delle redazioni.",
     ],
   },
+  preventivo: [
+    { termine: "Media e giornalisti.", testo: "A quali testate si rivolge l'agenzia, con esempi di uscite ottenute nel settore." },
+    { termine: "Cosa comprende la fee.", testo: "Comunicati, interviste, eventi stampa, gestione delle crisi." },
+    { termine: "Report.", testo: "Rassegna stampa e criteri con cui vengono valutate le uscite." },
+    { termine: "Uscite garantite.", testo: "Meglio diffidare di chi le promette: uno spazio garantito è pubblicità, non ufficio stampa." },
+    { termine: "Tempi.", testo: "Le relazioni con la stampa danno risultati nell'arco di mesi: conviene chiedere una durata minima realistica." },
+  ],
   domande: [
     {
       domanda: "Un'agenzia PR può garantire la pubblicazione di un articolo?",

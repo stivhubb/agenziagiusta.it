@@ -35,6 +35,13 @@ export const socialMedia: Testi = {
     ],
     nota: "Fasce elaborate da AgenziaGiusta.it, ottobre 2026: sono solo indicative e possono variare a seconda delle specifiche del servizio richiesto e dell'agenzia coinvolta.",
   },
+  preventivo: [
+    { termine: "Contenuti.", testo: "Quanti contenuti al mese e chi produce foto e video." },
+    { termine: "Sponsorizzazioni.", testo: "Il budget delle campagne separato dalla fee dell'agenzia." },
+    { termine: "Indicatori.", testo: "Copertura, interazioni, contatti e costo per contatto, non solo follower." },
+    { termine: "Account.", testo: "Pagine e account pubblicitari intestati all'azienda, non all'agenzia." },
+    { termine: "Moderazione.", testo: "Chi risponde a commenti e messaggi, e in quali orari." },
+  ],
   domande: [
     {
       domanda: "Il canone comprende la pubblicità a pagamento?",

@@ -38,6 +38,13 @@ export const seoSem: Testi = {
     ],
     nota: "Fasce elaborate da AgenziaGiusta.it, ottobre 2026: sono solo indicative e possono variare a seconda delle specifiche del servizio richiesto e dell'agenzia coinvolta.",
   },
+  preventivo: [
+    { termine: "Analisi iniziale.", testo: "Audit tecnico, analisi delle keyword e dei concorrenti." },
+    { termine: "Attività mensili.", testo: "Cosa viene fatto ogni mese su tecnica, contenuti e link, e da chi." },
+    { termine: "Indicatori.", testo: "Traffico organico, contatti e posizioni; meglio diffidare di chi garantisce il primo posto su Google." },
+    { termine: "SEM.", testo: "Budget delle campagne separato dalla fee e account intestato all'azienda." },
+    { termine: "Risposte AI.", testo: "Se viene seguita anche la presenza nelle risposte dei motori di ricerca con intelligenza artificiale, e come viene misurata." },
+  ],
   domande: [
     {
       domanda: "In quanto tempo si vedono i risultati?",

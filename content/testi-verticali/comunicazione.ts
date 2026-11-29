@@ -34,6 +34,13 @@ export const comunicazione: Testi = {
     ],
     nota: "Fasce elaborate da AgenziaGiusta.it, ottobre 2026: sono solo indicative e possono variare a seconda delle specifiche del servizio richiesto e dell'agenzia coinvolta.",
   },
+  preventivo: [
+    { termine: "Chi segue il lavoro.", testo: "Nomi e ruoli delle persone che lavoreranno davvero sul progetto e quanto tempo ci dedicano." },
+    { termine: "Cosa comprende la fee.", testo: "Strategia, ore di lavoro, numero di materiali o di uscite; e cosa resta a parte, come produzioni, stampa e acquisto di spazi." },
+    { termine: "Costi dei fornitori.", testo: "Se fotografi, video, stampa e mezzi sono fatturati al costo o con una percentuale per l'agenzia." },
+    { termine: "Come si misura.", testo: "Indicatori concordati all'inizio e ogni quanto arrivano i report." },
+    { termine: "Durata e recesso.", testo: "Durata minima del contratto e preavviso per interromperlo." },
+  ],
   domande: [
     {
       domanda: "Meglio un'agenzia unica o più fornitori specializzati?",

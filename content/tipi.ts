@@ -20,7 +20,7 @@ export type Blocco =
   | { domande: Domanda[] }
   | { link: { testo: string; href: string } };
 
-export type Sezione = { titolo: string; blocchi: Blocco[] };
+export type Sezione = { titolo: string; blocchi: Blocco[]; id?: string };
 
 // Attività e lavorazioni di un tipo di agenzia: gruppi con titolo, ogni voce con nome e spiegazione.
 export type Attivita = {
@@ -41,6 +41,8 @@ export type Testi = {
   attivita?: Attivita;
   mercato?: { testo: string[]; fonti?: Fonte[] };
   costi?: { testo: string[]; nota?: string };
+  // Cosa chiedere in un preventivo: sta solo nella pagina del servizio, le pagine con la città la linkano.
+  preventivo?: { termine: string; testo: string }[];
   domande?: Domanda[];
 };
 export type Pagina = Testi & { titolo: Titolo };

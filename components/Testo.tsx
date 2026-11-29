@@ -150,7 +150,7 @@ export function Testo({
       <div className={`testo${variante ? ` testo--${variante}` : ""}`}>
         {sezioni ? (
           sezioni.map((sezione) => (
-            <div key={sezione.titolo} className="testo__sezione">
+            <div key={sezione.titolo} id={sezione.id} className="testo__sezione">
               <h2 className="titolo-testo">{sezione.titolo}</h2>
               {sezione.blocchi.map((blocco, i) => (
                 <BloccoTesto key={i} blocco={blocco} />

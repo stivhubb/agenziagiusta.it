@@ -38,6 +38,13 @@ export const media: Testi = {
     ],
     nota: "Fasce elaborate da AgenziaGiusta.it, ottobre 2026: sono solo indicative e possono variare a seconda delle specifiche del servizio richiesto e dell'agenzia coinvolta.",
   },
+  preventivo: [
+    { termine: "Come è pagato il centro media.", testo: "Percentuale sugli acquisti o compenso fisso, e su quali voci si applica." },
+    { termine: "Sconti dei mezzi.", testo: "Se sconti e bonus ottenuti dagli editori vanno al cliente." },
+    { termine: "Obiettivi della pianificazione.", testo: "Copertura e frequenza dichiarate prima, non solo il numero di uscite." },
+    { termine: "Verifica.", testo: "Report di messa in onda e, per il digitale, strumenti di verifica di terzi su visibilità degli annunci e traffico fraudolento." },
+    { termine: "Dati e account.", testo: "A chi restano gli account pubblicitari e i dati delle campagne." },
+  ],
   domande: [
     {
       domanda: "Che differenza c'è tra agenzia media e agenzia creativa?",

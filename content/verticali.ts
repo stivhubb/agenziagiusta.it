@@ -82,6 +82,15 @@ export function sezioniVerticale(v: Verticale): Sezione[] {
         : [{ segnaposto: "[MERCATO: DA SCRIVERE]" }],
     },
     { titolo: v.h2.costi, blocchi: blocchiCosti(pagina) },
+    ...(pagina.preventivo
+      ? [
+          {
+            id: "cosa-chiedere",
+            titolo: "Cosa chiedere in un preventivo",
+            blocchi: ["Prima di firmare conviene chiedere che il preventivo risponda a questi punti.", { elenco: pagina.preventivo }],
+          },
+        ]
+      : []),
     // "Cosa fa"; poi il blocco sull'AI (content/ai-verticali.ts).
     ...pagina.sezioni,
     ...(ai[v.slug] ? [ai[v.slug]] : []),
