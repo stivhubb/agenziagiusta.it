@@ -421,23 +421,22 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "La SEO a Milano",
    "paragrafi": [
-    "Milano e Roma si contendono il primo posto: circa 390 ricerche al mese ciascuna per un'agenzia SEO. A Milano la domanda sale a marzo e si spegne ad agosto, il ritmo classico dei servizi alle imprese. Divise per le agenzie che offrono il servizio nella rilevazione fanno circa quattro ricerche e mezza a testa.",
-    "Le agenzie SEO milanesi sono le più giovani d'Italia per età mediana, circa quindici anni, e anche le più giovani tra tutti i servizi della città. Oltre metà di quelle che dichiarano la nascita è comparsa nel decennio 2011-2020, quando la SEO si è separata dal web design ed è diventata una specializzazione a sé."
+    "A Milano la keyword «agenzia seo milano» viene cercata su Google in media 390 volte al mese; «agenzia sem milano» si ferma a una decina. Delle 133 agenzie milanesi della rilevazione, 84 offrono SEO: circa il 65%.",
+    "È un mercato giovane: circa il 55% delle agenzie SEO milanesi è nato tra il 2011 e il 2020, e l'età media è di circa 15 anni."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "La giovane età delle agenzie, già vista nei numeri, ha una spiegazione plausibile: a Milano la SEO si è separata presto dalla realizzazione dei siti, dando vita a studi specializzati nati dopo il 2010, quando la concorrenza su Google è diventata abbastanza forte da richiedere professionisti dedicati. In una città con molte aziende che vendono online, la visibilità organica è diventata un mestiere a sé prima che altrove.",
-    "Allo stesso tempo, quasi tutte le agenzie che offrono SEO realizzano anche siti. Le due cose convivono: specialisti puri da una parte, agenzie che includono la SEO nei progetti web dall'altra. Per un'azienda la distinzione conta, perché una SEO inclusa nel sito copre di solito le basi tecniche, mentre una SEO continuativa richiede contenuti, analisi e aggiornamenti mensili."
+    "Un clic su «agenzia seo milano» costa in media 8,66 euro, quasi tre volte la comunicazione (2,92). Le agenzie SEO pagano molto per comparire tra gli annunci, cioè nel canale che vendono come alternativa agli annunci stessi.",
+    "Pagando così tanto, è probabile che le agenzie milanesi considerino un cliente SEO molto redditizio, perché il lavoro dura nel tempo, con un canone mensile per mesi o anni. È un'ipotesi coerente con il prezzo e con l'offerta: circa il 95% realizza anche siti, circa il 90% fa web marketing.",
+    "Quasi nessuno cerca «SEM», la sigla che indica la pubblicità sui motori di ricerca: le imprese chiedono la SEO per nome e la pubblicità come «campagne Google» o web marketing."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "La SEO milanese ha la domanda per agenzia più alta d'Italia, quasi cinque ricerche al mese, ma le agenzie più giovani. È un mercato in cui la domanda è cresciuta prima che si consolidasse l'offerta. Meno della metà delle agenzie serve in prevalenza aziende piccole, la quota più bassa tra le dieci città.",
-    "Tra i servizi della città la SEO è a metà classifica per domanda e per diffusione. Il confronto con la web agency è utile: le ricerche di web agency sono quasi il doppio, e le agenzie che offrono SEO quasi tutte fanno anche siti. La SEO viene spesso venduta come parte del progetto web.",
-    "Dei settori milanesi, la finanza ha i requisiti più severi da parte di Google sui contenuti, il software la competizione più forte sulle ricerche, il design le ricerche più locali. Tre problemi diversi: un'agenzia SEO generalista difficilmente li risolve tutti con la stessa efficacia."
+    "Milano e Roma hanno lo stesso volume di ricerche, 390 al mese, ma a Milano gli annunci costano di più (8,66 euro contro 7,86). Solo Verona supera Milano, con 8,77 euro su un volume molto più basso."
    ]
   },
   {
@@ -446,15 +445,15 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "voci": [
     [
      "Finanza e assicurazioni",
-     "Google tratta i contenuti su denaro e salute con un'attenzione particolare: premia chi dimostra competenza, autori riconoscibili, fonti citate. Per una banca o una compagnia la SEO significa quindi guide firmate da esperti, glossari, simulatori, e una revisione costante perché tassi e normative cambiano."
+     "La SEO nel settore finanziario è molto competitiva e richiede contenuti affidabili e verificati: Google è particolarmente severo con le pagine che parlano di soldi e salute. Servono competenza tecnica e un lavoro editoriale controllato dalla compliance."
     ],
     [
      "Software e servizi digitali",
-     "Le ricerche di un software sono spesso confronti: \"alternativa a\", \"migliore per\", \"prezzi\". La SEO costruisce pagine per ogni caso d'uso e per ogni integrazione, documentazione indicizzabile e articoli tecnici che intercettano chi sta valutando un acquisto."
+     "Si lavora su ricerche di soluzioni e di problemi, con contenuti tecnici, confronti tra prodotti e pagine per ogni caso d'uso. I risultati si misurano in richieste di demo, non solo in traffico."
     ],
     [
-     "Design e servizi professionali",
-     "Studi di design, traduttori, fotografi competono su ricerche molto precise, legate a una competenza o a un quartiere. Un portfolio descritto con le parole giuste e una scheda Google completa valgono più di un blog aggiornato di rado."
+     "Design, fotografia e altri servizi professionali",
+     "SEO locale e per servizio: comparire quando qualcuno cerca un servizio preciso in una zona della città, con una scheda su Google curata e pagine dedicate."
     ]
    ]
   }
@@ -913,25 +912,23 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
  ],
  "seo-sem/torino": [
   {
-   "titolo": "Ricerche e agenzie SEO a Torino",
+   "titolo": "La SEO a Torino",
    "paragrafi": [
-    "A Torino le ricerche di un'agenzia SEO sono circa 70 al mese, quante a Padova, con il massimo a marzo e il minimo a luglio. È poco per una città di queste dimensioni: per ogni agenzia della rilevazione che offre il servizio c'è in media una ricerca al mese.",
-    "Le agenzie SEO torinesi sono tra le più giovani d'Italia. Meno di una su dieci, tra quelle che dichiarano l'anno di nascita, esisteva prima del 2000; quasi tutte sono nate tra il 2000 e il 2020, divise a metà tra i due decenni."
+    "A Torino la keyword «agenzia seo torino» viene cercata su Google in media 70 volte al mese. Delle 114 agenzie torinesi della rilevazione, 72 offrono SEO: circa il 65%.",
+    "Solo circa il 10% delle agenzie SEO torinesi esisteva prima del 2000; circa il 50% è nato tra il 2011 e il 2020."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "Poche ricerche e agenzie giovani, che lavorano soprattutto per piccole imprese e realizzano quasi sempre anche siti: il quadro è quello di una SEO venduta come parte del progetto web, più che come consulenza autonoma. Chi compra un sito a Torino riceve di solito anche l'impostazione per Google, ma raramente un lavoro continuativo sui contenuti.",
-    "Una possibile ragione delle poche ricerche è il tessuto economico: molte imprese torinesi vendono ad altre aziende, e il loro primo canale commerciale sono le fiere e i rapporti diretti, non Google. Per un fornitore industriale la SEO resta comunque utile, perché gli uffici acquisti esteri cercano online nuovi fornitori, ma richiede contenuti tecnici che una SEO generalista non sempre sa produrre."
+    "A Torino la SEO si cerca poco rispetto alla dimensione della città, molto meno di Milano e Roma (390). Il costo per clic, 3,51 euro stimati, è meno della metà di Milano.",
+    "Essendo la SEO offerta da agenzie giovani e quasi tutte con siti (circa il 95%), è probabile che a Torino venga venduta soprattutto insieme al sito, come impostazione iniziale e manutenzione, più che come servizio cercato da solo. È un'ipotesi coerente con le ricerche, che a Torino vanno molto più su «web agency torino» (480)."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Settima tra le dieci città per domanda di SEO in rapporto alle agenzie, una ricerca al mese, Torino ha nella SEO uno dei servizi meno cercati della città.",
-    "Il confronto con Milano è forte: stesso numero di agenzie in proporzione, ma ricerche per agenzia quasi cinque volte inferiori. Le imprese torinesi sembrano dare meno importanza alla visibilità organica su Google, forse perché molte vendono ad altre aziende attraverso fiere e reti commerciali.",
-    "L'edilizia è il settore torinese in cui la SEO rende di più, con molte ricerche locali e un'intenzione chiara. Per l'automotive e l'aerospazio la SEO serve soprattutto a superare l'esame di un ufficio acquisti o di un candidato. Per questi ultimi conviene puntare su pochi contenuti tecnici di qualità, più che su grandi volumi."
+    "Torino ha agenzie SEO più giovani di Milano (circa il 10% nate prima del 2000 contro circa il 20%) e più orientate alle PMI (circa il 50% contro circa il 45%)."
    ]
   },
   {
@@ -940,15 +937,15 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "voci": [
     [
      "Automotive",
-     "Un fornitore di componenti viene cercato con codici, materiali, norme tecniche: \"stampaggio alluminio\", \"fornitore IATF\". La SEO per questo pubblico lavora su pagine tecniche ricche di dati, schede prodotto in più lingue e contenuti che rispondono alle domande degli ingegneri, non dei consumatori."
+     "Per i fornitori della filiera la SEO è internazionale: comparire nelle ricerche di componenti e lavorazioni in più lingue, con schede tecniche ben strutturate."
     ],
     [
-     "Aerospazio e ferroviario",
-     "Le ricerche sono poche ma di grande valore. Qui la SEO serve soprattutto alla reputazione: comparire con le pagine giuste quando un committente o un candidato cerca il nome dell'azienda, con contenuti aggiornati su certificazioni, progetti e opportunità di lavoro."
+     "Prodotti in metallo",
+     "SEO su lavorazioni precise, come taglio laser, saldatura o stampaggio, e su zona. Chi cerca queste lavorazioni ha già un progetto, e comparire nei primi risultati porta richieste concrete."
     ],
     [
-     "Imprese edili specializzate",
-     "È il caso opposto: molte ricerche locali, con un'intenzione chiara. \"Rifacimento bagno Torino\", \"installazione pompa di calore\". Una scheda Google curata, pagine per quartiere e per tipo di intervento, recensioni dei clienti: la SEO locale porta richieste di preventivo concrete."
+     "Software e servizi informatici",
+     "Contenuti tecnici, pagine di soluzione, documentazione pubblica: la SEO per una software house è spesso il canale principale per i nuovi clienti."
     ]
    ]
   }
@@ -1408,23 +1405,21 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "La SEO a Bologna",
    "paragrafi": [
-    "Bologna è tra le città in cui si cerca meno un'agenzia SEO: circa 40 ricerche al mese, ottava tra le dieci, con il picco a marzo. L'offerta invece è ampia, e per ogni agenzia della rilevazione c'è meno di una ricerca mensile.",
-    "È però un mercato di agenzie con molta esperienza. L'età mediana, tra quelle che indicano l'anno di nascita, supera i ventitré anni, la seconda più alta d'Italia. Più della metà è nata tra il 2000 e il 2010, negli anni in cui i motori di ricerca diventavano il primo canale per trovare un'azienda."
+    "A Bologna la keyword «agenzia seo bologna» viene cercata su Google circa 40 volte al mese. Delle 85 agenzie bolognesi della rilevazione, 53 offrono SEO: circa il 60%.",
+    "Circa il 55% lavora soprattutto con piccole e medie imprese, e circa il 55% è nato tra il 2000 e il 2010."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "Le ricerche di un'agenzia SEO a Bologna sono tra le più basse d'Italia, ma le agenzie sono tra le più esperte, con oltre metà nate nel primo decennio del secolo. È un mercato in cui l'offerta è matura e la domanda online è debole. Una spiegazione possibile è che molte imprese bolognesi abbiano già da anni un'agenzia che cura il sito e la sua visibilità, e non sentano il bisogno di cercarne una nuova.",
-    "Quasi tutte le agenzie che offrono SEO realizzano anche siti. Per i costruttori di macchine e le aziende che esportano, la SEO internazionale è però un lavoro specifico, con versioni del sito per paese e contenuti tecnici in più lingue, e conviene verificare che l'agenzia abbia esperienza su mercati esteri."
+    "A Bologna Google non indica un costo per clic per «agenzia seo bologna»: quasi nessuna agenzia compra annunci su questa ricerca, come accade per la comunicazione in città.",
+    "Il tessuto bolognese pone alla SEO un problema particolare: molte imprese vendono macchine e servizi tecnici all'estero, e hanno bisogno di farsi trovare in più lingue e in più paesi. È un lavoro diverso dalla SEO locale, che richiede competenze su versioni linguistiche, mercati e contenuti tecnici. Per un'impresa del distretto conviene chiedere all'agenzia esempi di progetti internazionali già seguiti."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "La SEO bolognese ha una domanda per agenzia tra le più basse, ottava tra le città, ed è a metà classifica tra i servizi della città. Quasi sei agenzie su dieci si rivolgono per lo più alle PMI, e quasi tutte realizzano anche siti.",
-    "Il confronto con Verona, l'altra città con agenzie SEO molto esperte, è interessante: a Verona le ricerche per agenzia sono il doppio. Bologna ha un mercato SEO maturo con poca domanda nuova, probabilmente perché molte imprese hanno già un fornitore stabile.",
-    "Per i costruttori di macchine la SEO internazionale è una leva importante, spesso trascurata. L'elettronica ha bisogno di rendere indicizzabili cataloghi tecnici, la farmaceutica di contenuti scientifici di qualità. Tra i tre, i macchinari sono il settore in cui il divario tra potenziale e uso attuale della SEO sembra più ampio."
+    "Rispetto a Padova, che ha più ricerche (70 al mese), Bologna ha meno agenzie che offrono SEO (circa il 60% contro circa il 75%) e agenzie più anziane, con un'età media di circa 24 anni."
    ]
   },
   {
@@ -1433,15 +1428,15 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "voci": [
     [
      "Macchinari e packaging",
-     "I costruttori di macchine vendono in decine di paesi, e i loro clienti cercano in lingue diverse con parole diverse. La SEO internazionale lavora su versioni del sito per ogni mercato, sulla corretta indicazione della lingua a Google e su pagine per ogni applicazione: confezionamento di liquidi, di polveri, di prodotti alimentari."
+     "SEO internazionale per cataloghi di macchine, con pagine per applicazione e settore cliente e versioni linguistiche ben impostate."
     ],
     [
-     "Elettronica e apparecchiature elettriche",
-     "Gli acquirenti cercano codici di prodotto, specifiche, schede tecniche in PDF. La SEO rende indicizzabili cataloghi e documentazione, spesso nascosti dietro filtri e aree riservate, e trasforma le domande frequenti dei clienti in contenuti."
+     "Software e servizi informatici",
+     "Contenuti tecnici e pagine di soluzione per farsi trovare da clienti fuori regione, con attenzione alla velocità e alla struttura del sito."
     ],
     [
-     "Chimica e farmaceutica",
-     "Contenuti scientifici e regolati, che Google valuta con attenzione particolare. Servono autori qualificati, fonti verificabili e aggiornamenti costanti; per i farmaci la comunicazione verso il pubblico segue regole precise che anche la SEO deve rispettare."
+     "Logistica",
+     "SEO su servizi e zone precise, come magazzino conto terzi nell'area bolognese o trasporti refrigerati verso il Nord Europa, ricerche poco frequenti ma molto mirate."
     ]
    ]
   }
@@ -1899,23 +1894,21 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "La SEO a Padova",
    "paragrafi": [
-    "Padova e Torino registrano lo stesso volume di ricerche per un'agenzia SEO, circa 70 al mese, anche se la provincia veneta ha meno della metà degli abitanti. Aprile è il mese più cercato, novembre il più calmo. Il servizio è molto diffuso: lo offrono più di tre agenzie su quattro tra quelle censite, una delle quote più alte d'Italia.",
-    "Quasi metà delle agenzie SEO padovane che riportano l'anno di nascita è nata nel primo decennio del secolo. Le pioniere degli anni Novanta sono poche, circa una su otto."
+    "A Padova la keyword «agenzia seo padova» viene cercata su Google in media 70 volte al mese, quanto a Torino. Delle 84 agenzie padovane della rilevazione, 65 offrono SEO: circa il 75%, la quota più alta insieme a Roma.",
+    "Circa il 50% lavora soprattutto con piccole e medie imprese."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "Il primato padovano per diffusione della SEO, unito a una clientela quasi priva di grandi marchi, descrive un servizio pensato per piccole e medie imprese e offerto quasi sempre insieme al sito. Il fatto che quasi tutte le agenzie lo propongano suggerisce che le imprese locali lo chiedano esplicitamente, e che un sito senza SEO sia ormai difficile da vendere.",
-    "Le ricerche sono pari a quelle di Torino, con meno della metà degli abitanti. È plausibile che la forte presenza di aziende che vendono online o che cercano clienti fuori regione renda la visibilità su Google più importante qui che in altre città. Il picco di aprile coincide con quello delle web agency, a conferma che SEO e sito vengono decisi insieme."
+    "Padova ha la stessa domanda di Torino, ma gli annunci costano meno della metà: 1,64 euro per clic stimati, contro 3,51.",
+    "Offrendo la SEO circa il 75% delle agenzie e pagando poco per gli annunci, è probabile che a Padova la SEO sia un servizio normale, venduto a quasi tutti i clienti del sito, più che una specializzazione per cui competere. È un'ipotesi coerente con l'offerta: tutte le agenzie che fanno SEO realizzano siti, circa il 90% gestisce anche i social."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Padova ha più di ogni altra città, in proporzione, agenzie che offrono SEO, più di tre su quattro, e una domanda per agenzia nella media. Il servizio è quinto per domanda tra quelli della città, e meno della metà delle agenzie serve in prevalenza aziende piccole.",
-    "Rispetto a Torino, Padova ha le stesse ricerche ma più agenzie che offrono SEO. È probabile che molte imprese padovane, che vendono online o fuori regione, chiedano la visibilità su Google insieme al sito, e che le agenzie l'abbiano inserita nell'offerta standard.",
-    "Per la meccanica la SEO lavora sulle ricerche per lavorazione, per la plastica sulle ricerche tecniche in più lingue, per l'ingrosso sul catalogo. L'ingrosso è il settore in cui la SEO è più tecnica, perché migliaia di schede prodotto richiedono una struttura del sito senza errori."
+    "Con circa il 75% di agenzie che offrono SEO, Padova è alla pari con Roma e sopra Milano (circa il 65%). Rispetto a Verona, i costi degli annunci sono molto più bassi."
    ]
   },
   {
@@ -1924,15 +1917,15 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "voci": [
     [
      "Prodotti in metallo",
-     "Le officine meccaniche vengono cercate per lavorazione: tornitura, taglio laser, saldatura, trattamenti superficiali. Una pagina per ogni lavorazione, con materiali, tolleranze, macchinari disponibili e foto di pezzi reali, permette a un'azienda conto terzi di comparire quando un ufficio acquisti cerca un fornitore alternativo."
+     "SEO sulle lavorazioni e sui materiali, con pagine dedicate e immagini dei pezzi realizzati. Un'officina ben posizionata riceve richieste anche da clienti che non l'avrebbero mai trovata in fiera."
     ],
     [
      "Gomma e plastica",
-     "Qui contano le ricerche tecniche in più lingue: tipo di polimero, processo di stampaggio, settore di applicazione. La SEO lavora sulla struttura del sito per mercati e su contenuti che spiegano le scelte di materiale, sempre più legate alla sostenibilità."
+     "SEO su applicazioni e materiali, in più lingue, con schede tecniche leggibili anche dai motori di ricerca."
     ],
     [
      "Commercio all'ingrosso",
-     "Per un grossista la SEO riguarda il catalogo: migliaia di schede prodotto da rendere uniche, categorie ordinate, filtri che non generino pagine duplicate. Un lavoro tecnico, che porta visite da chi cerca un prodotto preciso."
+     "Per i negozi online riservati alle imprese, SEO sulle schede prodotto e sulle categorie, con dati tecnici completi e struttura ordinata del catalogo."
     ]
    ]
   }
@@ -2390,23 +2383,22 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "La SEO a Verona",
    "paragrafi": [
-    "Verona divide con Firenze e Napoli il terzo posto per ricerche di un'agenzia SEO: circa 90 al mese, dietro soltanto Milano e Roma. Marzo è il mese più cercato, agosto il più fermo.",
-    "Nessuna città ha agenzie SEO con più anni di attività. L'agenzia tipo è nata intorno al 2001, e oltre il 40% di quelle che riportano la data di fondazione lavorava già negli anni Novanta, quando i motori di ricerca erano appena comparsi."
+    "A Verona la keyword «agenzia seo verona» viene cercata su Google in media 90 volte al mese. Delle 86 agenzie veronesi della rilevazione, 53 offrono SEO: circa il 60%.",
+    "Sono le agenzie SEO più anziane delle dieci città: circa il 40% esisteva già prima del 2000, l'età media è di circa 25 anni."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "Verona ha le agenzie SEO più esperte d'Italia, con oltre quattro su dieci nate prima del 2000, e nessuna che lavori soprattutto per grandi marchi. Le ricerche sono terze in Italia, alla pari con Firenze e Napoli. È un mercato maturo, con una domanda reale.",
-    "Quasi tutte le agenzie SEO offrono anche web marketing e siti: la SEO veronese è parte di un'offerta digitale completa. Per le aziende che esportano, come l'alimentare e la pietra, la SEO in più lingue è decisiva, e la lunga esperienza delle agenzie locali può essere un vantaggio, purché accompagnata da conoscenza dei mercati esteri."
+    "Il costo per clic di «agenzia seo verona» è il più alto delle dieci città per la SEO: 8,77 euro stimati, più di Milano (8,66), con meno di un quarto delle ricerche.",
+    "Pagando così tanto per poche ricerche, è probabile che a Verona alcune agenzie si contendano in modo molto aggressivo questa posizione, forse anche agenzie di altre città che puntano sul mercato veronese. È un'ipotesi; con 90 ricerche al mese basta poco per far salire il prezzo.",
+    "Tutte le agenzie SEO veronesi fanno anche web marketing: qui SEO e campagne si vendono insieme."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Verona è quarta in Italia per domanda di SEO per agenzia, e le sue agenzie SEO sono le più esperte. Metà lavora con piccole imprese, e quasi tutte offrono anche web marketing e siti.",
-    "Rispetto a Firenze e Napoli, che hanno le stesse ricerche, Verona ha agenzie molto più esperte: a Napoli le agenzie SEO nate prima del 2000 sono pochissime, a Verona più di quattro su dieci. La SEO veronese ha una storia lunga che le altre città non hanno.",
-    "Per la logistica la SEO lavora su servizi e destinazioni, per l'alimentare su due pubblici diversi, per il marmo su cataloghi di materiali. Il marmo rappresenta il caso in cui la SEO internazionale può dare risultati più alti, perché architetti di tutto il mondo cercano materiali per nome e colore."
+    "Verona ha agenzie SEO molto più anziane di Padova (circa il 40% nate prima del 2000 contro circa il 15%) e un costo per clic cinque volte più alto."
    ]
   },
   {
@@ -2415,15 +2407,15 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "voci": [
     [
      "Logistica",
-     "Chi cerca un operatore logistico usa parole precise: magazzino conto terzi, trasporto a temperatura controllata, spedizioni groupage verso un paese. La SEO costruisce pagine per ogni servizio e ogni destinazione, con dati concreti su superfici, mezzi e tempi, e cura la presenza nelle ricerche in inglese e tedesco."
+     "SEO su servizi e zone, con pagine dedicate ai poli logistici e alle tratte servite."
     ],
     [
-     "Industria alimentare",
-     "Il pubblico è doppio: buyer della distribuzione che cercano fornitori e consumatori che cercano ricette o punti vendita. La SEO separa i percorsi, con un'area professionale per il canale commerciale e contenuti per il pubblico, come abbinamenti e schede prodotto con valori nutrizionali."
+     "Industria alimentare e delle bevande",
+     "SEO per i negozi online e per le visite in cantina, con contenuti su prodotti, abbinamenti e territorio, anche in lingua per i mercati esteri."
     ],
     [
-     "Marmo e pietra",
-     "Architetti e progettisti cercano un materiale per nome, colore, finitura. Un catalogo dei materiali ben indicizzato, con foto ad alta definizione e schede tecniche scaricabili, porta contatti da tutto il mondo."
+     "Macchinari",
+     "SEO internazionale per i cataloghi, con pagine per applicazione e versioni linguistiche per i mercati principali."
     ]
    ]
   }
@@ -2883,25 +2875,24 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
  ],
  "seo-sem/roma": [
   {
-   "titolo": "La SEO a Roma: una domanda estiva",
+   "titolo": "La SEO a Roma",
    "paragrafi": [
-    "Roma e Milano sono le città in cui si cerca di più un'agenzia SEO, circa 390 volte al mese ciascuna. Roma ha però un andamento particolare: il picco è ad agosto, il minimo a dicembre. È un comportamento raro, che indica una domanda legata anche al turismo e alle attività che preparano la stagione autunnale.",
-    "Le agenzie SEO romane sono in media più giovani di quelle del nord: l'età mediana, tra quelle che indicano la data di nascita, è di poco inferiore ai vent'anni, e solo circa il 15% esisteva prima del 2000. Quasi la metà è nata nel primo decennio del secolo, quando la SEO è diventata un mestiere."
+    "A Roma la keyword «agenzia seo roma» viene cercata su Google in media 390 volte al mese, quanto a Milano, con un picco insolito ad agosto. Delle 117 agenzie romane della rilevazione, 87 offrono SEO: circa il 75%, la quota più alta insieme a Padova.",
+    "Circa il 55% lavora soprattutto con piccole e medie imprese."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "Roma è l'unica città in cui le ricerche SEO hanno il picco in agosto. Un'ipotesi è che molte attività turistiche e commerciali preparino in piena estate la visibilità per l'autunno, quando riprende la domanda dei residenti e delle imprese. Un'altra è che agosto, mese di minore attività operativa, venga usato per progetti di miglioramento del sito.",
-    "Le agenzie SEO romane lavorano per più della metà con le PMI, e quasi tutte offrono anche siti e web marketing. Per gli studi professionali, molto numerosi in città, la SEO locale è spesso lo strumento più efficace, compatibile con i limiti deontologici sulla pubblicità."
+    "A Roma la SEO ha la stessa domanda di Milano e un costo per clic poco più basso: 7,86 euro stimati. È una delle ricerche più contese della città.",
+    "Avendo il picco ad agosto, è probabile che una parte delle imprese romane usi il mese più tranquillo per rivedere il sito e pianificare il lavoro dell'autunno. È un'ipotesi, che le richieste del sito permetteranno di verificare.",
+    "Quasi tutte le agenzie SEO romane realizzano siti e fanno web marketing (circa il 95% ciascuno)."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Roma è seconda in Italia per domanda di SEO per agenzia, dopo Milano, e seconda per numero di agenzie che lo propongono, in proporzione. Tra i servizi della città la SEO è quinta per domanda. Più della metà delle agenzie si rivolge per lo più alle PMI.",
-    "Rispetto a Milano, Roma ha le stesse ricerche ma più agenzie SEO, e un picco estivo unico. Le agenzie romane sono un po' più esperte di quelle milanesi, ma lavorano più spesso con piccole attività locali.",
-    "Per il cinema la SEO lavora su dati strutturati di film e persone, per le telecomunicazioni su siti di migliaia di pagine, per gli studi professionali sulla ricerca locale. Gli studi professionali sono il cliente in cui la SEO romana ha il ritorno più evidente, perché le ricerche di un avvocato o di un commercialista nel proprio quartiere sono frequenti e hanno un'intenzione chiara."
+    "Rispetto a Milano, Roma ha più agenzie che offrono SEO (circa il 75% contro circa il 65%) e agenzie meno giovani: circa il 35% è nato tra il 2011 e il 2020, contro circa il 55%."
    ]
   },
   {
@@ -2909,16 +2900,16 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "paragrafi": [],
    "voci": [
     [
-     "Cinema e audiovisivo",
-     "Case di produzione, distributori, servizi tecnici. La SEO qui lavora sulla visibilità dei titoli e dei servizi: pagine ben strutturate per ogni produzione, dati strutturati che aiutano Google a riconoscere film, persone ed eventi, e contenuti per chi cerca servizi tecnici come noleggio di attrezzature o post-produzione."
+     "Software e servizi informatici",
+     "SEO su soluzioni e problemi, con contenuti tecnici; per chi lavora con la pubblica amministrazione, anche attenzione all'accessibilità dei siti."
     ],
     [
-     "Telecomunicazioni",
-     "Grandi aziende con siti di migliaia di pagine. La SEO diventa un lavoro tecnico di manutenzione: velocità di caricamento, pagine duplicate da eliminare, offerte che scadono e vanno gestite senza perdere posizioni. Conta anche la ricerca locale, per i negozi e i punti di assistenza."
+     "Servizi di supporto alle imprese",
+     "Per gli organizzatori di eventi, SEO sulle ricerche di eventi e convegni in città e sulle pagine di ogni appuntamento."
     ],
     [
      "Studi legali e commercialisti",
-     "La SEO per uno studio professionale è soprattutto locale e tematica: comparire su Google Maps nel proprio quartiere e rispondere con articoli chiari alle domande che i clienti fanno davvero, come una scadenza fiscale o una procedura di separazione. Le regole deontologiche limitano la pubblicità, e i contenuti utili diventano il modo più efficace per farsi conoscere."
+     "SEO locale e per materia: comparire quando qualcuno cerca un avvocato o un commercialista per un problema preciso, con articoli che rispondano alle domande più frequenti."
     ]
    ]
   }
@@ -3371,25 +3362,23 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
  ],
  "seo-sem/firenze": [
   {
-   "titolo": "La SEO a Firenze: domanda e agenzie",
+   "titolo": "La SEO a Firenze",
    "paragrafi": [
-    "A Firenze le ricerche di un'agenzia SEO sono circa 90 al mese, quante a Verona e a Napoli. Il picco è ad aprile, in coincidenza con la stagione turistica che riparte, e il minimo ad agosto. Rispetto alle agenzie che offrono il servizio la domanda è bassa, meno di due ricerche al mese per agenzia: chi cerca ha molta scelta.",
-    "È un mercato esperto. Circa un quarto delle agenzie che indicano l'anno di nascita è nato prima del 2000, e l'età mediana supera i vent'anni, la terza più alta tra le dieci città."
+    "A Firenze la keyword «agenzia seo firenze» viene cercata su Google in media 90 volte al mese. Delle 86 agenzie fiorentine della rilevazione, 51 offrono SEO: circa il 60%.",
+    "Circa il 60% lavora soprattutto con piccole e medie imprese; nessuna soprattutto con grandi marchi."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "Nessuna agenzia SEO fiorentina della rilevazione lavora soprattutto per grandi marchi, e tutte realizzano anche siti. La SEO a Firenze è un servizio per piccole e medie imprese, incluso nei progetti web. Le agenzie però sono esperte, terze in Italia per età mediana.",
-    "Il picco di aprile coincide con la ripresa del turismo. È plausibile che molte richieste vengano da strutture ricettive e attività commerciali che vogliono farsi trovare dai visitatori. Per la pelletteria che lavora per i marchi, invece, la SEO serve a un pubblico completamente diverso, quello dei buyer internazionali, e richiede competenze e contenuti tecnici diversi."
+    "Firenze cerca la SEO quanto Verona e Napoli, ma Google non indica un costo per clic per questa ricerca: nessuna agenzia compra annunci su di essa.",
+    "Avendo molte strutture turistiche che vivono di ricerche su Google, è probabile che a Firenze la SEO sia richiesta soprattutto da alberghi, ristoranti e negozi, che però la affidano spesso a chi ha fatto il sito invece di cercare un'agenzia specializzata. È un'ipotesi coerente con l'offerta: tutte le agenzie SEO fiorentine realizzano anche siti."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Firenze è terza in Italia per domanda di SEO per agenzia, ma tra le ultime per presenza del servizio nell'offerta delle agenzie. La SEO è a metà classifica tra i servizi della città. Quasi sei agenzie su dieci si rivolgono per lo più alle PMI.",
-    "Rispetto a Verona e Napoli, che hanno le stesse ricerche, Firenze ha meno agenzie SEO in proporzione e un picco legato al turismo. La SEO fiorentina ha una domanda reale e un'offerta più ridotta.",
-    "Per la pelletteria la SEO serve a farsi trovare dai buyer esteri, per gli alberghi a ricevere prenotazioni dirette, per gli studi tecnici a comparire nelle ricerche locali. La pelletteria è il settore in cui la SEO fiorentina è meno sfruttata, perché richiede contenuti tecnici in inglese che pochi laboratori hanno."
+    "Rispetto a Verona, con lo stesso volume di ricerche, a Firenze nessuno paga per gli annunci, mentre a Verona il clic costa 8,77 euro."
    ]
   },
   {
@@ -3398,15 +3387,15 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "voci": [
     [
      "Pelletteria",
-     "Molte aziende del distretto producono per i grandi marchi della moda. Per loro la SEO non serve a farsi trovare in città ma all'estero: pagine in inglese che descrivono lavorazioni, materiali e capacità produttiva, pensate per i buyer che cercano un produttore. Il lavoro tecnico riguarda le versioni in più lingue del sito e le parole che usano davvero i professionisti del settore."
+     "SEO per i negozi online dei marchi propri, con schede prodotto curate e versioni in più lingue per i mercati esteri."
     ],
     [
-     "Alberghi e strutture ricettive",
-     "Ogni prenotazione che arriva da un portale costa una commissione. La SEO aiuta a ricevere più prenotazioni dirette: schede su Google curate, pagine per ogni tipo di camera e per le esperienze in città, contenuti in più lingue, recensioni gestite con attenzione."
+     "Alberghi",
+     "SEO sulle ricerche di albergo per zona, tipo e servizi, in più lingue, insieme alla cura della scheda su Google e delle recensioni."
     ],
     [
      "Studi di architettura e ingegneria",
-     "Qui le ricerche sono locali e specifiche: un progetto di ristrutturazione, una pratica edilizia, un servizio tecnico. Pagine dedicate a ogni servizio e un portfolio ben descritto permettono a uno studio di comparire proprio quando un cliente cerca quella competenza."
+     "SEO per servizio e zona, con pagine sui progetti realizzati e sulle competenze dello studio."
     ]
    ]
   }
@@ -3865,23 +3854,22 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "La SEO a Napoli",
    "paragrafi": [
-    "Napoli divide con Firenze e Verona il terzo posto per ricerche di un'agenzia SEO, circa 90 al mese, ma con un andamento diverso: il picco è in gennaio e il punto più basso in ottobre. Il servizio è offerto da circa sette agenzie su dieci tra quelle censite.",
-    "Il mercato SEO napoletano è nato quasi tutto nel nuovo secolo. Le agenzie con radici negli anni Novanta sono pochissime, circa una su venticinque; sei su dieci hanno aperto tra il 2000 e il 2010."
+    "A Napoli la keyword «agenzia seo napoli» viene cercata su Google in media 90 volte al mese. Delle 95 agenzie napoletane della rilevazione, 66 offrono SEO: circa il 70%.",
+    "Circa l'80% lavora soprattutto con piccole e medie imprese, la quota più alta delle dieci città. Quasi nessuna esisteva prima del 2000: circa il 60% è nato tra il 2000 e il 2010."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "Le agenzie SEO napoletane lavorano per quasi otto su dieci con piccole e medie imprese, e tutte realizzano anche siti. Pochissime esistevano prima del 2000. La SEO a Napoli è un servizio nato con le web agency del nuovo secolo e incluso nei progetti web.",
-    "Il picco di gennaio e il minimo di ottobre sono diversi da quelli delle altre città. Una spiegazione possibile è che molte imprese napoletane decidano gli investimenti digitali a inizio anno, con un ciclo più concentrato. Per il commercio la SEO locale è lo strumento più utile, e le agenzie del territorio la conoscono bene."
+    "A Napoli la SEO costa poco agli inserzionisti: 2,80 euro per clic stimati, contro 5,50 per «web agency napoli». La concorrenza tra agenzie si concentra sul sito.",
+    "Una SEO pensata per piccole imprese, come quella che serve alla clientela napoletana, punta soprattutto sul quartiere e sulla città: recensioni, scheda su Google, pagine per i servizi più richiesti. Lo deduciamo dalla clientela, quindi è un'ipotesi.",
+    "Tutte le agenzie SEO napoletane realizzano siti, circa il 95% fa web marketing."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Napoli ha più di ogni altra città, in proporzione, agenzie SEO che lavorano con piccole imprese, quasi otto su dieci, ed è terza per presenza del servizio nell'offerta delle agenzie. La domanda per agenzia è nella media, quinta tra le città.",
-    "Rispetto a Verona e Firenze, che hanno le stesse ricerche, Napoli ha agenzie SEO molto più giovani e una clientela molto più piccola. Il picco di gennaio la distingue dalle altre città.",
-    "Per il commercio la SEO è soprattutto locale, per la sartoria internazionale, per la formazione legata al calendario delle iscrizioni. La sartoria è l'ambito dove la SEO napoletana è meno sfruttata e ha più potenziale, perché la domanda internazionale di abiti su misura è alta e poco presidiata dai laboratori locali."
+    "Napoli ha la clientela più orientata alle PMI tra le agenzie SEO delle dieci città, circa l'80%, e le agenzie più giovani nel periodo prima del 2000 (circa il 5% contro circa il 40% di Bari)."
    ]
   },
   {
@@ -3890,15 +3878,15 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "voci": [
     [
      "Commercio al dettaglio",
-     "Per un negozio la SEO comincia dalla scheda su Google: orari esatti, foto aggiornate, categoria giusta, risposte alle recensioni. Chi cerca \"negozio di scarpe Vomero\" o \"ottico vicino a me\" decide in pochi secondi, spesso da telefono, e sceglie chi appare con informazioni complete."
+     "SEO locale: scheda su Google completa, recensioni, pagine per prodotti e categorie, collegamento con il negozio online."
     ],
     [
      "Abbigliamento e sartoria",
-     "La sartoria napoletana ha una domanda internazionale: clienti stranieri cercano camicie su misura, giacche, cravatte fatte a mano. La SEO lavora su contenuti in inglese, su pagine che spiegano lavorazioni e tessuti, e su ricerche precise come il nome di un capo e della città."
+     "SEO per la vendita online, anche all'estero, su ricerche di sartoria e abiti su misura, con contenuti che spieghino lavorazioni e tessuti."
     ],
     [
      "Scuole e formazione",
-     "Le ricerche seguono il calendario delle iscrizioni. Pagine per ogni corso, con durata, sbocchi, costi e date, aiutano un ente di formazione a comparire quando uno studente o un lavoratore cerca un percorso specifico."
+     "SEO sulle ricerche di corsi e preparazione a test e concorsi, molto stagionali e con molta concorrenza nazionale."
     ]
    ]
   }
@@ -4354,23 +4342,21 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "La SEO a Bari",
    "paragrafi": [
-    "A Bari e a Palermo le ricerche di un'agenzia SEO sono le più basse tra le dieci città, circa 30 al mese; a Bari il mese più cercato è marzo. L'offerta è ampia rispetto alla domanda: lo offrono sei agenzie su dieci nella nostra rilevazione.",
-    "Le agenzie SEO baresi hanno però una storia lunga. Quattro su dieci, tra quelle con una data di fondazione, lavoravano già prima del 2000, una quota tra le più alte d'Italia: molte sono nate come agenzie di comunicazione e hanno aggiunto la SEO negli anni."
+    "A Bari la keyword «agenzia seo bari» viene cercata su Google circa 30 volte al mese. Delle 80 agenzie baresi della rilevazione, 49 offrono SEO: circa il 60%.",
+    "Circa il 70% lavora soprattutto con piccole e medie imprese. Circa il 40% delle agenzie SEO baresi esisteva già prima del 2000."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "Le agenzie SEO baresi hanno una storia lunga, quattro su dieci attive prima del 2000, e lavorano per quasi sette su dieci con le PMI. Le ricerche sono tra le più basse d'Italia. Il mercato ha più offerta che domanda online.",
-    "Una spiegazione possibile della domanda bassa è la prevalenza di imprese che vendono localmente o tramite rivenditori, come il mobile, e che considerano Google meno importante delle fiere e dei rapporti commerciali. La crescita del turismo sta però cambiando le cose, e la SEO locale in più lingue diventa sempre più utile per ristoranti e strutture ricettive."
+    "A Bari la SEO si cerca poco, come gli altri servizi specifici: la domanda passa da «agenzia comunicazione bari». Google non indica un costo per clic.",
+    "Con clienti quasi tutti piccoli, la SEO più utile a Bari è probabilmente quella locale: comparire su Google Maps e nelle ricerche in città, con una scheda curata e poche pagine fatte bene. È un'ipotesi. Qualunque sia l'agenzia, conviene chiedere l'accesso diretto ai dati di Google Search Console, per vedere da soli se il lavoro porta risultati."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Bari ha la domanda di SEO per agenzia più bassa d'Italia, ma è seconda per quota di agenzie SEO che servono soprattutto aziende piccole e medie. Quasi tutte realizzano anche siti.",
-    "Rispetto a Palermo, che ha le stesse ricerche, Bari ha agenzie SEO molto più esperte. A Palermo prevalgono agenzie giovani, a Bari agenzie con una lunga storia.",
-    "Per il mobile la SEO lavora su schede prodotto e punti vendita, per l'alimentare su due pubblici, per la ristorazione sulla ricerca locale in più lingue. La ristorazione è il campo in cui la SEO barese ha il ritorno più immediato, soprattutto con la crescita del turismo internazionale in città."
+    "Bari e Verona hanno le agenzie SEO più anziane, circa il 40% nate prima del 2000, ma clientele molto diverse: a Bari circa il 70% lavora soprattutto con PMI, a Verona circa il 50%."
    ]
   },
   {
@@ -4379,15 +4365,15 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "voci": [
     [
      "Mobili e arredo",
-     "Chi cerca un divano o un mobile su misura confronta modelli, materiali, prezzi, rivenditori vicini. La SEO lavora sulle schede dei prodotti, su un localizzatore dei punti vendita ben indicizzato e su contenuti come guide alla scelta dei tessuti e alla manutenzione."
+     "SEO sui prodotti e sui materiali, per i rivenditori e per il pubblico, con immagini curate e schede complete."
     ],
     [
-     "Industria alimentare",
-     "Le ricerche si dividono tra consumatori, che cercano un prodotto o una ricetta, e importatori, che cercano un fornitore di olio, pasta o conserve. La SEO separa i due percorsi, con contenuti in più lingue per il canale professionale."
+     "Industria alimentare e delle bevande",
+     "SEO per i negozi online e per i mercati esteri, con contenuti sui prodotti tipici e sul territorio."
     ],
     [
-     "Ristorazione",
-     "È SEO locale allo stato puro: scheda Google completa, menu leggibile online, foto aggiornate, recensioni gestite. A Bari, città turistica in crescita, conta anche comparire nelle ricerche in inglese dei visitatori."
+     "Software e servizi informatici",
+     "SEO tecnica e contenuti per farsi trovare da clienti in tutta Italia."
     ]
    ]
   }
@@ -4838,25 +4824,23 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
  ],
  "seo-sem/palermo": [
   {
-   "titolo": "La SEO a Palermo: una domanda stagionale",
+   "titolo": "La SEO a Palermo",
    "paragrafi": [
-    "Le ricerche di un'agenzia SEO a Palermo sono circa 30 al mese in media, ma con un andamento molto marcato: il picco arriva a febbraio, con circa 90, e da giugno a settembre scendono a 10. È il segnale di una domanda legata alla preparazione della stagione turistica.",
-    "Le agenzie SEO palermitane sono tra le più giovani: età mediana intorno ai 17 anni, ottava tra le dieci città, e circa il 15% di quelle che indicano l'anno di nascita è nato negli ultimi cinque anni, una delle quote più alte in Italia."
+    "A Palermo la keyword «agenzia seo palermo» viene cercata su Google circa 30 volte al mese. Delle 66 agenzie palermitane della rilevazione, 39 offrono SEO: circa il 60%.",
+    "Circa il 65% lavora soprattutto con piccole e medie imprese."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "Le ricerche SEO a Palermo hanno uno degli andamenti più stagionali d'Italia: da circa 90 a febbraio a 10 in estate. La spiegazione più probabile è il turismo. Alberghi, case vacanza, ristoranti ed escursioni preparano la visibilità prima della stagione, e in estate sono troppo occupati per pensarci.",
-    "Il ricambio generazionale visto nei dati è forte, e tutte le agenzie realizzano anche siti. Per la sanità privata, invece, la domanda non conosce stagioni, e potrebbe essere un mercato più stabile per le agenzie locali rispetto al turismo."
+    "A Palermo la SEO è offerta da agenzie legate al sito (tutte lo realizzano) e ai social (circa il 90%). Google non indica un costo per clic per questa ricerca.",
+    "Avendo molti negozi, studi e strutture turistiche, è probabile che a Palermo la SEO più richiesta sia quella locale e turistica: farsi trovare da chi cerca un servizio in città e da chi la visita. È un'ipotesi coerente con il tessuto di imprese."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Palermo è ottava in Italia per domanda di SEO per agenzia, e tra le ultime per agenzie che la propongono, in proporzione. È terza per quota di agenzie SEO con una clientela di PMI.",
-    "Rispetto a Bari, che ha le stesse ricerche, Palermo ha agenzie SEO molto più giovani e un andamento della domanda molto più stagionale. Due città del sud con la stessa domanda media, ma con ritmi diversi.",
-    "Per la sanità privata la SEO funziona tutto l'anno, per il trasporto marittimo è molto competitiva e stagionale, per il commercio è soprattutto locale. La sanità privata è il settore in cui la SEO palermitana ha il potenziale più stabile, compensando la stagionalità della domanda legata al turismo."
+    "Palermo ha la stessa quota di agenzie che offrono SEO di Bari e Firenze, circa il 60%, e una clientela simile a Bari."
    ]
   },
   {
@@ -4865,15 +4849,15 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "voci": [
     [
      "Studi medici e sanità privata",
-     "Chi cerca uno specialista lo fa quasi sempre su Google, spesso da telefono. La SEO aiuta uno studio a comparire per la specialità e il quartiere, con schede su Google Maps complete, pagine per ogni prestazione e risposte alle domande più frequenti dei pazienti, scritte con correttezza medica."
-    ],
-    [
-     "Trasporto marittimo",
-     "Le ricerche di traghetti e collegamenti sono molto stagionali e molto competitive, dominate dai portali di prenotazione. La SEO lavora sulle pagine di ogni tratta, sugli orari aggiornati e sui contenuti per i viaggiatori, per recuperare una parte delle prenotazioni dirette."
+     "SEO locale per prestazioni e specialità, con contenuti affidabili scritti o rivisti dai medici: Google è severo con le pagine che parlano di salute."
     ],
     [
      "Commercio al dettaglio",
-     "Per un negozio la SEO è prima di tutto locale: scheda su Google aggiornata, orari corretti, foto, recensioni. Per chi vende anche online contano le schede prodotto, scritte per le parole che usano i clienti e non per quelle del catalogo del fornitore."
+     "SEO locale e turistica, con scheda su Google curata e informazioni in più lingue."
+    ],
+    [
+     "Costruzione di edifici",
+     "SEO su ristrutturazioni e nuove costruzioni in città, con galleria dei lavori e pagine per i progetti in vendita."
     ]
    ]
   }
