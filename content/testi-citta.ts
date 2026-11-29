@@ -22,7 +22,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Milano ha la quota più bassa di agenzie di comunicazione che lavorano soprattutto con piccole e medie imprese, circa il 25%, contro circa il 60% di Napoli e circa il 65% di Bari. Ha invece la quota più alta di agenzie che lavorano soprattutto con grandi marchi, circa il 30%, davanti a Torino (circa 25%) e Roma (circa 15%).",
+    "Milano ha la quota più bassa di agenzie di comunicazione che hanno come clienti principali le piccole e medie imprese, circa il 25%, contro circa il 60% di Napoli e circa il 65% di Bari. Ha invece la quota più alta di agenzie che lavorano soprattutto con grandi marchi, circa il 30%, davanti a Torino (circa 25%) e Roma (circa 15%).",
     "Sull'anzianità la distanza da Napoli è netta: lì circa la metà delle agenzie di comunicazione è nata tra il 2000 e il 2010. Essendosi formati in epoche diverse, i due mercati hanno probabilmente origini diverse, Milano attorno alla pubblicità tradizionale e Napoli con l'arrivo del web. È un'ipotesi, ma spiega perché a Napoli circa il 90% delle agenzie di comunicazione realizza anche siti."
    ]
   },
@@ -49,8 +49,8 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "La pubblicità a Milano",
    "paragrafi": [
-    "Su Google la keyword «agenzia pubblicitaria milano» ha in media 720 ricerche al mese, quanto «agenzia comunicazione milano»; «agenzia di pubblicità milano» ha lo stesso volume, probabilmente perché Google le raggruppa come un'unica ricerca. Nella rilevazione di AgenziaGiusta.it, 60 agenzie milanesi su 133 si presentano anche come pubblicitarie: circa il 45%.",
-    "Circa il 25% di queste agenzie lavora soprattutto con grandi marchi, e altrettante soprattutto con piccole e medie imprese."
+    "Per la keyword «agenzia pubblicitaria milano» Google indica in media 720 ricerche al mese, quanto «agenzia comunicazione milano»; «agenzia di pubblicità milano» ha lo stesso volume, probabilmente perché Google le raggruppa come un'unica ricerca. La pubblicità è nell'offerta di 60 agenzie milanesi su 133: circa il 45%.",
+    "Circa il 25% di queste agenzie ha come clienti principali i grandi marchi, e altrettante soprattutto con piccole e medie imprese."
    ]
   },
   {
@@ -64,7 +64,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Milano ha la quota più alta di agenzie pubblicitarie che lavorano soprattutto con grandi marchi, circa il 25%. A Roma e Firenze sono circa il 15%, nelle altre città intorno al 5-10%.",
+    "Milano ha il maggior numero, in proporzione, di agenzie pubblicitarie che lavorano soprattutto con grandi marchi, circa il 25%. A Roma e Firenze sono circa il 15%, nelle altre città intorno al 5-10%.",
     "È anche la città dove la pubblicità è più diffusa tra le agenzie, insieme a Palermo: circa il 45% la offre, contro circa il 30% a Torino e Verona."
    ]
   },
@@ -91,7 +91,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "Il marketing a Milano",
    "paragrafi": [
-    "La keyword «agenzia marketing milano» registra su Google in media 590 ricerche al mese. Delle 133 agenzie milanesi della rilevazione di AgenziaGiusta.it, 50 dichiarano servizi di marketing: circa il 40%.",
+    "Google stima per la keyword «agenzia marketing milano» una media di 590 ricerche al mese. Delle 133 agenzie milanesi che abbiamo esaminato, 50 si occupano di marketing: circa il 40%.",
     "Sono agenzie giovani: circa il 50% di quelle che indicano l'anno di fondazione è nato tra il 2011 e il 2020. E sono quasi tutte digitali: circa il 95% realizza siti, circa il 90% fa web marketing."
    ]
   },
@@ -99,14 +99,14 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "A Milano il marketing è il servizio delle agenzie di nuova generazione. Mentre circa il 45% delle agenzie di comunicazione milanesi esisteva prima del 2000, tra quelle di marketing la quota scende a circa il 30%, e la metà ha meno di quindici anni.",
-    "Essendo nate in pieno digitale, è probabile che per queste agenzie «marketing» voglia dire soprattutto acquisizione di clienti online: campagne, siti, contenuti, automazioni. È un'ipotesi coerente con l'offerta e con la clientela: solo circa il 5% lavora soprattutto con grandi marchi, contro circa il 30% delle agenzie di comunicazione.",
+    "Essendo nate in pieno digitale, è probabile che per queste agenzie «marketing» voglia dire soprattutto acquisizione di clienti online: campagne, siti, contenuti, automazioni. È un'ipotesi coerente con l'offerta e con la clientela: solo circa il 5% lavora in prevalenza per grandi aziende, contro circa il 30% delle agenzie di comunicazione.",
     "Il costo per clic, 3,99 euro stimati, è più alto di quello della comunicazione (2,92): chi cerca un'agenzia di marketing di solito vuole risultati commerciali misurabili, e le agenzie sono disposte a pagare di più per intercettarlo."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Rispetto a Roma, Milano ha meno agenzie di marketing che lavorano soprattutto con PMI (circa il 30% contro circa il 60%), ma la maggior parte dichiara clienti di ogni dimensione.",
+    "Rispetto a Roma, Milano ha meno agenzie di marketing che servono in prevalenza PMI (circa il 30% contro circa il 60%), ma la maggior parte dichiara clienti di ogni dimensione.",
     "Il costo per clic milanese è il terzo più alto delle dieci città, dopo Napoli (5,77) e Roma (4,13)."
    ]
   },
@@ -134,14 +134,14 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "I centri media a Milano",
    "paragrafi": [
     "Su Google la keyword «centro media milano» ha in media 50 ricerche al mese, poche in assoluto ma cinque volte quelle di Roma, Torino e Bologna, dove si ferma a una decina. Nella rilevazione di AgenziaGiusta.it, 23 agenzie milanesi su 133 dichiarano di pianificare e acquistare spazi pubblicitari: circa il 15%.",
-    "Milano è l'unica città con abbastanza agenzie media da dire qualcosa sui clienti: circa il 25% lavora soprattutto con grandi marchi, circa il 20% soprattutto con piccole e medie imprese."
+    "Milano è l'unica città con abbastanza agenzie media da dire qualcosa sui clienti: circa il 25% serve soprattutto marchi di grandi dimensioni, circa il 20% soprattutto con piccole e medie imprese."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "Il costo per clic di «centro media milano» è basso, 1,62 euro stimati, nonostante sia l'unica città in cui la ricerca ha un volume misurabile. Pochi centri media comprano annunci su questa ricerca.",
-    "Lavorando soprattutto per grandi clienti, che scelgono il centro media con gare e consulenti, è probabile che i centri media milanesi non abbiano bisogno di Google per trovare clienti. È un'ipotesi coerente con il mestiere: la pianificazione conviene a chi compra molto spazio, e i grandi inserzionisti hanno a Milano le loro direzioni marketing.",
+    "Lavorando soprattutto per grandi clienti, che scelgono il centro media con gare e consulenti, è probabile che i centri media milanesi non abbiano bisogno di Google per trovare clienti. È un'ipotesi, in accordo con il mestiere: la pianificazione conviene a chi compra molto spazio, e i grandi inserzionisti hanno a Milano le loro direzioni marketing.",
     "Le agenzie della rilevazione che offrono pianificazione sono quasi sempre agenzie integrate, che fanno anche social e grafica (circa l'85% ciascuno). Per un'azienda media è questo il tipo di fornitore più probabile: un'agenzia che pianifica i mezzi insieme alla campagna."
    ]
   },
@@ -175,21 +175,21 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "Le web agency a Milano",
    "paragrafi": [
     "La keyword «web agency milano» ha su Google in media 720 ricerche al mese, quante «agenzia comunicazione milano». Delle 133 agenzie milanesi della rilevazione, 106 realizzano siti: circa l'80%.",
-    "Circa il 20% di queste agenzie lavora soprattutto con grandi marchi, la quota più alta delle dieci città, e circa il 45% è nato tra il 2011 e il 2020."
+    "Circa il 20% di queste agenzie lavora soprattutto con grandi marchi, un primato tra le dieci città, e circa il 45% ha aperto nel decennio 2011-2020."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "A parità di ricerche, il sito costa quasi il doppio della comunicazione: un clic su «web agency milano» vale in media 5,41 euro, su «agenzia comunicazione milano» 2,92. È il secondo valore più alto delle dieci città, dopo Napoli.",
-    "Pagando così tanto, è probabile che le web agency milanesi considerino un nuovo cliente del sito molto redditizio: dopo il progetto restano hosting, manutenzione, aggiornamenti e spesso campagne, cioè un rapporto che dura anni. È un'ipotesi coerente con l'offerta: circa l'85% fa anche web marketing e circa l'80% gestisce i social.",
+    "Pagando così tanto, è probabile che le web agency milanesi considerino un nuovo cliente del sito molto redditizio: dopo il progetto restano hosting, manutenzione, aggiornamenti e spesso campagne, cioè un rapporto che dura anni. Resta un'ipotesi, ma in linea con l'offerta: circa l'85% fa anche web marketing e circa l'80% gestisce i social.",
     "Per un'azienda milanese conviene confrontare i preventivi su tutta la durata del rapporto, non solo sul costo del sito: manutenzione e servizi successivi pesano spesso più della realizzazione."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Milano è l'unica città in cui circa il 20% delle web agency lavora soprattutto con grandi marchi; a Torino, Bologna e Roma sono circa il 10%, a Napoli, Bari e Palermo quasi nessuna.",
+    "Milano è l'unica città in cui circa il 20% delle web agency ha come clienti principali i grandi marchi; a Torino, Bologna e Roma sono circa il 10%, a Napoli, Bari e Palermo quasi nessuna.",
     "Sull'età, le web agency milanesi sono più anziane di quelle torinesi (circa il 35% esisteva prima del 2000, contro circa il 10%), ma più giovani di quelle veronesi."
    ]
   },
@@ -217,21 +217,21 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "Il web marketing a Milano",
    "paragrafi": [
     "La keyword «agenzia web marketing milano» viene cercata su Google in media 110 volte al mese. Delle 133 agenzie milanesi della rilevazione, 97 offrono web marketing: circa il 75%.",
-    "Circa il 20% di queste agenzie lavora soprattutto con grandi marchi, circa il 35% soprattutto con piccole e medie imprese."
+    "Circa il 20% di queste agenzie lavora in prevalenza per grandi aziende, circa il 35% soprattutto con piccole e medie imprese."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "Il web marketing a Milano è offerto da circa il 75% delle agenzie, ma cercato con questo nome pochissimo: 110 ricerche al mese, contro 720 per «web agency milano». Chi vuole campagne online cerca più spesso un'agenzia di marketing o una web agency.",
-    "Il costo per clic, però, è altissimo: 7,06 euro stimati. Su una ricerca così rara, un prezzo così alto indica che le agenzie la considerano tra le più vicine a un contratto. È probabile che chi la usa sappia già cosa vuole, campagne misurabili con un budget, e che per questo valga molto. È un'ipotesi coerente con il prezzo.",
+    "Il costo per clic, però, è altissimo: 7,06 euro stimati. Su una ricerca così rara, un prezzo così alto indica che le agenzie la considerano tra le più vicine a un contratto. È probabile che chi la usa sappia già cosa vuole, campagne misurabili con un budget, e che per questo valga molto. È solo un'ipotesi, compatibile con il prezzo.",
     "Per un'azienda milanese conviene chiedere fin dall'inizio come verranno misurati i risultati: costo per contatto o per vendita, non solo clic e visite."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Milano ha la quota più alta di agenzie di web marketing orientate ai grandi marchi, circa il 20%, contro circa il 10% di Roma e quasi nessuna a Napoli e Bari. Il costo per clic è secondo solo a Roma (8,22)."
+    "Milano ha la percentuale più alta di agenzie di web marketing orientate ai grandi marchi, circa il 20%, contro circa il 10% di Roma e quasi nessuna a Napoli e Bari. Il costo per clic è secondo solo a Roma (8,22)."
    ]
   },
   {
@@ -258,14 +258,14 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "Grafica e branding a Milano",
    "paragrafi": [
     "A Milano la keyword «agenzia grafica milano» ha su Google in media 260 ricerche al mese, «agenzia branding milano» 90. Delle 133 agenzie milanesi della rilevazione, 89 offrono grafica e branding: circa il 65%.",
-    "Circa il 25% di queste agenzie lavora soprattutto con grandi marchi, la quota più alta delle dieci città."
+    "Circa il 25% di queste agenzie serve soprattutto marchi di grandi dimensioni, il valore più alto tra le dieci città."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "Milano è l'unica città in cui «branding» è una ricerca con un volume vero: 90 al mese, contro una decina a Roma e quasi niente altrove. Nelle altre città chi ha bisogno di un'identità visiva cerca «grafica», o un'agenzia di comunicazione.",
-    "Usandosi la parola «branding» quasi solo a Milano, è probabile che qui ci sia una parte di aziende abituate a ragionare sull'identità di marca come progetto strategico, con naming, architettura dei marchi e linee guida, e non solo come logo. È un'ipotesi coerente con la quota di agenzie che lavorano per grandi marchi.",
+    "Usandosi la parola «branding» quasi solo a Milano, è probabile che qui ci sia una parte di aziende abituate a ragionare sull'identità di marca come progetto strategico, con naming, architettura dei marchi e linee guida, e non solo come logo. Si tratta di un'ipotesi, che si accorda con la quota di agenzie che lavorano per grandi marchi.",
     "I costi per clic sono contenuti, 2,99 euro per la grafica e 2,88 per il branding: molto meno della web agency (5,41)."
    ]
   },
@@ -306,7 +306,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "A Milano «creativa» è quasi un sinonimo di agenzia per grandi clienti. Nessun altro servizio, in nessuna città, ha una quota di grandi marchi così alta.",
-    "Lavorando per grandi aziende, che di solito hanno già un centro media e un ufficio marketing interno, è probabile che alle agenzie creative milanesi venga chiesta soprattutto l'idea: il concetto della campagna, i testi, la direzione artistica. È un'ipotesi coerente con il mercato milanese, dove i servizi sono più divisi tra fornitori specializzati.",
+    "Lavorando per grandi aziende, che di solito hanno già un centro media e un ufficio marketing interno, è probabile che alle agenzie creative milanesi venga chiesta soprattutto l'idea: il concetto della campagna, i testi, la direzione artistica. È un'ipotesi, che va d'accordo con il mercato milanese, dove i servizi sono più divisi tra fornitori specializzati.",
     "Il costo per clic, 2,96 euro stimati, è contenuto: come per la comunicazione, i grandi clienti scelgono l'agenzia con gare e consulenti, non da Google."
    ]
   },
@@ -340,14 +340,14 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "I social a Milano",
    "paragrafi": [
     "A Milano la keyword «agenzia social media milano» ha su Google in media 40 ricerche al mese, l'unico volume apprezzabile tra le dieci città. Delle 133 agenzie milanesi della rilevazione, 105 gestiscono i social per i clienti: circa l'80%.",
-    "Circa il 20% di queste agenzie lavora soprattutto con grandi marchi, circa il 30% soprattutto con piccole e medie imprese."
+    "Circa il 20% di queste agenzie ha come clienti principali i grandi marchi, circa il 30% soprattutto con piccole e medie imprese."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "A Milano i social sono più spesso un servizio a sé che altrove: circa l'80% delle agenzie che li gestiscono fa anche siti, contro il 90-100% delle altre città. Qui esistono agenzie che fanno soprattutto social, con contenuti, community e campagne.",
-    "Essendoci più agenzie specializzate, è probabile che i clienti milanesi, soprattutto quelli grandi, affidino i social a un fornitore diverso da quello del sito e della pubblicità. È un'ipotesi coerente con la quota di grandi clienti e con un mercato in cui i servizi sono più divisi.",
+    "Essendoci più agenzie specializzate, è probabile che i clienti milanesi, soprattutto quelli grandi, affidino i social a un fornitore diverso da quello del sito e della pubblicità. Lo proponiamo come ipotesi, in linea con la quota di grandi clienti e con un mercato in cui i servizi sono più divisi.",
     "Il costo per clic, 4,41 euro stimati, è il più alto delle dieci città per questa ricerca."
    ]
   },
@@ -380,15 +380,15 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "Ufficio stampa e PR a Milano",
    "paragrafi": [
-    "A Milano le ricerche si dividono tra due parole: la keyword «agenzia pr milano» ha su Google in media 170 ricerche al mese, «ufficio stampa milano» 140. Delle 133 agenzie milanesi della rilevazione, 34 offrono ufficio stampa e relazioni pubbliche: circa il 25%.",
-    "Circa il 30% di queste agenzie lavora soprattutto con grandi marchi, solo circa il 10% soprattutto con piccole e medie imprese."
+    "A Milano le ricerche si dividono tra due parole: la keyword «agenzia pr milano» ha su Google in media 170 ricerche al mese, «ufficio stampa milano» 140. L'ufficio stampa è nell'offerta di 34 agenzie milanesi su 133: circa il 25%.",
+    "Circa il 30% di queste agenzie lavora in prevalenza per grandi aziende, solo circa il 10% soprattutto con piccole e medie imprese."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "Le due ricerche hanno volumi simili ma prezzi lontanissimi. Un clic su «agenzia pr milano» costa in media 9,01 euro, il valore più alto di tutte le ricerche di agenzie che seguiamo nelle dieci città; su «ufficio stampa milano» 3,34.",
-    "Usando chi cerca «PR» la parola inglese del mestiere, è probabile che si tratti più spesso di aziende strutturate, con budget di relazioni pubbliche e attività su più paesi, mentre «ufficio stampa» è la ricerca di chi vuole uscire sui giornali. È un'ipotesi coerente con la differenza di prezzo e con la clientela milanese, molto orientata ai grandi marchi.",
+    "Usando chi cerca «PR» la parola inglese del mestiere, è probabile che si tratti più spesso di aziende strutturate, con budget di relazioni pubbliche e attività su più paesi, mentre «ufficio stampa» è la ricerca di chi vuole uscire sui giornali. È una lettura possibile, coerente con la differenza di prezzo e con la clientela milanese, molto orientata ai grandi marchi.",
     "Quasi tutte queste agenzie gestiscono anche i social (circa il 95%): le relazioni con la stampa oggi si fanno insieme a quelle con chi crea contenuti online."
    ]
   },
@@ -422,14 +422,14 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "La SEO a Milano",
    "paragrafi": [
     "A Milano la keyword «agenzia seo milano» viene cercata su Google in media 390 volte al mese; «agenzia sem milano» si ferma a una decina. Delle 133 agenzie milanesi della rilevazione, 84 offrono SEO: circa il 65%.",
-    "È un mercato giovane: circa il 55% delle agenzie SEO milanesi è nato tra il 2011 e il 2020, e l'età media è di circa 15 anni."
+    "È un mercato giovane: circa il 55% delle agenzie SEO milanesi ha aperto nel decennio 2011-2020, e l'età media è di circa 15 anni."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "Un clic su «agenzia seo milano» costa in media 8,66 euro, quasi tre volte la comunicazione (2,92). Le agenzie SEO pagano molto per comparire tra gli annunci, cioè nel canale che vendono come alternativa agli annunci stessi.",
-    "Pagando così tanto, è probabile che le agenzie milanesi considerino un cliente SEO molto redditizio, perché il lavoro dura nel tempo, con un canone mensile per mesi o anni. È un'ipotesi coerente con il prezzo e con l'offerta: circa il 95% realizza anche siti, circa il 90% fa web marketing.",
+    "Pagando così tanto, è probabile che le agenzie milanesi considerino un cliente SEO molto redditizio, perché il lavoro dura nel tempo, con un canone mensile per mesi o anni. Non è un dato ma un'ipotesi, che si sposa con il prezzo e con l'offerta: circa il 95% realizza anche siti, circa il 90% fa web marketing.",
     "Quasi nessuno cerca «SEM», la sigla che indica la pubblicità sui motori di ricerca: le imprese chiedono la SEO per nome e la pubblicità come «campagne Google» o web marketing."
    ]
   },
@@ -463,14 +463,14 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "Video e foto a Milano",
    "paragrafi": [
     "A Milano la keyword «casa di produzione video milano» viene cercata su Google in media 70 volte al mese; «fotografo aziendale milano» si ferma a una decina. Delle 133 agenzie milanesi della rilevazione, 63 producono video e foto per i clienti: circa il 45%.",
-    "Circa il 25% di queste agenzie lavora soprattutto con grandi marchi, circa il 30% soprattutto con piccole e medie imprese."
+    "Circa il 25% di queste agenzie serve soprattutto marchi di grandi dimensioni, circa il 30% soprattutto con piccole e medie imprese."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "La nostra rilevazione guarda alle agenzie di comunicazione, marketing e web: tra loro, a Milano, circa il 45% produce anche video e foto. Le case di produzione vere e proprie si cercano con altre parole e sono in gran parte fuori da questo conteggio.",
-    "Avendo una quota alta di grandi clienti, è probabile che a Milano una parte di queste agenzie segua la parte creativa e la regia, e affidi le riprese più complesse a case di produzione esterne, come accade di solito per gli spot. È un'ipotesi coerente con il mercato milanese, dove i ruoli sono più divisi.",
+    "Avendo una quota alta di grandi clienti, è probabile che a Milano una parte di queste agenzie segua la parte creativa e la regia, e affidi le riprese più complesse a case di produzione esterne, come accade di solito per gli spot. È un'interpretazione, da prendere come ipotesi, che torna con il mercato milanese, dove i ruoli sono più divisi.",
     "Il costo per clic di «casa di produzione video milano», 3,95 euro stimati, è l'unico valore misurabile tra le dieci città: altrove la ricerca è troppo rara."
    ]
   },
@@ -504,7 +504,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "La comunicazione a Torino",
    "paragrafi": [
     "A Torino la keyword «agenzia comunicazione torino» viene cercata su Google in media 880 volte al mese. Delle 114 agenzie torinesi analizzate da AgenziaGiusta.it, 83 offrono comunicazione: circa il 75%.",
-    "È un mercato giovane: circa il 40% delle agenzie di comunicazione che indicano l'anno di fondazione è nato tra il 2011 e il 2020, la quota più alta insieme a Firenze, e solo circa il 25% esisteva prima del 2000."
+    "È un mercato giovane: circa il 40% delle agenzie di comunicazione che indicano l'anno di fondazione è stato fondato tra il 2011 e il 2020, la quota più alta insieme a Firenze, e solo circa il 25% esisteva prima del 2000."
    ]
   },
   {
@@ -518,7 +518,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Rispetto a Milano, con cui condivide una quota alta di grandi clienti, Torino ha più agenzie che lavorano soprattutto con piccole e medie imprese: circa il 40% contro circa il 25%. Rispetto a Roma, che ha lo stesso volume di ricerche, ha meno agenzie che lavorano soprattutto con PMI: a Roma sono circa il 55%.",
+    "Rispetto a Milano, con cui condivide una quota alta di grandi clienti, Torino ha più agenzie che hanno come clienti principali le piccole e medie imprese: circa il 40% contro circa il 25%. Rispetto a Roma, che ha lo stesso volume di ricerche, ha meno agenzie orientate alle PMI: a Roma sono circa il 55%.",
     "Sull'età Torino sta in fondo alla classifica delle dieci città, insieme a Roma: un'agenzia di comunicazione torinese ha in media circa 18 anni, contro circa 25 a Bologna."
    ]
   },
@@ -545,8 +545,8 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "La pubblicità a Torino",
    "paragrafi": [
-    "Su Google la keyword «agenzia pubblicitaria torino» ha in media 260 ricerche al mese. Nella rilevazione di AgenziaGiusta.it, 33 agenzie torinesi su 114 si presentano anche come pubblicitarie: circa il 30%, una delle quote più basse delle dieci città.",
-    "Circa il 50% di queste agenzie lavora soprattutto con piccole e medie imprese, circa il 10% soprattutto con grandi marchi."
+    "Per la keyword «agenzia pubblicitaria torino» Google indica in media 260 ricerche al mese. La pubblicità è nell'offerta di 33 agenzie torinesi su 114: circa il 30%, una delle quote più basse delle dieci città.",
+    "Circa il 50% di queste agenzie ha una clientela fatta soprattutto di PMI, circa il 10% soprattutto con grandi marchi."
    ]
   },
   {
@@ -560,7 +560,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Torino ha meno agenzie pubblicitarie orientate ai grandi marchi rispetto a Milano (circa il 10% contro circa il 25%), ma più agenzie che lavorano soprattutto con PMI: circa il 50% contro circa il 25%.",
+    "Torino ha meno agenzie pubblicitarie orientate ai grandi marchi rispetto a Milano (circa il 10% contro circa il 25%), ma più agenzie con una clientela soprattutto di PMI: circa il 50% contro circa il 25%.",
     "Rispetto a Bologna, dove la pubblicità è un mestiere più anziano (circa il 40% delle agenzie esisteva prima del 2000), a Torino le agenzie pubblicitarie sono più recenti: circa il 40% ha tra sei e quindici anni."
    ]
   },
@@ -587,7 +587,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "Il marketing a Torino",
    "paragrafi": [
-    "La keyword «agenzia marketing torino» registra su Google in media 320 ricerche al mese. Delle 114 agenzie torinesi della rilevazione di AgenziaGiusta.it, 39 dichiarano servizi di marketing: circa il 35%.",
+    "Google stima per la keyword «agenzia marketing torino» una media di 320 ricerche al mese. Delle 114 agenzie torinesi che abbiamo esaminato, 39 si occupano di marketing: circa il 35%.",
     "È il mercato del marketing più giovane delle dieci città: l'età media delle agenzie è di circa 14 anni e circa il 55% è nato tra il 2011 e il 2020."
    ]
   },
@@ -678,7 +678,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "A Torino le web agency sono soprattutto agenzie recenti, nate quando fare siti era già un mestiere diffuso. Quasi tutte gestiscono anche i social (circa il 90%) e fanno web marketing (circa l'85%).",
-    "Nate in buona parte nell'ultimo decennio, molte saranno probabilmente piccole strutture aperte da sviluppatori e designer usciti da agenzie più grandi o dalle aziende informatiche della città. È un'ipotesi; la clientela la rende plausibile, perché circa il 55% lavora soprattutto con piccole e medie imprese.",
+    "Nate in buona parte nell'ultimo decennio, molte saranno probabilmente piccole strutture aperte da sviluppatori e designer usciti da agenzie più grandi o dalle aziende informatiche della città. È un'ipotesi; la clientela la rende plausibile, perché circa il 55% lavora in prevalenza per aziende piccole e medie.",
     "Il costo per clic, 4,62 euro stimati, è alto ma sotto Milano (5,41) e Roma (4,98)."
    ]
   },
@@ -712,21 +712,21 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "Il web marketing a Torino",
    "paragrafi": [
     "A Torino la keyword «agenzia web marketing torino» ha in media 40 ricerche al mese su Google. Delle 114 agenzie torinesi della rilevazione, 78 offrono web marketing: circa il 70%.",
-    "Circa il 60% lavora soprattutto con piccole e medie imprese."
+    "Circa il 60% si rivolge soprattutto a imprese di piccola e media dimensione."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "A Torino il web marketing è un servizio delle web agency: praticamente tutte le agenzie che lo offrono fanno anche siti, e circa il 90% gestisce i social. Il mercato è giovane, con un'età media di circa 16 anni.",
-    "Offrendolo quasi sempre insieme al sito, è probabile che le agenzie torinesi propongano il web marketing come seguito naturale del progetto web: prima il sito, poi le campagne per portarci visitatori. È un'ipotesi coerente con l'offerta e con le ricerche, che a Torino vanno molto più su «web agency torino» (480).",
+    "Offrendolo quasi sempre insieme al sito, è probabile che le agenzie torinesi propongano il web marketing come seguito naturale del progetto web: prima il sito, poi le campagne per portarci visitatori. È un'ipotesi, in accordo con l'offerta e con le ricerche, che a Torino vanno molto più su «web agency torino» (480).",
     "Il costo per clic, 4,84 euro stimati, è alto per 40 ricerche al mese."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Rispetto a Milano, Torino ha più agenzie di web marketing che lavorano soprattutto con PMI (circa il 60% contro circa il 35%) e pochissime con grandi marchi, circa il 5%."
+    "Rispetto a Milano, Torino ha più agenzie di web marketing con una clientela soprattutto di PMI (circa il 60% contro circa il 35%) e pochissime con grandi marchi, circa il 5%."
    ]
   },
   {
@@ -753,20 +753,20 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "Grafica e branding a Torino",
    "paragrafi": [
     "A Torino la keyword «agenzia grafica torino» ha su Google in media 70 ricerche al mese; «agenzia branding torino» non ha un volume misurabile. Delle 114 agenzie torinesi della rilevazione, 84 offrono grafica e branding: circa il 75%.",
-    "Circa il 20% lavora soprattutto con grandi marchi, la seconda quota dopo Milano."
+    "Circa il 20% ha come clienti principali i grandi marchi, la seconda quota dopo Milano."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "Il costo per clic di «agenzia grafica torino», 3,41 euro stimati, è il più alto delle dieci città per questa ricerca, più che a Milano (2,99), con un volume molto più basso.",
-    "Pagando così tanto per una ricerca rara, è probabile che le agenzie torinesi considerino la grafica un modo per entrare in un'azienda, da cui poi far nascere progetti più grandi. È un'ipotesi coerente con l'offerta: circa l'80% fa anche siti e circa l'80% gestisce i social."
+    "Pagando così tanto per una ricerca rara, è probabile che le agenzie torinesi considerino la grafica un modo per entrare in un'azienda, da cui poi far nascere progetti più grandi. Resta un'ipotesi, ma in linea con l'offerta: circa l'80% fa anche siti e circa l'80% gestisce i social."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Torino ha un mercato della grafica più giovane di Milano: circa il 45% delle agenzie è nato tra il 2011 e il 2020, e circa il 25% esisteva prima del 2000."
+    "Torino ha un mercato della grafica più giovane di Milano: circa il 45% delle agenzie è stato fondato tra il 2011 e il 2020, e circa il 25% esisteva prima del 2000."
    ]
   },
   {
@@ -793,14 +793,14 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "Le agenzie creative a Torino",
    "paragrafi": [
     "A Torino la keyword «agenzia creativa torino» viene cercata su Google in media 90 volte al mese. Delle 114 agenzie torinesi della rilevazione, 47 si presentano come creative: circa il 40%.",
-    "Circa il 30% lavora soprattutto con grandi marchi, la seconda quota dopo Milano; circa il 25% soprattutto con piccole e medie imprese."
+    "Circa il 30% lavora in prevalenza per grandi aziende, la seconda quota dopo Milano; circa il 25% soprattutto con piccole e medie imprese."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "Torino ha un mercato creativo più orientato ai grandi clienti di quanto la sua dimensione farebbe pensare. Il costo per clic, invece, è basso: 1,50 euro stimati.",
-    "Avendo in città grandi gruppi industriali, fondazioni culturali ed eventi di richiamo nazionale, è probabile che una parte delle agenzie creative torinesi lavori per committenti di grandi dimensioni, anche nel settore della cultura. È un'ipotesi coerente con la quota di grandi clienti.",
+    "Avendo in città grandi gruppi industriali, fondazioni culturali ed eventi di richiamo nazionale, è probabile che una parte delle agenzie creative torinesi lavori per committenti di grandi dimensioni, anche nel settore della cultura. È solo un'ipotesi, compatibile con la quota di grandi clienti.",
     "Circa l'85% di queste agenzie fa anche grafica e circa l'85% gestisce i social."
    ]
   },
@@ -834,14 +834,14 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "I social a Torino",
    "paragrafi": [
     "A Torino la keyword «agenzia social media torino» ha su Google circa 10 ricerche al mese. Delle 114 agenzie torinesi della rilevazione, 89 gestiscono i social: circa l'80%.",
-    "Circa il 50% lavora soprattutto con piccole e medie imprese. Il mercato è giovane: età media di circa 16 anni, circa il 50% delle agenzie è nato tra il 2011 e il 2020."
+    "Circa il 50% ha come clienti principali le piccole e medie imprese. Il mercato è giovane: età media di circa 16 anni, circa il 50% delle agenzie è nato tra il 2011 e il 2020."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "A Torino i social si gestiscono molto e si cercano pochissimo, e chi compra annunci paga poco: 1,26 euro per clic stimati.",
-    "Essendo agenzie giovani, nate quando i social erano già uno strumento normale per le imprese, è probabile che a Torino la gestione social sia per molte il servizio con cui si comincia a lavorare con un cliente, insieme al sito (circa il 90%). È un'ipotesi coerente con l'età e con l'offerta."
+    "Essendo agenzie giovani, nate quando i social erano già uno strumento normale per le imprese, è probabile che a Torino la gestione social sia per molte il servizio con cui si comincia a lavorare con un cliente, insieme al sito (circa il 90%). Si tratta di un'ipotesi, che si accorda con l'età e con l'offerta."
    ]
   },
   {
@@ -873,7 +873,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "Ufficio stampa e PR a Torino",
    "paragrafi": [
-    "A Torino la keyword «ufficio stampa torino» ha su Google in media 50 ricerche al mese; «agenzia pr torino» non ha un volume misurabile. Delle 114 agenzie torinesi della rilevazione, 18 offrono ufficio stampa e relazioni pubbliche: circa il 15%.",
+    "A Torino la keyword «ufficio stampa torino» ha su Google in media 50 ricerche al mese; «agenzia pr torino» non ha un volume misurabile. L'ufficio stampa è nell'offerta di 18 agenzie torinesi su 114: circa il 15%.",
     "Le agenzie con clienti indicati sono dodici: troppo poche per una percentuale affidabile."
    ]
   },
@@ -881,7 +881,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "A Torino l'ufficio stampa si cerca con la parola italiana, e costa poco: 1,36 euro per clic stimati. Tutte le agenzie che lo offrono gestiscono anche i social, e circa il 90% fa grafica.",
-    "Offrendolo sempre insieme ai social, è probabile che le agenzie torinesi propongano l'ufficio stampa come parte di un lavoro di comunicazione più ampio, per clienti che vogliono visibilità su giornali e social insieme. È un'ipotesi coerente con l'offerta."
+    "Offrendolo sempre insieme ai social, è probabile che le agenzie torinesi propongano l'ufficio stampa come parte di un lavoro di comunicazione più ampio, per clienti che vogliono visibilità su giornali e social insieme. È un'ipotesi, che va d'accordo con l'offerta."
    ]
   },
   {
@@ -914,14 +914,14 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "La SEO a Torino",
    "paragrafi": [
     "A Torino la keyword «agenzia seo torino» viene cercata su Google in media 70 volte al mese. Delle 114 agenzie torinesi della rilevazione, 72 offrono SEO: circa il 65%.",
-    "Solo circa il 10% delle agenzie SEO torinesi esisteva prima del 2000; circa il 50% è nato tra il 2011 e il 2020."
+    "Solo circa il 10% delle agenzie SEO torinesi esisteva prima del 2000; circa il 50% ha aperto nel decennio 2011-2020."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "A Torino la SEO si cerca poco rispetto alla dimensione della città, molto meno di Milano e Roma (390). Il costo per clic, 3,51 euro stimati, è meno della metà di Milano.",
-    "Essendo la SEO offerta da agenzie giovani e quasi tutte con siti (circa il 95%), è probabile che a Torino venga venduta soprattutto insieme al sito, come impostazione iniziale e manutenzione, più che come servizio cercato da solo. È un'ipotesi coerente con le ricerche, che a Torino vanno molto più su «web agency torino» (480)."
+    "Essendo la SEO offerta da agenzie giovani e quasi tutte con siti (circa il 95%), è probabile che a Torino venga venduta soprattutto insieme al sito, come impostazione iniziale e manutenzione, più che come servizio cercato da solo. Lo proponiamo come ipotesi, in linea con le ricerche, che a Torino vanno molto più su «web agency torino» (480)."
    ]
   },
   {
@@ -953,7 +953,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "Video e foto a Torino",
    "paragrafi": [
-    "A Torino la keyword «casa di produzione video torino» ha su Google circa 10 ricerche al mese. Delle 114 agenzie torinesi della rilevazione, 56 producono video e foto: circa il 50%.",
+    "A Torino la keyword «casa di produzione video torino» si ferma su Google a una decina di ricerche al mese. Delle 114 agenzie torinesi della rilevazione, 56 producono video e foto: circa il 50%.",
     "È il mercato più giovane delle dieci città per questo servizio: età media di circa 12 anni, e circa il 60% delle agenzie è nato tra il 2011 e il 2020."
    ]
   },
@@ -993,7 +993,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "La comunicazione a Bologna",
    "paragrafi": [
-    "A Bologna la keyword «agenzia comunicazione bologna» viene cercata su Google in media 590 volte al mese. Delle 85 agenzie bolognesi analizzate da AgenziaGiusta.it, 66 offrono comunicazione: circa l'80%, la quota più alta delle dieci città.",
+    "A Bologna la keyword «agenzia comunicazione bologna» viene cercata su Google in media 590 volte al mese. Delle 85 agenzie bolognesi analizzate da AgenziaGiusta.it, 66 offrono comunicazione: circa l'80%, il valore più alto tra le dieci città.",
     "È anche il mercato più maturo: le agenzie di comunicazione bolognesi hanno in media circa 25 anni, il valore più alto delle dieci città, e circa il 35% esisteva già prima del 2000."
    ]
   },
@@ -1035,7 +1035,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "La pubblicità a Bologna",
    "paragrafi": [
-    "Su Google la keyword «agenzia pubblicitaria bologna» ha in media 140 ricerche al mese. Nella rilevazione di AgenziaGiusta.it, 33 agenzie bolognesi su 85 si presentano anche come pubblicitarie: circa il 40%.",
+    "Per la keyword «agenzia pubblicitaria bologna» Google indica in media 140 ricerche al mese. La pubblicità è nell'offerta di 33 agenzie bolognesi su 85: circa il 40%.",
     "È un mercato pubblicitario anziano: circa il 40% delle agenzie esisteva prima del 2000 e l'età media è di circa 25 anni, la più alta tra le città con dati sufficienti."
    ]
   },
@@ -1043,14 +1043,14 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "Il costo per clic di «agenzia pubblicitaria bologna», 2,38 euro stimati, è basso, come quello della comunicazione in città. A Bologna poche agenzie pagano per comparire tra gli annunci, qualunque sia la ricerca.",
-    "Essendo agenzie nate in buona parte prima del web, è probabile che la loro clientela si sia formata sulla pubblicità tradizionale, stampa, affissioni, radio locali, e che si rinnovi soprattutto per relazioni. È un'ipotesi coerente con l'età del mercato e con il basso investimento negli annunci.",
+    "Essendo agenzie nate in buona parte prima del web, è probabile che la loro clientela si sia formata sulla pubblicità tradizionale, stampa, affissioni, radio locali, e che si rinnovi soprattutto per relazioni. È una lettura possibile, coerente con l'età del mercato e con il basso investimento negli annunci.",
     "Oggi però l'offerta è cambiata: circa il 90% di queste agenzie fa anche grafica e circa l'85% realizza siti. Le agenzie pubblicitarie bolognesi sono diventate studi integrati."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Bologna ha poche agenzie pubblicitarie che lavorano soprattutto con grandi marchi, circa il 5%, contro circa il 25% a Milano. Circa il 40% lavora soprattutto con PMI, come a Padova e Verona.",
+    "Bologna ha poche agenzie pubblicitarie che lavorano soprattutto con grandi marchi, circa il 5%, contro circa il 25% a Milano. Circa il 40% conta soprattutto, tra i clienti, le PMI, come a Padova e Verona.",
     "Rispetto a Roma, il cui mercato pubblicitario si è formato quasi tutto nel primo decennio del web, Bologna ha agenzie distribuite nel tempo: circa il 40% fondate prima del 2000, altrettante nel decennio successivo."
    ]
   },
@@ -1077,8 +1077,8 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "Il marketing a Bologna",
    "paragrafi": [
-    "La keyword «agenzia marketing bologna» registra su Google in media 170 ricerche al mese. Delle 85 agenzie bolognesi della rilevazione di AgenziaGiusta.it, 32 dichiarano servizi di marketing: circa il 40%.",
-    "Circa il 45% lavora soprattutto con piccole e medie imprese e circa il 15% soprattutto con grandi marchi."
+    "Google stima per la keyword «agenzia marketing bologna» una media di 170 ricerche al mese. Delle 85 agenzie bolognesi che abbiamo esaminato, 32 si occupano di marketing: circa il 40%.",
+    "Circa il 45% lavora in prevalenza per aziende piccole e medie e circa il 15% soprattutto con grandi marchi."
    ]
   },
   {
@@ -1092,7 +1092,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Con Torino, Bologna ha la quota più alta di agenzie di marketing che lavorano soprattutto con grandi marchi, circa il 15%. Rispetto a Napoli, dove circa il 75% lavora soprattutto con PMI, la clientela bolognese è molto più varia."
+    "Con Torino, Bologna ha il maggior numero, in proporzione, di agenzie di marketing che lavorano soprattutto con grandi marchi, circa il 15%. Rispetto a Napoli, dove circa il 75% lavora soprattutto con PMI, la clientela bolognese è molto più varia."
    ]
   },
   {
@@ -1118,15 +1118,15 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "I centri media a Bologna",
    "paragrafi": [
-    "Su Google la keyword «centro media bologna» si ferma a una decina di ricerche al mese. Nella rilevazione di AgenziaGiusta.it, però, 16 agenzie bolognesi su 85 dichiarano di pianificare e acquistare spazi pubblicitari: circa il 20%, la quota più alta delle dieci città.",
-    "Le agenzie con clienti indicati sono nove, troppo poche per una percentuale affidabile."
+    "Su Google la keyword «centro media bologna» si ferma a una decina di ricerche al mese. Nella rilevazione di AgenziaGiusta.it, però, 16 agenzie bolognesi su 85 dichiarano di pianificare e acquistare spazi pubblicitari: circa il 20%, il valore più alto tra le dieci città.",
+    "Quelle che indicano i propri clienti sono nove, troppo poche per una percentuale affidabile."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "Bologna ha la quota più alta di agenzie che pianificano media, più di Milano. È un dato inatteso per una città di queste dimensioni.",
-    "Avendo un sistema di mezzi locali solido, con quotidiani, radio e televisioni regionali, è probabile che molte agenzie bolognesi abbiano mantenuto la pianificazione come parte del mestiere, per clienti che fanno pubblicità soprattutto in Emilia-Romagna. È un'ipotesi coerente con un mercato di agenzie anziane, formate sulla pubblicità tradizionale.",
+    "Bologna ha la percentuale più alta di agenzie che pianificano media, più di Milano. È un dato inatteso per una città di queste dimensioni.",
+    "Avendo un sistema di mezzi locali solido, con quotidiani, radio e televisioni regionali, è probabile che molte agenzie bolognesi abbiano mantenuto la pianificazione come parte del mestiere, per clienti che fanno pubblicità soprattutto in Emilia-Romagna. Non è un dato ma un'ipotesi, che si sposa con un mercato di agenzie anziane, formate sulla pubblicità tradizionale.",
     "Le agenzie che pianificano media sono legate soprattutto alla grafica (circa l'80%) e ai siti (circa il 75%): sono agenzie integrate, non centri media specializzati."
    ]
   },
@@ -1167,14 +1167,14 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "Bologna ha lo stesso volume di ricerche di Padova e Firenze, ma un costo per clic molto più alto: 4,95 euro stimati, contro 3,60 a Padova e 3,15 a Firenze. Per il sito, a Bologna, le agenzie si fanno concorrenza negli annunci molto più che per la comunicazione (1,76).",
-    "Pagando poco per la comunicazione e molto per il sito, è probabile che le agenzie bolognesi vedano nel sito il servizio con cui si entra in un'azienda, da cui poi nascono gli altri lavori. È un'ipotesi coerente con l'offerta: circa l'85% fa anche web marketing.",
+    "Pagando poco per la comunicazione e molto per il sito, è probabile che le agenzie bolognesi vedano nel sito il servizio con cui si entra in un'azienda, da cui poi nascono gli altri lavori. È un'interpretazione, da prendere come ipotesi, che torna con l'offerta: circa l'85% fa anche web marketing.",
     "Per un'azienda bolognese significa che gli annunci per «web agency» sono molto affollati, mentre nella comunicazione quasi nessuno compra spazi."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Tra le tre città con 210 ricerche al mese, Bologna ha il costo per clic più alto. Sulla clientela è simile a Padova: circa il 50% delle web agency lavora soprattutto con PMI, circa il 10% con grandi marchi."
+    "Tra le tre città con 210 ricerche al mese, Bologna ha il costo per clic più alto. Sulla clientela è simile a Padova: circa il 50% delle web agency ha come clienti principali le PMI, circa il 10% con grandi marchi."
    ]
   },
   {
@@ -1249,13 +1249,13 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "A Bologna la grafica si cerca pochissimo con il proprio nome e costa poco: 1,36 euro per clic stimati. È un servizio che quasi tutte le agenzie offrono e che pochi clienti cercano a parte.",
-    "Essendo agenzie anziane, è probabile che molte siano nate come studi grafici e siano poi diventate agenzie di comunicazione e web: oggi circa il 90% di quelle che offrono grafica realizza anche siti. È un'ipotesi coerente con l'età del mercato."
+    "Essendo agenzie anziane, è probabile che molte siano nate come studi grafici e siano poi diventate agenzie di comunicazione e web: oggi circa il 90% di quelle che offrono grafica realizza anche siti. È un'ipotesi, in accordo con l'età del mercato."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Bologna ha meno agenzie di grafica orientate ai grandi marchi rispetto a Torino (circa il 5% contro circa il 20%) e una clientela simile a Firenze e Padova, con circa il 45-50% che lavora soprattutto con PMI."
+    "Bologna ha meno agenzie di grafica orientate ai grandi marchi rispetto a Torino (circa il 5% contro circa il 20%) e una clientela simile a Firenze e Padova, con circa il 45-50% che serve in prevalenza PMI."
    ]
   },
   {
@@ -1282,14 +1282,14 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "Le agenzie creative a Bologna",
    "paragrafi": [
     "A Bologna la keyword «agenzia creativa bologna» viene cercata su Google circa 30 volte al mese. Delle 85 agenzie bolognesi della rilevazione, 29 si presentano come creative: circa il 35%.",
-    "Le agenzie con clienti indicati sono diciassette: circa il 40% lavora soprattutto con piccole e medie imprese."
+    "Le agenzie che dichiarano con chi lavorano sono diciassette: circa il 40% lavora in prevalenza per aziende piccole e medie."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "A Bologna le agenzie creative fanno quasi tutte anche grafica e siti (circa il 95% ciascuno). La creatività qui non è un mestiere separato dall'esecuzione.",
-    "Essendo un mercato di agenzie integrate e anziane, è probabile che a Bologna l'idea creativa venga venduta insieme alla sua realizzazione, dal concetto ai materiali finiti. È un'ipotesi coerente con l'offerta.",
+    "Essendo un mercato di agenzie integrate e anziane, è probabile che a Bologna l'idea creativa venga venduta insieme alla sua realizzazione, dal concetto ai materiali finiti. Resta un'ipotesi, ma in linea con l'offerta.",
     "Il costo per clic è basso, 1,25 euro stimati."
    ]
   },
@@ -1322,7 +1322,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "I social a Bologna",
    "paragrafi": [
-    "A Bologna la keyword «agenzia social media bologna» ha su Google circa 10 ricerche al mese. Delle 85 agenzie bolognesi della rilevazione, 65 gestiscono i social: circa il 75%.",
+    "A Bologna la keyword «agenzia social media bologna» raccoglie su Google una decina di ricerche al mese. Delle 85 agenzie bolognesi della rilevazione, 65 gestiscono i social: circa il 75%.",
     "Le agenzie social bolognesi sono le più anziane delle dieci città: età media di circa 25 anni."
    ]
   },
@@ -1362,15 +1362,15 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "Ufficio stampa e PR a Bologna",
    "paragrafi": [
-    "A Bologna la keyword «ufficio stampa bologna» ha su Google in media 40 ricerche al mese. Delle 85 agenzie bolognesi della rilevazione, 21 offrono ufficio stampa e relazioni pubbliche: circa il 25%, la stessa quota di Milano.",
-    "Le agenzie con clienti indicati sono dodici: troppo poche per una percentuale affidabile."
+    "A Bologna la keyword «ufficio stampa bologna» ha su Google in media 40 ricerche al mese. L'ufficio stampa è nell'offerta di 21 agenzie bolognesi su 85: circa il 25%, la stessa quota di Milano.",
+    "Sul tipo di clienti abbiamo dati per dodici agenzie: troppo poche per una percentuale affidabile."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "Bologna ha una quota di agenzie con ufficio stampa alta per una città di queste dimensioni, ma una ricerca poco costosa: 1,30 euro per clic stimati.",
-    "Avendo in città fiere internazionali, un'università con grande visibilità e un sistema di stampa locale solido, è probabile che a Bologna le relazioni con i giornalisti siano una parte normale del lavoro di molte agenzie di comunicazione. È un'ipotesi coerente con la quota di agenzie che offrono il servizio."
+    "Avendo in città fiere internazionali, un'università con grande visibilità e un sistema di stampa locale solido, è probabile che a Bologna le relazioni con i giornalisti siano una parte normale del lavoro di molte agenzie di comunicazione. È solo un'ipotesi, compatibile con la quota di agenzie che offrono il servizio."
    ]
   },
   {
@@ -1403,7 +1403,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "La SEO a Bologna",
    "paragrafi": [
     "A Bologna la keyword «agenzia seo bologna» viene cercata su Google circa 40 volte al mese. Delle 85 agenzie bolognesi della rilevazione, 53 offrono SEO: circa il 60%.",
-    "Circa il 55% lavora soprattutto con piccole e medie imprese, e circa il 55% è nato tra il 2000 e il 2010."
+    "Circa il 55% lavora soprattutto con piccole e medie imprese, e circa il 55% ha aperto nel decennio 2000-2010."
    ]
   },
   {
@@ -1442,7 +1442,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "Video e foto a Bologna",
    "paragrafi": [
-    "A Bologna la keyword «casa di produzione video bologna» ha su Google circa 10 ricerche al mese. Delle 85 agenzie bolognesi della rilevazione, 46 producono video e foto: circa il 55%.",
+    "A Bologna la keyword «casa di produzione video bologna» conta su Google una decina di ricerche mensili. Delle 85 agenzie bolognesi della rilevazione, 46 producono video e foto: circa il 55%.",
     "Le agenzie video bolognesi hanno un'età media di circa 25 anni, tra le più alte delle dieci città."
    ]
   },
@@ -1450,7 +1450,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "A Bologna più della metà delle agenzie produce video e foto, quasi sempre insieme a grafica e siti (circa il 90% ciascuno). È un servizio integrato, non una specializzazione.",
-    "Avendo molte imprese che esportano macchine e prodotti tecnici, è probabile che a Bologna una parte importante del lavoro video riguardi prodotti industriali: macchine in funzione, cataloghi video, materiali per le fiere internazionali. È un'ipotesi coerente con il tessuto di imprese della provincia."
+    "Avendo molte imprese che esportano macchine e prodotti tecnici, è probabile che a Bologna una parte importante del lavoro video riguardi prodotti industriali: macchine in funzione, cataloghi video, materiali per le fiere internazionali. Si tratta di un'ipotesi, che si accorda con il tessuto di imprese della provincia."
    ]
   },
   {
@@ -1483,14 +1483,14 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "La comunicazione a Padova",
    "paragrafi": [
     "A Padova la keyword «agenzia comunicazione padova» viene cercata su Google in media 590 volte al mese, con il picco a marzo. Delle 84 agenzie padovane analizzate da AgenziaGiusta.it, 64 offrono comunicazione: circa il 75%.",
-    "Circa il 40% di queste agenzie è nato tra il 2000 e il 2010, circa il 30% esisteva già prima. Lavorano con clienti di ogni dimensione: circa il 40% soprattutto con piccole e medie imprese, circa il 10% soprattutto con grandi marchi."
+    "Circa il 40% di queste agenzie è stato fondato tra il 2000 e il 2010, circa il 30% esisteva già prima. Lavorano con clienti di ogni dimensione: circa il 40% soprattutto con piccole e medie imprese, circa il 10% soprattutto con grandi marchi."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "A Padova colpisce il peso del marketing. «agenzia marketing padova» viene cercata in media 320 volte al mese, più di «web agency padova» (210) e quasi tre volte «agenzia pubblicitaria padova» (110).",
-    "Cercando un'agenzia di marketing più che di pubblicità, è probabile che le imprese padovane pensino alla comunicazione soprattutto come strumento per vendere: è un'ipotesi coerente con un tessuto di imprese manifatturiere e commerciali, abituate a valutare ogni spesa sul ritorno. Per un'agenzia di comunicazione vuol dire dover dimostrare i risultati in contatti e vendite, non solo in immagine.",
+    "Cercando un'agenzia di marketing più che di pubblicità, è probabile che le imprese padovane pensino alla comunicazione soprattutto come strumento per vendere: è un'ipotesi, in accordo con un tessuto di imprese manifatturiere e commerciali, abituate a valutare ogni spesa sul ritorno. Per un'agenzia di comunicazione vuol dire dover dimostrare i risultati in contatti e vendite, non solo in immagine.",
     "Il costo per clic, 2,24 euro stimati, è più alto di Bologna (1,76) a parità di volume: a Padova più agenzie pagano per farsi trovare. È coerente con un mercato con molte agenzie in provincia, vicino ai distretti, che hanno bisogno di Google per arrivare anche ai clienti del capoluogo."
    ]
   },
@@ -1498,7 +1498,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "I confronti",
    "paragrafi": [
     "Padova e Verona hanno mercati simili per età e clienti, ma a Padova le agenzie di comunicazione sono più integrate con i social: circa il 90% li gestisce, contro circa il 75% a Verona. La grafica è offerta da circa l'85% delle agenzie padovane.",
-    "Rispetto alle città del Sud la distanza sulla clientela è netta: circa il 40% di agenzie che lavorano soprattutto con PMI, contro circa il 65% di Bari e circa il 60% di Napoli e Palermo."
+    "Rispetto alle città del Sud la distanza sulla clientela è netta: circa il 40% di agenzie orientate alle PMI, contro circa il 65% di Bari e circa il 60% di Napoli e Palermo."
    ]
   },
   {
@@ -1524,8 +1524,8 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "La pubblicità a Padova",
    "paragrafi": [
-    "Su Google la keyword «agenzia pubblicitaria padova» ha in media 110 ricerche al mese. Nella rilevazione di AgenziaGiusta.it, 31 agenzie padovane su 84 si presentano anche come pubblicitarie: circa il 35%.",
-    "Il numero di agenzie con clienti indicati è basso, quindici, e i dati sulla clientela vanno presi con cautela: circa il 35% lavora soprattutto con PMI e nessuna soprattutto con grandi marchi."
+    "Per la keyword «agenzia pubblicitaria padova» Google indica in media 110 ricerche al mese. La pubblicità è nell'offerta di 31 agenzie padovane su 84: circa il 35%.",
+    "Il numero di agenzie con clienti indicati è basso, quindici, e i dati sulla clientela vanno presi con cautela: circa il 35% conta soprattutto, tra i clienti, le PMI e nessuna soprattutto con grandi marchi."
    ]
   },
   {
@@ -1566,15 +1566,15 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "Il marketing a Padova",
    "paragrafi": [
-    "La keyword «agenzia marketing padova» registra su Google in media 320 ricerche al mese. Delle 84 agenzie padovane della rilevazione di AgenziaGiusta.it, 37 dichiarano servizi di marketing: circa il 45%, la quota più alta insieme a Roma.",
-    "Circa il 40% di queste agenzie lavora soprattutto con piccole e medie imprese; nessuna dichiara di lavorare soprattutto con grandi marchi."
+    "Google stima per la keyword «agenzia marketing padova» una media di 320 ricerche al mese. Delle 84 agenzie padovane che abbiamo esaminato, 37 si occupano di marketing: circa il 45%, la quota più alta insieme a Roma.",
+    "Circa il 40% di queste agenzie ha una clientela fatta soprattutto di PMI; nessuna dichiara di lavorare soprattutto con grandi marchi."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "A Padova le agenzie di marketing sono anche le più complete sul piano operativo: circa il 95% realizza siti e circa il 95% gestisce i social. Il marketing qui non è consulenza separata dall'esecuzione, ma un servizio che comprende tutto quello che serve per farlo.",
-    "Lavorando con imprese medie e piccole, che raramente hanno un ufficio marketing, è probabile che l'agenzia faccia insieme da stratega e da esecutore: decide il piano e lo realizza. È un'ipotesi coerente con l'assenza di grandi clienti, che di solito hanno strutture interne e cercano fornitori più specializzati.",
+    "Lavorando con imprese medie e piccole, che raramente hanno un ufficio marketing, è probabile che l'agenzia faccia insieme da stratega e da esecutore: decide il piano e lo realizza. È un'ipotesi, che va d'accordo con l'assenza di grandi clienti, che di solito hanno strutture interne e cercano fornitori più specializzati.",
     "Anche qui il marketing costa più della comunicazione: 2,92 euro a clic contro 2,24."
    ]
   },
@@ -1615,7 +1615,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "A Padova nessuno cerca un centro media per nome. Le poche agenzie che pianificano lo fanno dentro un'offerta più ampia: circa il 90% gestisce anche i social, circa l'80% fa grafica.",
-    "Mancando una domanda esplicita, è probabile che per le imprese padovane la pianificazione sia una parte del lavoro dell'agenzia di comunicazione o di marketing, e non un servizio da cercare a parte. È un'ipotesi coerente con un mercato di imprese medie, con budget pubblicitari che raramente giustificano un fornitore dedicato."
+    "Mancando una domanda esplicita, è probabile che per le imprese padovane la pianificazione sia una parte del lavoro dell'agenzia di comunicazione o di marketing, e non un servizio da cercare a parte. Lo proponiamo come ipotesi, in linea con un mercato di imprese medie, con budget pubblicitari che raramente giustificano un fornitore dedicato."
    ]
   },
   {
@@ -1648,7 +1648,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "Le web agency a Padova",
    "paragrafi": [
     "La keyword «web agency padova» ha su Google in media 210 ricerche al mese, quante «web agency bologna» e «web agency firenze». Delle 84 agenzie padovane della rilevazione, 75 realizzano siti: circa il 90%, una delle quote più alte delle dieci città.",
-    "Il mercato si è formato soprattutto tra il 2000 e il 2010: in quel decennio è nato circa il 45% delle web agency padovane che indicano l'anno di fondazione, mentre circa il 15% esisteva già prima del 2000. Circa il 50% lavora soprattutto con piccole e medie imprese; i grandi marchi sono un'eccezione, meno del 5%."
+    "Il mercato si è formato soprattutto tra il 2000 e il 2010: in quel decennio è nato circa il 45% delle web agency padovane che indicano l'anno di fondazione, mentre circa il 15% esisteva già prima del 2000. Circa il 50% ha come clienti principali le piccole e medie imprese; i grandi marchi sono un'eccezione, meno del 5%."
    ]
   },
   {
@@ -1662,7 +1662,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Rispetto a Verona, dove circa il 45% delle web agency esisteva prima del 2000, e a Bologna (circa 30%), il mercato padovano è più giovane. La clientela è simile a quella di Bologna e Verona, con circa il 50% di agenzie che lavorano soprattutto con piccole e medie imprese, lontana dal 70-75% di Napoli, Palermo e Bari.",
+    "Rispetto a Verona, dove circa il 45% delle web agency esisteva prima del 2000, e a Bologna (circa 30%), il mercato padovano è più giovane. La clientela è simile a quella di Bologna e Verona, con circa il 50% di agenzie che hanno come clienti principali le piccole e medie imprese, lontana dal 70-75% di Napoli, Palermo e Bari.",
     "Tra le tre città con lo stesso volume di ricerche, Padova (3,60 euro) sta tra Firenze (3,15) e Bologna (4,95): a parità di domanda, a Bologna le agenzie spendono di più per comparire negli annunci."
    ]
   },
@@ -1690,14 +1690,14 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "Il web marketing a Padova",
    "paragrafi": [
     "A Padova la keyword «agenzia web marketing padova» ha su Google in media 70 ricerche al mese, più che a Torino e Bologna. Delle 84 agenzie padovane della rilevazione, 66 offrono web marketing: circa l'80%.",
-    "Tutte, o quasi, realizzano anche siti, e circa il 90% gestisce i social. Circa il 50% lavora soprattutto con piccole e medie imprese."
+    "Tutte, o quasi, realizzano anche siti, e circa il 90% gestisce i social. Circa il 50% lavora in prevalenza per aziende piccole e medie."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "Padova cerca il web marketing più di città più grandi: 70 ricerche al mese contro 40 a Torino e 20 a Bologna. E paga molto per farsi trovare: 5,25 euro per clic stimati.",
-    "Cercando di più il web marketing, è probabile che le imprese padovane abbiano più chiaro cosa vogliono dal digitale: contatti e vendite, più che immagine. È un'ipotesi coerente con il peso del marketing nelle ricerche della città."
+    "Cercando di più il web marketing, è probabile che le imprese padovane abbiano più chiaro cosa vogliono dal digitale: contatti e vendite, più che immagine. È una lettura possibile, coerente con il peso del marketing nelle ricerche della città."
    ]
   },
   {
@@ -1730,14 +1730,14 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "Grafica e branding a Padova",
    "paragrafi": [
     "La keyword «agenzia grafica padova» ha su Google circa 20 ricerche al mese. Delle 84 agenzie padovane della rilevazione, 62 offrono grafica e branding: circa il 75%.",
-    "Circa il 45% lavora soprattutto con piccole e medie imprese, circa il 10% soprattutto con grandi marchi."
+    "Circa il 45% si rivolge soprattutto a imprese di piccola e media dimensione, circa il 10% soprattutto con grandi marchi."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "Il costo per clic di «agenzia grafica padova» è il più basso delle dieci città: 0,99 euro stimati. Quasi nessuna agenzia paga per farsi trovare su questa ricerca.",
-    "A Padova le agenzie che fanno grafica gestiscono quasi tutte anche i social (circa il 90%). Lavorando con imprese medie, è probabile che la grafica venga venduta soprattutto come produzione continua di materiali per i social e per le fiere, più che come progetto di identità. È un'ipotesi coerente con l'offerta."
+    "A Padova le agenzie che fanno grafica gestiscono quasi tutte anche i social (circa il 90%). Lavorando con imprese medie, è probabile che la grafica venga venduta soprattutto come produzione continua di materiali per i social e per le fiere, più che come progetto di identità. Non è un dato ma un'ipotesi, che si sposa con l'offerta."
    ]
   },
   {
@@ -1770,14 +1770,14 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "Le agenzie creative a Padova",
    "paragrafi": [
     "A Padova la keyword «agenzia creativa padova» viene cercata su Google circa 30 volte al mese, con il picco a settembre. Delle 84 agenzie padovane della rilevazione, 39 si presentano come creative: circa il 45%, una delle quote più alte.",
-    "Circa il 40% lavora soprattutto con piccole e medie imprese, circa il 10% soprattutto con grandi marchi."
+    "Circa il 40% ha una clientela fatta soprattutto di PMI, circa il 10% soprattutto con grandi marchi."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "Con lo stesso volume di Bologna e Firenze, a Padova la ricerca costa più del doppio: 3,16 euro per clic stimati, contro 1,25 e 1,28.",
-    "Pagando di più per una ricerca rara, è probabile che alcune agenzie padovane puntino sulla parola «creativa» per distinguersi in un mercato di agenzie molto simili tra loro, quasi tutte con social e grafica (circa il 90% ciascuno). È un'ipotesi coerente con l'offerta."
+    "Pagando di più per una ricerca rara, è probabile che alcune agenzie padovane puntino sulla parola «creativa» per distinguersi in un mercato di agenzie molto simili tra loro, quasi tutte con social e grafica (circa il 90% ciascuno). È un'interpretazione, da prendere come ipotesi, che torna con l'offerta."
    ]
   },
   {
@@ -1849,7 +1849,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "Ufficio stampa e PR a Padova",
    "paragrafi": [
-    "A Padova la keyword «ufficio stampa padova» ha su Google circa 10 ricerche al mese, con il picco a maggio. Delle 84 agenzie padovane della rilevazione, 14 offrono ufficio stampa e relazioni pubbliche: circa il 15%.",
+    "A Padova la keyword «ufficio stampa padova» si ferma su Google a una decina di ricerche al mese, con il picco a maggio. L'ufficio stampa è nell'offerta di 14 agenzie padovane su 84: circa il 15%.",
     "Undici indicano i propri clienti: abbastanza per farsi un'idea, non per una percentuale."
    ]
   },
@@ -1857,7 +1857,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "A Padova l'ufficio stampa si cerca pochissimo, ma il costo per clic è alto: 3,22 euro stimati. Su una ricerca così rara bastano poche agenzie per far salire il prezzo.",
-    "Le agenzie padovane che offrono ufficio stampa fanno quasi tutte anche grafica e social (circa il 95% ciascuno). Lavorando con imprese medie, è probabile che l'ufficio stampa venga proposto soprattutto per occasioni precise, come un anniversario, un'inaugurazione o una fiera, più che come attività continua. È un'ipotesi coerente con un mercato di imprese che comunicano poco con i giornali."
+    "Le agenzie padovane che offrono ufficio stampa fanno quasi tutte anche grafica e social (circa il 95% ciascuno). Lavorando con imprese medie, è probabile che l'ufficio stampa venga proposto soprattutto per occasioni precise, come un anniversario, un'inaugurazione o una fiera, più che come attività continua. È un'ipotesi, in accordo con un mercato di imprese che comunicano poco con i giornali."
    ]
   },
   {
@@ -1890,14 +1890,14 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "La SEO a Padova",
    "paragrafi": [
     "A Padova la keyword «agenzia seo padova» viene cercata su Google in media 70 volte al mese, quanto a Torino. Delle 84 agenzie padovane della rilevazione, 65 offrono SEO: circa il 75%, la quota più alta insieme a Roma.",
-    "Circa il 50% lavora soprattutto con piccole e medie imprese."
+    "Circa il 50% lavora in prevalenza per aziende piccole e medie."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "Padova ha la stessa domanda di Torino, ma gli annunci costano meno della metà: 1,64 euro per clic stimati, contro 3,51.",
-    "Offrendo la SEO circa il 75% delle agenzie e pagando poco per gli annunci, è probabile che a Padova la SEO sia un servizio normale, venduto a quasi tutti i clienti del sito, più che una specializzazione per cui competere. È un'ipotesi coerente con l'offerta: tutte le agenzie che fanno SEO realizzano siti, circa il 90% gestisce anche i social."
+    "Offrendo la SEO circa il 75% delle agenzie e pagando poco per gli annunci, è probabile che a Padova la SEO sia un servizio normale, venduto a quasi tutti i clienti del sito, più che una specializzazione per cui competere. Resta un'ipotesi, ma in linea con l'offerta: tutte le agenzie che fanno SEO realizzano siti, circa il 90% gestisce anche i social."
    ]
   },
   {
@@ -1929,8 +1929,8 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "Video e foto a Padova",
    "paragrafi": [
-    "A Padova la keyword «fotografo aziendale padova» ha su Google circa 10 ricerche al mese, «casa di produzione video padova» non ha un volume misurabile. Delle 84 agenzie padovane della rilevazione, 48 producono video e foto: circa il 55%.",
-    "Circa il 45% lavora soprattutto con piccole e medie imprese."
+    "A Padova la keyword «fotografo aziendale padova» raccoglie su Google una decina di ricerche al mese, «casa di produzione video padova» non ha un volume misurabile. Delle 84 agenzie padovane della rilevazione, 48 producono video e foto: circa il 55%.",
+    "Circa il 45% si rivolge soprattutto a imprese di piccola e media dimensione."
    ]
   },
   {
@@ -1984,8 +1984,8 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Verona ha poche agenzie che lavorano soprattutto con piccole e medie imprese, circa il 35%, e pochissime soprattutto con grandi marchi, circa il 5%: la maggior parte dichiara clienti di ogni dimensione. Nessun'altra città ha un equilibrio così spostato verso la clientela mista.",
-    "Sull'età è vicina a Milano, con circa il 40% di agenzie nate prima del 2000, ma lontana sulla clientela: a Milano circa il 30% lavora soprattutto con grandi marchi."
+    "Verona ha poche agenzie che hanno come clienti principali le piccole e medie imprese, circa il 35%, e pochissime soprattutto con grandi marchi, circa il 5%: la maggior parte dichiara clienti di ogni dimensione. Nessun'altra città ha un equilibrio così spostato verso la clientela mista.",
+    "Sull'età è vicina a Milano, con circa il 40% di agenzie nate prima del 2000, ma lontana sulla clientela: a Milano circa il 30% serve soprattutto marchi di grandi dimensioni."
    ]
   },
   {
@@ -2011,8 +2011,8 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "La pubblicità a Verona",
    "paragrafi": [
-    "Su Google la keyword «agenzia pubblicitaria verona» ha in media 140 ricerche al mese. Nella rilevazione di AgenziaGiusta.it, 27 agenzie veronesi su 86 si presentano anche come pubblicitarie: circa il 30%.",
-    "Le agenzie con clienti indicati sono poche, quindici: circa il 35% lavora soprattutto con PMI, circa il 5% soprattutto con grandi marchi."
+    "Per la keyword «agenzia pubblicitaria verona» Google indica in media 140 ricerche al mese. La pubblicità è nell'offerta di 27 agenzie veronesi su 86: circa il 30%.",
+    "Le agenzie con clienti indicati sono poche, quindici: circa il 35% conta soprattutto, tra i clienti, le PMI, circa il 5% soprattutto con grandi marchi."
    ]
   },
   {
@@ -2053,22 +2053,22 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "Il marketing a Verona",
    "paragrafi": [
-    "La keyword «agenzia marketing verona» registra su Google in media 210 ricerche al mese, più di «web agency verona» (170). Delle 86 agenzie veronesi della rilevazione di AgenziaGiusta.it, 34 dichiarano servizi di marketing: circa il 40%.",
-    "Circa il 35% lavora soprattutto con piccole e medie imprese, circa il 5% soprattutto con grandi marchi."
+    "La keyword «agenzia marketing verona» registra su Google in media 210 ricerche al mese, più di «web agency verona» (170). Delle 86 agenzie veronesi che abbiamo esaminato, 34 si occupano di marketing: circa il 40%.",
+    "Circa il 35% ha come clienti principali le piccole e medie imprese, circa il 5% soprattutto con grandi marchi."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "A Verona il marketing si cerca più del sito: è uno dei pochi casi tra le dieci città, insieme a Padova e Bari, in cui «agenzia marketing» supera «web agency».",
-    "Cercando un'agenzia di marketing più che una web agency, è probabile che molte imprese veronesi abbiano già un sito e cerchino qualcuno che lo faccia rendere: più contatti, più vendite. È un'ipotesi coerente con un tessuto di imprese medie, spesso già presenti online.",
+    "Cercando un'agenzia di marketing più che una web agency, è probabile che molte imprese veronesi abbiano già un sito e cerchino qualcuno che lo faccia rendere: più contatti, più vendite. È solo un'ipotesi, compatibile con un tessuto di imprese medie, spesso già presenti online.",
     "Le agenzie di marketing veronesi sono legate soprattutto al web marketing (circa il 95%) e alla grafica (circa il 90%). Il costo per clic, 2,95 euro stimati, è simile a quello di Padova."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Verona ha meno agenzie di marketing che lavorano soprattutto con PMI rispetto a Padova (circa il 35% contro circa il 40%), e la maggior parte dichiara clienti di ogni dimensione.",
+    "Verona ha meno agenzie di marketing che servono in prevalenza PMI rispetto a Padova (circa il 35% contro circa il 40%), e la maggior parte dichiara clienti di ogni dimensione.",
     "Rispetto a Napoli, che ha lo stesso volume di ricerche, il costo per clic è la metà: 2,95 euro contro 5,77."
    ]
   },
@@ -2142,7 +2142,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "A Verona fare siti è un mestiere nato presto. Quasi la metà delle web agency c'era già prima del 2000, quando in molte città il servizio era appena comparso.",
-    "Avendo cominciato così presto, è probabile che molte web agency veronesi siano nate come studi di grafica o di informatica che hanno aggiunto il web tra la fine degli anni Novanta e i primi Duemila. È un'ipotesi coerente con l'età e con l'offerta di oggi, legata a web marketing (circa l'85%) e social (circa l'80%).",
+    "Avendo cominciato così presto, è probabile che molte web agency veronesi siano nate come studi di grafica o di informatica che hanno aggiunto il web tra la fine degli anni Novanta e i primi Duemila. Si tratta di un'ipotesi, che si accorda con l'età e con l'offerta di oggi, legata a web marketing (circa l'85%) e social (circa l'80%).",
     "Il costo per clic, 4,65 euro stimati, è alto per un volume di 170 ricerche: più che a Padova (3,60), che ha più ricerche."
    ]
   },
@@ -2217,20 +2217,20 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "Grafica e branding a Verona",
    "paragrafi": [
     "La keyword «agenzia grafica verona» ha su Google circa 40 ricerche al mese, «agenzia branding verona» una decina. Delle 86 agenzie veronesi della rilevazione, 57 offrono grafica e branding: circa il 65%.",
-    "Circa il 40% esisteva già prima del 2000, la quota più alta delle dieci città per questo servizio."
+    "Circa il 40% esisteva già prima del 2000, il valore più alto tra le dieci città per questo servizio."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "A Verona le agenzie di grafica sono le più anziane e le più legate al web marketing: circa l'85% lo offre, oltre al sito (circa il 90%). È una combinazione che non si vede nelle altre città, dove al secondo posto ci sono i social.",
-    "Essendo agenzie nate prima del web che hanno aggiunto presto le campagne online, è probabile che a Verona la grafica sia vista soprattutto come parte di un lavoro di marketing per vendere, legato ai prodotti e alle fiere. È un'ipotesi coerente con un tessuto di imprese alimentari e manifatturiere."
+    "Essendo agenzie nate prima del web che hanno aggiunto presto le campagne online, è probabile che a Verona la grafica sia vista soprattutto come parte di un lavoro di marketing per vendere, legato ai prodotti e alle fiere. È un'ipotesi, che va d'accordo con un tessuto di imprese alimentari e manifatturiere."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Verona ha meno agenzie di grafica che lavorano soprattutto con PMI rispetto a Padova (circa il 35% contro circa il 45%), e quasi nessuna con grandi marchi."
+    "Verona ha meno agenzie di grafica che servono in prevalenza PMI rispetto a Padova (circa il 35% contro circa il 45%), e quasi nessuna con grandi marchi."
    ]
   },
   {
@@ -2257,14 +2257,14 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "Le agenzie creative a Verona",
    "paragrafi": [
     "A Verona la keyword «agenzia creativa verona» viene cercata su Google circa 10 volte al mese. Delle 86 agenzie veronesi della rilevazione, 34 si presentano come creative: circa il 40%.",
-    "Le agenzie con clienti indicati sono diciannove: circa il 20% lavora soprattutto con PMI e circa il 10% con grandi marchi, la maggior parte con clienti di ogni dimensione."
+    "Quelle che indicano i propri clienti sono diciannove: circa il 20% conta soprattutto, tra i clienti, le PMI e circa il 10% con grandi marchi, la maggior parte con clienti di ogni dimensione."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "A Verona le agenzie creative lavorano soprattutto per clienti medi: è la città con la quota più alta di clientela mista per questo servizio, circa il 70%.",
-    "Avendo molte imprese alimentari e del vino che comunicano al consumatore, è probabile che la creatività veronese lavori molto su etichette, confezioni e campagne di prodotto per aziende medie. È un'ipotesi coerente con la clientela e con l'offerta, legata alla grafica (circa il 90%) e al web marketing (circa l'80%)."
+    "A Verona le agenzie creative lavorano soprattutto per clienti medi: è la città con il maggior numero, in proporzione, di clientela mista per questo servizio, circa il 70%.",
+    "Avendo molte imprese alimentari e del vino che comunicano al consumatore, è probabile che la creatività veronese lavori molto su etichette, confezioni e campagne di prodotto per aziende medie. Lo proponiamo come ipotesi, in linea con la clientela e con l'offerta, legata alla grafica (circa il 90%) e al web marketing (circa l'80%)."
    ]
   },
   {
@@ -2304,7 +2304,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "A Verona i social sono gestiti da meno agenzie che altrove, e da agenzie più anziane. È lo stesso quadro che si vede per siti e grafica in città.",
-    "Essendo agenzie nate prima del web, è probabile che a Verona una parte della gestione social venga affidata a fornitori più giovani e specializzati, o a figure interne alle imprese. È un'ipotesi coerente con la quota più bassa di agenzie che offrono il servizio."
+    "Essendo agenzie nate prima del web, è probabile che a Verona una parte della gestione social venga affidata a fornitori più giovani e specializzati, o a figure interne alle imprese. È una lettura possibile, coerente con la quota più bassa di agenzie che offrono il servizio."
    ]
   },
   {
@@ -2336,7 +2336,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "Ufficio stampa e PR a Verona",
    "paragrafi": [
-    "A Verona la keyword «ufficio stampa verona» ha su Google circa 20 ricerche al mese. Delle 86 agenzie veronesi della rilevazione, solo 10 offrono ufficio stampa e relazioni pubbliche: circa il 10%, una delle quote più basse delle dieci città.",
+    "A Verona la keyword «ufficio stampa verona» ha su Google circa 20 ricerche al mese. L'ufficio stampa è nell'offerta di 10 agenzie veronesi su 86: circa il 10%, una delle quote più basse delle dieci città.",
     "Solo quattro dichiarano i propri clienti, e con quattro casi non si fanno statistiche."
    ]
   },
@@ -2344,7 +2344,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "A Verona il costo per clic di «ufficio stampa verona» è praticamente nullo: 0,05 euro stimati. Nessuna agenzia compra annunci su questa ricerca.",
-    "Avendo la città grandi fiere internazionali, con uffici stampa propri che lavorano con i giornalisti di settore, è probabile che una parte delle imprese veronesi faccia ufficio stampa direttamente in occasione delle fiere, senza un'agenzia. È un'ipotesi coerente con la quota molto bassa di agenzie che offrono il servizio."
+    "Avendo la città grandi fiere internazionali, con uffici stampa propri che lavorano con i giornalisti di settore, è probabile che una parte delle imprese veronesi faccia ufficio stampa direttamente in occasione delle fiere, senza un'agenzia. Non è un dato ma un'ipotesi, che si sposa con la quota molto bassa di agenzie che offrono il servizio."
    ]
   },
   {
@@ -2425,7 +2425,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "A Verona più della metà delle agenzie che fanno video esisteva già prima del 2000. È un caso unico tra le dieci città.",
-    "Essendo agenzie nate prima del video digitale, è probabile che molte vengano dalla fotografia e dalla grafica pubblicitaria, e abbiano aggiunto il video nel tempo. È un'ipotesi coerente con l'età. Oggi l'offerta è legata a siti e web marketing (circa il 90% ciascuno)."
+    "Essendo agenzie nate prima del video digitale, è probabile che molte vengano dalla fotografia e dalla grafica pubblicitaria, e abbiano aggiunto il video nel tempo. È un'interpretazione, da prendere come ipotesi, che torna con l'età. Oggi l'offerta è legata a siti e web marketing (circa il 90% ciascuno)."
    ]
   },
   {
@@ -2458,7 +2458,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "La comunicazione a Roma",
    "paragrafi": [
     "A Roma la keyword «agenzia comunicazione roma» viene cercata su Google in media 880 volte al mese, quanto a Torino. Delle 117 agenzie romane analizzate da AgenziaGiusta.it, 81 offrono comunicazione: circa il 70%.",
-    "Le agenzie di comunicazione romane lavorano soprattutto con piccole e medie imprese (circa il 55%), ma circa il 15% ha come clienti principali i grandi marchi. Il mercato si è formato soprattutto tra il 2000 e il 2010, quando è nato circa il 45% delle agenzie."
+    "Le agenzie di comunicazione romane hanno come clienti principali le piccole e medie imprese (circa il 55%), ma circa il 15% ha come clienti principali i grandi marchi. Il mercato si è formato soprattutto tra il 2000 e il 2010, quando è nato circa il 45% delle agenzie."
    ]
   },
   {
@@ -2472,7 +2472,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Rispetto a Milano, Roma ha il doppio delle agenzie di comunicazione che lavorano soprattutto con PMI, circa il 55% contro circa il 25%, e la metà di quelle che lavorano soprattutto con grandi marchi. Rispetto a Napoli ha più grandi clienti: circa il 15% contro meno del 5%.",
+    "Rispetto a Milano, Roma ha il doppio delle agenzie di comunicazione orientate alle PMI, circa il 55% contro circa il 25%, e la metà di quelle che lavorano soprattutto con grandi marchi. Rispetto a Napoli ha più grandi clienti: circa il 15% contro meno del 5%.",
     "È anche uno dei mercati più giovani: solo circa il 15% delle agenzie di comunicazione romane esisteva prima del 2000, contro circa il 45% di Milano."
    ]
   },
@@ -2499,7 +2499,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "La pubblicità a Roma",
    "paragrafi": [
-    "Su Google la keyword «agenzia pubblicitaria roma» ha in media 390 ricerche al mese. Nella rilevazione di AgenziaGiusta.it, 48 agenzie romane su 117 si presentano anche come pubblicitarie: circa il 40%.",
+    "Per la keyword «agenzia pubblicitaria roma» Google indica in media 390 ricerche al mese. La pubblicità è nell'offerta di 48 agenzie romane su 117: circa il 40%.",
     "È un mercato nato in gran parte tra il 2000 e il 2010, quando è stato fondato circa il 60% delle agenzie pubblicitarie romane: nessun'altra città, tra quelle con abbastanza agenzie per calcolarlo, ha una quota così alta in quel decennio."
    ]
   },
@@ -2514,7 +2514,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Rispetto a Milano, Roma ha più agenzie pubblicitarie che lavorano soprattutto con PMI (circa il 50% contro circa il 25%) e meno con i grandi marchi (circa il 15% contro circa il 25%).",
+    "Rispetto a Milano, Roma ha più agenzie pubblicitarie con una clientela soprattutto di PMI (circa il 50% contro circa il 25%) e meno con i grandi marchi (circa il 15% contro circa il 25%).",
     "Rispetto a Napoli, che ha un mercato nato nello stesso periodo, Roma ha più grandi clienti: circa il 15% contro circa il 5%."
    ]
   },
@@ -2541,14 +2541,14 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "Il marketing a Roma",
    "paragrafi": [
-    "La keyword «agenzia marketing roma» registra su Google in media 480 ricerche al mese. Delle 117 agenzie romane della rilevazione di AgenziaGiusta.it, 54 dichiarano servizi di marketing: circa il 45%, la quota più alta insieme a Padova.",
-    "Circa il 60% di queste agenzie lavora soprattutto con piccole e medie imprese. Circa la metà delle agenzie è stata fondata nel primo decennio degli anni 2000."
+    "Google stima per la keyword «agenzia marketing roma» una media di 480 ricerche al mese. Delle 117 agenzie romane che abbiamo esaminato, 54 si occupano di marketing: circa il 45%, la quota più alta insieme a Padova.",
+    "Circa il 60% di queste agenzie si rivolge soprattutto a imprese di piccola e media dimensione. Circa la metà delle agenzie è stata fondata nel primo decennio degli anni 2000."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "Il costo per clic di «agenzia marketing roma», 4,13 euro stimati, è tra i più alti delle dieci città. A Roma le agenzie pagano molto per tutte le ricerche legate al digitale: anche «web agency roma» supera i 4,90 euro.",
+    "Il costo per clic di «agenzia marketing roma», 4,13 euro stimati, è tra i più alti delle dieci città. A Roma le agenzie pagano molto per tutte le ricerche legate al digitale: anche «web agency roma» arriva a 4,98 euro.",
     "Pagando così tanto per farsi trovare, è probabile che le agenzie romane di marketing contino su Google come canale principale per i nuovi clienti, dove le agenzie sono tante e si somigliano. È un'ipotesi coerente con l'offerta: circa il 95% gestisce i social e circa il 95% fa web marketing, cioè vende proprio i servizi che usa per trovare clienti.",
     "Per un'azienda romana conviene chiedere a queste agenzie risultati misurabili già nel preventivo: costo per contatto, contatti attesi, tempi."
    ]
@@ -2583,7 +2583,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "I centri media a Roma",
    "paragrafi": [
     "A Roma la keyword «centro media roma» raccoglie su Google appena una decina di ricerche al mese. Tra le 117 agenzie romane analizzate, 15 offrono la pianificazione degli spazi pubblicitari: circa il 15%.",
-    "Le agenzie con clienti indicati sono dieci: un numero piccolo, ma con un segnale chiaro, perché circa il 40% lavora soprattutto con grandi marchi."
+    "Le agenzie che dichiarano con chi lavorano sono dieci: un numero piccolo, ma con un segnale chiaro, perché circa il 40% ha come clienti principali i grandi marchi."
    ]
   },
   {
@@ -2631,13 +2631,13 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "paragrafi": [
     "A Roma la domanda di agenzie parte dal sito. Le web agency romane sono anche le più complete: circa il 95% gestisce i social e circa il 95% fa web marketing.",
     "Con tanta domanda e tante agenzie, il costo per clic è alto: 4,98 euro stimati. Ma è più basso di Milano (5,41), che ha meno di un terzo delle ricerche. Una spiegazione possibile è che con così tante ricerche ci sia spazio per molti annunci, e che la gara per ogni singolo clic sia meno accesa: è un'ipotesi.",
-    "Partendo dal sito, è probabile che le imprese romane scelgano la web agency anche come fornitore di tutto il resto: social, campagne, contenuti. È un'ipotesi coerente con l'offerta molto ampia e con la clientela di piccole imprese, che preferiscono un solo interlocutore."
+    "Partendo dal sito, è probabile che le imprese romane scelgano la web agency anche come fornitore di tutto il resto: social, campagne, contenuti. È un'ipotesi, in accordo con l'offerta molto ampia e con la clientela di piccole imprese, che preferiscono un solo interlocutore."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Roma ha più del triplo delle ricerche di Milano, ma meno grandi clienti: circa il 10% delle web agency contro circa il 20%. Rispetto a Napoli ha meno agenzie che lavorano soprattutto con PMI (circa il 60% contro circa il 70%)."
+    "Roma ha più del triplo delle ricerche di Milano, ma meno grandi clienti: circa il 10% delle web agency contro circa il 20%. Rispetto a Napoli ha meno agenzie orientate alle PMI (circa il 60% contro circa il 70%)."
    ]
   },
   {
@@ -2664,14 +2664,14 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "Il web marketing a Roma",
    "paragrafi": [
     "La keyword «agenzia web marketing roma» ha su Google in media 170 ricerche al mese, il volume più alto delle dieci città. Delle 117 agenzie romane della rilevazione, 101 offrono web marketing: circa l'85%, anche questa la quota più alta.",
-    "Circa il 60% lavora soprattutto con piccole e medie imprese, circa il 10% soprattutto con grandi marchi."
+    "Circa il 60% ha come clienti principali le piccole e medie imprese, circa il 10% soprattutto con grandi marchi."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "Il costo per clic di «agenzia web marketing roma» è il più alto delle dieci città per questa ricerca: 8,22 euro stimati.",
-    "Pagando così tanto, è probabile che le agenzie romane considerino chi cerca web marketing un cliente pronto a spendere, con un budget pubblicitario da affidare. È un'ipotesi coerente con il mercato romano, dove le agenzie sono tante, molto simili tra loro (circa il 95% fa anche siti e social) e devono competere per ogni cliente.",
+    "Pagando così tanto, è probabile che le agenzie romane considerino chi cerca web marketing un cliente pronto a spendere, con un budget pubblicitario da affidare. Resta un'ipotesi, ma in linea con il mercato romano, dove le agenzie sono tante, molto simili tra loro (circa il 95% fa anche siti e social) e devono competere per ogni cliente.",
     "Per un'azienda romana, chiedere a più agenzie una proposta con obiettivi misurabili è il modo più semplice per distinguerle."
    ]
   },
@@ -2705,14 +2705,14 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "Grafica e branding a Roma",
    "paragrafi": [
     "A Roma la keyword «agenzia grafica roma» ha su Google in media 90 ricerche al mese, «agenzia branding roma» una decina. Delle 117 agenzie romane della rilevazione, 85 offrono grafica e branding: circa il 75%.",
-    "Circa il 55% lavora soprattutto con piccole e medie imprese, circa il 15% soprattutto con grandi marchi. Solo circa il 10% esisteva prima del 2000."
+    "Circa il 55% lavora in prevalenza per aziende piccole e medie, circa il 15% soprattutto con grandi marchi. Solo circa il 10% esisteva prima del 2000."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "A Roma la grafica è un mestiere del primo web: circa il 50% delle agenzie è nato tra il 2000 e il 2010, e circa il 90% offre anche siti e social.",
-    "Essendo nate quando grafica e web andavano già insieme, è probabile che le agenzie romane vendano l'identità visiva come parte di un progetto digitale, con logo, sito e profili social realizzati insieme. È un'ipotesi coerente con l'età e con l'offerta.",
+    "A Roma la grafica è un mestiere del primo web: circa il 50% delle agenzie è stato fondato tra il 2000 e il 2010, e circa il 90% offre anche siti e social.",
+    "Essendo nate quando grafica e web andavano già insieme, è probabile che le agenzie romane vendano l'identità visiva come parte di un progetto digitale, con logo, sito e profili social realizzati insieme. È solo un'ipotesi, compatibile con l'età e con l'offerta.",
     "Il costo per clic, 2,52 euro stimati, è basso rispetto alle altre ricerche romane: la concorrenza tra agenzie si concentra sul sito."
    ]
   },
@@ -2746,14 +2746,14 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "Le agenzie creative a Roma",
    "paragrafi": [
     "A Roma la keyword «agenzia creativa roma» viene cercata su Google in media 140 volte al mese. Delle 117 agenzie romane della rilevazione, 48 si presentano come creative: circa il 40%.",
-    "Circa il 50% lavora soprattutto con piccole e medie imprese, circa il 20% soprattutto con grandi marchi. Circa il 55% è nato tra il 2000 e il 2010."
+    "Circa il 50% si rivolge soprattutto a imprese di piccola e media dimensione, circa il 20% soprattutto con grandi marchi. Circa il 55% ha aperto nel decennio 2000-2010."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "Roma è la seconda città per ricerche di agenzie creative dopo Milano, con un costo per clic basso, 2,49 euro stimati.",
-    "Avendo in città il cinema, la televisione e molte istituzioni culturali, è probabile che a Roma la creatività sia legata anche all'audiovisivo e agli eventi, oltre che alla pubblicità. È un'ipotesi coerente con la quota di grandi clienti, più alta che in quasi tutte le altre città.",
+    "Avendo in città il cinema, la televisione e molte istituzioni culturali, è probabile che a Roma la creatività sia legata anche all'audiovisivo e agli eventi, oltre che alla pubblicità. Si tratta di un'ipotesi, che si accorda con la quota di grandi clienti, più alta che in quasi tutte le altre città.",
     "Circa il 90% delle agenzie creative romane gestisce anche i social e circa il 90% fa grafica."
    ]
   },
@@ -2787,7 +2787,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "I social a Roma",
    "paragrafi": [
     "A Roma la keyword «agenzia social media roma» ha su Google circa 20 ricerche al mese. Delle 117 agenzie romane della rilevazione, 104 gestiscono i social: circa il 90%, la quota più alta delle dieci città.",
-    "Circa il 55% lavora soprattutto con piccole e medie imprese, circa il 15% soprattutto con grandi marchi."
+    "Circa il 55% ha una clientela fatta soprattutto di PMI, circa il 15% soprattutto con grandi marchi."
    ]
   },
   {
@@ -2827,15 +2827,15 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "Ufficio stampa e PR a Roma",
    "paragrafi": [
-    "A Roma la keyword «ufficio stampa roma» ha su Google in media 110 ricerche al mese, «agenzia pr roma» 30. Delle 117 agenzie romane della rilevazione, 26 offrono ufficio stampa e relazioni pubbliche: circa il 20%.",
-    "Circa il 25% lavora soprattutto con grandi marchi. Circa il 65% di queste agenzie è nato tra il 2000 e il 2010."
+    "A Roma la keyword «ufficio stampa roma» ha su Google in media 110 ricerche al mese, «agenzia pr roma» 30. L'ufficio stampa è nell'offerta di 26 agenzie romane su 117: circa il 20%.",
+    "Circa il 25% lavora in prevalenza per grandi aziende. Circa il 65% di queste agenzie è stato fondato tra il 2000 e il 2010."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "A Roma la parola più cercata è «ufficio stampa», al contrario di Milano, dove prevale «agenzia pr». E anche il prezzo è diverso: 2,67 euro per clic stimati su «ufficio stampa roma», 1,66 su «agenzia pr roma».",
-    "Essendo Roma la città della politica, delle istituzioni e della televisione, è probabile che qui l'ufficio stampa sia legato più che altrove al rapporto con i giornalisti dei grandi media nazionali e alla comunicazione istituzionale. È un'ipotesi coerente con la quota di agenzie che lavorano per grandi clienti, seconda solo a Milano.",
+    "Essendo Roma la città della politica, delle istituzioni e della televisione, è probabile che qui l'ufficio stampa sia legato più che altrove al rapporto con i giornalisti dei grandi media nazionali e alla comunicazione istituzionale. È un'ipotesi, che va d'accordo con la quota di agenzie che lavorano per grandi clienti, seconda solo a Milano.",
     "Quasi tutte queste agenzie gestiscono anche i social (circa il 95%) e realizzano siti (circa il 90%)."
    ]
   },
@@ -2869,7 +2869,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "La SEO a Roma",
    "paragrafi": [
     "A Roma la keyword «agenzia seo roma» viene cercata su Google in media 390 volte al mese, quanto a Milano, con un picco insolito ad agosto. Delle 117 agenzie romane della rilevazione, 87 offrono SEO: circa il 75%, la quota più alta insieme a Padova.",
-    "Circa il 55% lavora soprattutto con piccole e medie imprese."
+    "Circa il 55% conta soprattutto, tra i clienti, le piccole e medie imprese."
    ]
   },
   {
@@ -2883,7 +2883,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Rispetto a Milano, Roma ha più agenzie che offrono SEO (circa il 75% contro circa il 65%) e agenzie meno giovani: circa il 35% è nato tra il 2011 e il 2020, contro circa il 55%."
+    "Rispetto a Milano, Roma ha più agenzie che offrono SEO (circa il 75% contro circa il 65%) e agenzie meno giovani: circa il 35% ha aperto nel decennio 2011-2020, contro circa il 55%."
    ]
   },
   {
@@ -2910,14 +2910,14 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "Video e foto a Roma",
    "paragrafi": [
     "A Roma le keyword «casa di produzione video roma» e «fotografo aziendale roma» hanno su Google volumi minimi, una decina di ricerche al mese al massimo. Delle 117 agenzie romane della rilevazione, 69 producono video e foto: circa il 60%, la quota più alta delle dieci città.",
-    "Circa il 50% lavora soprattutto con piccole e medie imprese, circa il 15% con grandi marchi."
+    "Circa il 50% lavora in prevalenza per aziende piccole e medie, circa il 15% con grandi marchi."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "Roma ha più agenzie che producono video di ogni altra città. Le agenzie della nostra rilevazione sono però agenzie di comunicazione e web: le case di produzione del cinema e della televisione, che a Roma sono molte, si cercano con altre parole e restano in gran parte fuori.",
-    "Avendo in città un'industria audiovisiva così grande, è probabile che le agenzie romane trovino facilmente troupe, attrezzature e professionisti per produzioni anche complesse, e che questo spieghi perché così tante offrono video. È un'ipotesi coerente con la quota alta."
+    "Avendo in città un'industria audiovisiva così grande, è probabile che le agenzie romane trovino facilmente troupe, attrezzature e professionisti per produzioni anche complesse, e che questo spieghi perché così tante offrono video. Lo proponiamo come ipotesi, in linea con la quota alta."
    ]
   },
   {
@@ -2957,13 +2957,13 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "Firenze cerca agenzie di comunicazione meno di Verona e Bari, città con meno imprese. Il costo per clic è basso, 2,21 euro stimati: poche agenzie pagano per questa ricerca.",
-    "Avendo un tessuto fatto di piccoli laboratori, alberghi e studi professionali, è probabile che molte imprese fiorentine cerchino direttamente servizi precisi, come il sito o le fotografie, più che un'agenzia di comunicazione. È un'ipotesi coerente con le ricerche: «web agency firenze» arriva a 210 al mese, due terzi della comunicazione."
+    "Avendo un tessuto fatto di piccoli laboratori, alberghi e studi professionali, è probabile che molte imprese fiorentine cerchino direttamente servizi precisi, come il sito o le fotografie, più che un'agenzia di comunicazione. È una lettura possibile, coerente con le ricerche: «web agency firenze» arriva a 210 al mese, due terzi della comunicazione."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Sulla clientela Firenze sta nel gruppo del Centro-Nord: circa il 40% delle agenzie di comunicazione lavora soprattutto con PMI e circa il 10% soprattutto con grandi marchi, valori vicini a Bologna e Torino.",
+    "Sulla clientela Firenze sta nel gruppo del Centro-Nord: circa il 40% delle agenzie di comunicazione serve in prevalenza PMI e circa il 10% soprattutto con grandi marchi, valori vicini a Bologna e Torino.",
     "L'offerta è centrata su grafica (circa l'85%) e siti (circa l'80%), e meno sui social rispetto a Padova e Roma, dove circa il 90% delle agenzie di comunicazione li gestisce."
    ]
   },
@@ -2990,8 +2990,8 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "La pubblicità a Firenze",
    "paragrafi": [
-    "Su Google la keyword «agenzia pubblicitaria firenze» ha in media 110 ricerche al mese. Nella rilevazione di AgenziaGiusta.it, 31 agenzie fiorentine su 86 si presentano anche come pubblicitarie: circa il 35%.",
-    "Le agenzie con clienti indicati sono diciotto: circa il 45% lavora soprattutto con PMI, circa il 15% soprattutto con grandi marchi."
+    "Per la keyword «agenzia pubblicitaria firenze» Google indica in media 110 ricerche al mese. La pubblicità è nell'offerta di 31 agenzie fiorentine su 86: circa il 35%.",
+    "Sul tipo di clienti abbiamo dati per diciotto agenzie: circa il 45% ha come clienti principali le PMI, circa il 15% soprattutto con grandi marchi."
    ]
   },
   {
@@ -3005,7 +3005,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Rispetto a Bologna, Firenze ha più agenzie pubblicitarie con grandi clienti (circa il 15% contro circa il 5%). Rispetto alle città del Sud ha meno agenzie che lavorano soprattutto con PMI: circa il 45% contro circa il 65% a Napoli.",
+    "Rispetto a Bologna, Firenze ha più agenzie pubblicitarie con grandi clienti (circa il 15% contro circa il 5%). Rispetto alle città del Sud ha meno agenzie con una clientela soprattutto di PMI: circa il 45% contro circa il 65% a Napoli.",
     "L'offerta è centrata su grafica (circa l'80%) e siti (circa il 75%), meno integrata che a Roma."
    ]
   },
@@ -3032,7 +3032,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "Il marketing a Firenze",
    "paragrafi": [
-    "La keyword «agenzia marketing firenze» registra su Google in media 140 ricerche al mese. Delle 86 agenzie fiorentine della rilevazione di AgenziaGiusta.it, solo 22 dichiarano servizi di marketing: circa il 25%, la quota più bassa delle dieci città.",
+    "Google stima per la keyword «agenzia marketing firenze» una media di 140 ricerche al mese. Delle 86 agenzie fiorentine della rilevazione di AgenziaGiusta.it, solo 22 dichiarano servizi di marketing: circa il 25%, la quota più bassa delle dieci città.",
     "Le agenzie con clienti indicati sono diciannove: circa il 70% lavora soprattutto con piccole e medie imprese, nessuna soprattutto con grandi marchi."
    ]
   },
@@ -3040,14 +3040,14 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "A Firenze poche agenzie usano l'etichetta «marketing», e quelle che la usano lavorano quasi solo con piccole imprese. È un dato che si basa su numeri piccoli, ma è netto.",
-    "Presentandosi come «di marketing» soprattutto agenzie piccole e digitali, è probabile che a Firenze la parola indichi un servizio molto operativo, per negozi, artigiani e strutture turistiche che vogliono più clienti: è un'ipotesi coerente con l'offerta, con circa il 95% delle agenzie che realizza siti.",
+    "Presentandosi come «di marketing» soprattutto agenzie piccole e digitali, è probabile che a Firenze la parola indichi un servizio molto operativo, per negozi, artigiani e strutture turistiche che vogliono più clienti: è un'ipotesi compatibile con l'offerta, con circa il 95% delle agenzie che realizza siti.",
     "Un clic sulla ricerca del marketing costa in media 3,08 euro, quasi un euro più della comunicazione in città (2,21)."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Firenze ha una quota di agenzie di marketing che lavorano soprattutto con PMI vicina a quella del Sud, circa il 70%, e lontana da Bologna e Milano (circa il 45% e il 30%)."
+    "Firenze ha una quota di agenzie di marketing che servono in prevalenza PMI vicina a quella del Sud, circa il 70%, e lontana da Bologna e Milano (circa il 45% e il 30%)."
    ]
   },
   {
@@ -3113,20 +3113,20 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "Le web agency a Firenze",
    "paragrafi": [
     "La keyword «web agency firenze» ha su Google in media 210 ricerche al mese, come a Bologna e Padova. Delle 86 agenzie fiorentine della rilevazione, 70 realizzano siti: circa l'80%.",
-    "Circa il 55% lavora soprattutto con piccole e medie imprese; quasi nessuna con grandi marchi."
+    "Circa il 55% lavora in prevalenza per aziende piccole e medie; quasi nessuna con grandi marchi."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "Firenze ha il costo per clic più basso tra le tre città con 210 ricerche: 3,15 euro stimati, contro 3,60 a Padova e 4,95 a Bologna. Meno agenzie si contendono gli annunci.",
-    "Le web agency fiorentine abbinano al sito soprattutto grafica e social, circa l'80% ciascuno. Essendo in una città dove l'immagine conta molto, per la moda come per il turismo, è probabile che qui il sito venga venduto soprattutto come progetto di immagine, più che come strumento di marketing. È un'ipotesi coerente con l'offerta."
+    "Le web agency fiorentine abbinano al sito soprattutto grafica e social, circa l'80% ciascuno. Essendo in una città dove l'immagine conta molto, per la moda come per il turismo, è probabile che qui il sito venga venduto soprattutto come progetto di immagine, più che come strumento di marketing. Non è un dato ma un'ipotesi, che si sposa con l'offerta."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Rispetto a Bologna, Firenze ha la stessa domanda e un costo per clic molto più basso. Sulla clientela è più vicina a Torino, con circa il 55% di agenzie che lavorano soprattutto con PMI."
+    "Rispetto a Bologna, Firenze ha la stessa domanda e un costo per clic molto più basso. Sulla clientela è più vicina a Torino, con circa il 55% di agenzie orientate alle PMI."
    ]
   },
   {
@@ -3153,7 +3153,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "Il web marketing a Firenze",
    "paragrafi": [
     "La keyword «agenzia web marketing firenze» ha su Google in media 30 ricerche al mese. Delle 86 agenzie fiorentine della rilevazione, 58 offrono web marketing: circa il 65%, la quota più bassa delle dieci città.",
-    "Circa il 50% lavora soprattutto con piccole e medie imprese."
+    "Circa il 50% si rivolge soprattutto a imprese di piccola e media dimensione."
    ]
   },
   {
@@ -3194,7 +3194,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "Grafica e branding a Firenze",
    "paragrafi": [
     "La keyword «agenzia grafica firenze» ha su Google circa 30 ricerche al mese, con un picco insolito ad agosto. Delle 86 agenzie fiorentine della rilevazione, 65 offrono grafica e branding: circa il 75%.",
-    "Circa il 50% lavora soprattutto con piccole e medie imprese."
+    "Circa il 50% ha una clientela fatta soprattutto di PMI."
    ]
   },
   {
@@ -3207,7 +3207,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Firenze ha una clientela simile a Bologna, con circa il 50% di agenzie di grafica che lavorano soprattutto con PMI e circa il 5% con grandi marchi."
+    "Firenze ha una clientela simile a Bologna, con circa il 50% di agenzie di grafica che servono in prevalenza PMI e circa il 5% con grandi marchi."
    ]
   },
   {
@@ -3234,7 +3234,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "Le agenzie creative a Firenze",
    "paragrafi": [
     "A Firenze la keyword «agenzia creativa firenze» viene cercata su Google circa 30 volte al mese. Delle 86 agenzie fiorentine della rilevazione, 31 si presentano come creative: circa il 35%.",
-    "Le agenzie con clienti indicati sono diciannove: circa il 35% lavora soprattutto con PMI, circa il 15% con grandi marchi."
+    "Quelle che indicano i propri clienti sono diciannove: circa il 35% conta soprattutto, tra i clienti, le PMI, circa il 15% con grandi marchi."
    ]
   },
   {
@@ -3273,15 +3273,15 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "I social a Firenze",
    "paragrafi": [
-    "A Firenze la keyword «agenzia social media firenze» ha su Google circa 10 ricerche al mese. Delle 86 agenzie fiorentine della rilevazione, 62 gestiscono i social: circa il 70%, una delle quote più basse delle dieci città.",
-    "Circa il 50% lavora soprattutto con piccole e medie imprese."
+    "A Firenze la keyword «agenzia social media firenze» conta su Google una decina di ricerche mensili. Delle 86 agenzie fiorentine della rilevazione, 62 gestiscono i social: circa il 70%, una delle quote più basse delle dieci città.",
+    "Circa il 50% ha come clienti principali le piccole e medie imprese."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "A Firenze le agenzie social sono più legate alla grafica che altrove: dopo il sito (circa il 90%), il servizio più abbinato è la grafica (circa il 75%), non il web marketing.",
-    "Lavorando in una città dove l'immagine conta molto, è probabile che a Firenze la gestione social sia vista soprattutto come lavoro visivo, foto e contenuti curati, più che come strumento di campagne. È un'ipotesi coerente con l'offerta."
+    "Lavorando in una città dove l'immagine conta molto, è probabile che a Firenze la gestione social sia vista soprattutto come lavoro visivo, foto e contenuti curati, più che come strumento di campagne. È un'interpretazione, da prendere come ipotesi, che torna con l'offerta."
    ]
   },
   {
@@ -3313,7 +3313,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "Ufficio stampa e PR a Firenze",
    "paragrafi": [
-    "A Firenze la keyword «ufficio stampa firenze» ha su Google circa 20 ricerche al mese. Delle 86 agenzie fiorentine della rilevazione, solo 7 offrono ufficio stampa e relazioni pubbliche: circa il 10%.",
+    "A Firenze la keyword «ufficio stampa firenze» ha su Google circa 20 ricerche al mese. L'ufficio stampa è nell'offerta di 7 agenzie fiorentine su 86: circa il 10%.",
     "Sulla clientela i casi sono sei, troppo pochi per qualunque percentuale."
    ]
   },
@@ -3354,7 +3354,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "La SEO a Firenze",
    "paragrafi": [
     "A Firenze la keyword «agenzia seo firenze» viene cercata su Google in media 90 volte al mese. Delle 86 agenzie fiorentine della rilevazione, 51 offrono SEO: circa il 60%.",
-    "Circa il 60% lavora soprattutto con piccole e medie imprese; nessuna soprattutto con grandi marchi."
+    "Circa il 60% si rivolge soprattutto a imprese di piccola e media dimensione; nessuna soprattutto con grandi marchi."
    ]
   },
   {
@@ -3394,14 +3394,14 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "Video e foto a Firenze",
    "paragrafi": [
     "Su Google nessuno cerca, in modo misurabile, «casa di produzione video firenze» o «fotografo aziendale firenze». Delle 86 agenzie fiorentine analizzate, 38 offrono comunque riprese e fotografia ai clienti, circa il 45%.",
-    "Circa il 45% lavora soprattutto con piccole e medie imprese, circa il 10% con grandi marchi."
+    "Circa il 45% ha una clientela fatta soprattutto di PMI, circa il 10% con grandi marchi."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "A Firenze le agenzie video sono legate a siti (circa il 90%) e grafica (circa l'85%), più che ai social. È lo stesso tratto che si vede per altri servizi in città: un'impronta più visiva che di campagne.",
-    "Lavorando in una città dove moda, arte e turismo vivono di immagini, è probabile che a Firenze la fotografia di prodotto e di ambienti abbia un peso maggiore del video rispetto ad altre città. È un'ipotesi coerente con l'offerta e con il tessuto di imprese."
+    "Lavorando in una città dove moda, arte e turismo vivono di immagini, è probabile che a Firenze la fotografia di prodotto e di ambienti abbia un peso maggiore del video rispetto ad altre città. È un'ipotesi, in accordo con l'offerta e con il tessuto di imprese."
    ]
   },
   {
@@ -3441,14 +3441,14 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "A Napoli l'agenzia di comunicazione è soprattutto un fornitore unico per le piccole imprese. Circa il 90% di quelle che offrono comunicazione realizza anche siti e circa il 90% fa grafica; circa il 60% lavora soprattutto con piccole e medie imprese e meno del 5% con grandi marchi.",
-    "Lavorando con clienti piccoli, che di solito non hanno un ufficio marketing interno, è probabile che l'agenzia napoletana faccia anche da consulente: decide insieme al titolare cosa fare, con quale budget e in che ordine. È un'ipotesi coerente con l'offerta molto ampia, che copre quasi tutti i servizi.",
+    "Lavorando con clienti piccoli, che di solito non hanno un ufficio marketing interno, è probabile che l'agenzia napoletana faccia anche da consulente: decide insieme al titolare cosa fare, con quale budget e in che ordine. Resta un'ipotesi, ma in linea con l'offerta molto ampia, che copre quasi tutti i servizi.",
     "Il costo per clic è alto, 2,81 euro stimati, vicino a Milano e Roma, con un volume più basso. A Napoli molte agenzie si contendono la stessa ricerca, e lo stesso accade su «web agency napoli», che costa 5,50 euro."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Napoli forma con Bari e Palermo il gruppo delle città dove le agenzie di comunicazione lavorano soprattutto con piccole e medie imprese, tra circa il 60% e circa il 65%. A Milano sono circa il 25%.",
+    "Napoli forma con Bari e Palermo il gruppo delle città dove le agenzie di comunicazione hanno come clienti principali le piccole e medie imprese, tra circa il 60% e circa il 65%. A Milano sono circa il 25%.",
     "È anche la città con meno agenzie di comunicazione nate prima del 2000, circa il 15%, contro circa il 35% a Bari, l'altra grande città del Sud."
    ]
   },
@@ -3475,22 +3475,22 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "La pubblicità a Napoli",
    "paragrafi": [
-    "Su Google la keyword «agenzia pubblicitaria napoli» ha in media 140 ricerche al mese. Nella rilevazione di AgenziaGiusta.it, 40 agenzie napoletane su 95 si presentano anche come pubblicitarie: circa il 40%.",
-    "Circa il 65% di queste agenzie lavora soprattutto con piccole e medie imprese, la quota più alta delle dieci città, e circa la metà è stata fondata nel primo decennio degli anni 2000."
+    "Per la keyword «agenzia pubblicitaria napoli» Google indica in media 140 ricerche al mese. La pubblicità è nell'offerta di 40 agenzie napoletane su 95: circa il 40%.",
+    "Circa il 65% di queste agenzie conta soprattutto, tra i clienti, le piccole e medie imprese, un primato tra le dieci città, e circa la metà è stata fondata nel primo decennio degli anni 2000."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "Con poche ricerche, «agenzia pubblicitaria napoli» costa molto: 5,13 euro per clic stimati, il secondo valore più alto dopo Padova. Molte agenzie napoletane si contendono questa ricerca.",
-    "Lavorando quasi solo con piccole imprese, è probabile che per queste agenzie ogni nuovo cliente valga molto, e che Google sia uno dei canali principali per trovarne. È un'ipotesi coerente con un mercato giovane, nato con il web, dove le agenzie hanno meno relazioni storiche su cui contare.",
+    "Lavorando quasi solo con piccole imprese, è probabile che per queste agenzie ogni nuovo cliente valga molto, e che Google sia uno dei canali principali per trovarne. È solo un'ipotesi, compatibile con un mercato giovane, nato con il web, dove le agenzie hanno meno relazioni storiche su cui contare.",
     "Per un'azienda napoletana vuol dire che le agenzie in cima agli annunci sono quelle che investono di più per trovare clienti, non necessariamente le più adatte. Conviene confrontare almeno tre proposte."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Rispetto a Roma, Napoli ha più agenzie pubblicitarie che lavorano soprattutto con PMI (circa il 65% contro circa il 50%) e meno grandi clienti (circa il 5% contro circa il 15%).",
+    "Rispetto a Roma, Napoli ha più agenzie pubblicitarie con una clientela soprattutto di PMI (circa il 65% contro circa il 50%) e meno grandi clienti (circa il 5% contro circa il 15%).",
     "Le agenzie pubblicitarie napoletane sono le più legate al sito: circa il 90% realizza siti, quanto fa grafica."
    ]
   },
@@ -3517,22 +3517,22 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "Il marketing a Napoli",
    "paragrafi": [
-    "La keyword «agenzia marketing napoli» registra su Google in media 210 ricerche al mese. Delle 95 agenzie napoletane della rilevazione di AgenziaGiusta.it, 32 dichiarano servizi di marketing: circa il 35%.",
-    "Circa il 75% lavora soprattutto con piccole e medie imprese, la quota più alta delle dieci città, e circa il 50% è nato tra il 2011 e il 2020."
+    "Google stima per la keyword «agenzia marketing napoli» una media di 210 ricerche al mese. Delle 95 agenzie napoletane che abbiamo esaminato, 32 si occupano di marketing: circa il 35%.",
+    "Circa il 75% lavora in prevalenza per aziende piccole e medie, la quota più alta delle dieci città, e circa il 50% è nato tra il 2011 e il 2020."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "Il costo per clic di «agenzia marketing napoli» è il più alto delle dieci città: 5,77 euro stimati, più di Roma (4,13) e Milano (3,99), con un volume di ricerche molto più basso.",
-    "Pagando così tanto, è probabile che le agenzie napoletane di marketing considerino Google il loro canale principale per trovare clienti, in un mercato di agenzie giovani che non possono contare su relazioni costruite negli anni. È un'ipotesi coerente con l'età del mercato e con la clientela fatta quasi solo di piccole imprese.",
+    "Pagando così tanto, è probabile che le agenzie napoletane di marketing considerino Google il loro canale principale per trovare clienti, in un mercato di agenzie giovani che non possono contare su relazioni costruite negli anni. Si tratta di un'ipotesi, che si accorda con l'età del mercato e con la clientela fatta quasi solo di piccole imprese.",
     "Per un'azienda napoletana vuol dire che gli annunci in cima ai risultati mostrano le agenzie più aggressive nel cercare clienti. Conviene confrontarle con quelle che compaiono nei risultati normali."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Rispetto a Roma, Napoli ha più agenzie di marketing che lavorano soprattutto con PMI (circa il 75% contro circa il 60%) e nessuna orientata ai grandi marchi. Rispetto a Verona, con lo stesso volume di ricerche, il costo per clic è doppio."
+    "Rispetto a Roma, Napoli ha più agenzie di marketing che servono in prevalenza PMI (circa il 75% contro circa il 60%) e nessuna orientata ai grandi marchi. Rispetto a Verona, con lo stesso volume di ricerche, il costo per clic è doppio."
    ]
   },
   {
@@ -3565,7 +3565,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "A Napoli le agenzie che pianificano media sono soprattutto web agency: circa il 90% realizza anche siti. La pianificazione si fa soprattutto sul digitale, con campagne sui social e su Google.",
-    "Lavorando con clienti piccoli e medi, è probabile che le agenzie napoletane pianifichino soprattutto budget contenuti, dove non serve un centro media ma un'agenzia capace di gestire le piattaforme digitali. È un'ipotesi coerente con la clientela del mercato napoletano."
+    "Lavorando con clienti piccoli e medi, è probabile che le agenzie napoletane pianifichino soprattutto budget contenuti, dove non serve un centro media ma un'agenzia capace di gestire le piattaforme digitali. È un'ipotesi, che va d'accordo con la clientela del mercato napoletano."
    ]
   },
   {
@@ -3597,22 +3597,22 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "Le web agency a Napoli",
    "paragrafi": [
-    "La keyword «web agency napoli» ha su Google in media 390 ricerche al mese. Delle 95 agenzie napoletane della rilevazione, 88 realizzano siti: circa il 95%, la quota più alta delle dieci città.",
-    "Circa il 70% lavora soprattutto con piccole e medie imprese e nessuna soprattutto con grandi marchi. Circa il 55% è nato tra il 2000 e il 2010."
+    "La keyword «web agency napoli» ha su Google in media 390 ricerche al mese. Delle 95 agenzie napoletane della rilevazione, 88 realizzano siti: circa il 95%, un primato tra le dieci città.",
+    "Circa il 70% ha una clientela fatta soprattutto di PMI e nessuna soprattutto con grandi marchi. Circa il 55% ha aperto nel decennio 2000-2010."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "A Napoli quasi tutte le agenzie fanno siti, e la concorrenza per farsi trovare è la più forte delle dieci città: un clic su «web agency napoli» costa in media 5,50 euro, più che a Milano (5,41) e a Roma (4,98).",
-    "Essendo il sito il servizio che quasi tutte offrono, è probabile che le agenzie napoletane lo usino come porta d'ingresso per vendere anche social e campagne, e che per questo paghino molto per comparire negli annunci. È un'ipotesi coerente con l'offerta: circa il 90% gestisce i social, circa l'85% fa web marketing.",
+    "Essendo il sito il servizio che quasi tutte offrono, è probabile che le agenzie napoletane lo usino come porta d'ingresso per vendere anche social e campagne, e che per questo paghino molto per comparire negli annunci. Lo proponiamo come ipotesi, in linea con l'offerta: circa il 90% gestisce i social, circa l'85% fa web marketing.",
     "Per un'azienda napoletana significa che le proposte saranno molte e simili. Conviene confrontarle su quello che succede dopo il lancio: manutenzione, aggiornamenti, chi resta proprietario del sito."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Napoli ha la quota più alta di web agency delle dieci città e il costo per clic più alto. Rispetto a Palermo, che ha una clientela simile, le agenzie pagano più del doppio per comparire negli annunci."
+    "Napoli ha la percentuale più alta di web agency delle dieci città e il costo per clic più alto. Rispetto a Palermo, che ha una clientela simile, le agenzie pagano più del doppio per comparire negli annunci."
    ]
   },
   {
@@ -3653,7 +3653,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Napoli e Bari hanno la quota più alta di agenzie di web marketing che lavorano soprattutto con PMI, circa il 75%. Ma a Napoli le agenzie sono molto più giovani: circa il 10% esisteva prima del 2000, contro circa il 35% a Bari."
+    "Napoli e Bari hanno la quota più alta di agenzie di web marketing con una clientela soprattutto di PMI, circa il 75%. Ma a Napoli le agenzie sono molto più giovani: circa il 10% esisteva prima del 2000, contro circa il 35% a Bari."
    ]
   },
   {
@@ -3679,8 +3679,8 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "Grafica e branding a Napoli",
    "paragrafi": [
-    "La keyword «agenzia grafica napoli» ha su Google circa 20 ricerche al mese. Delle 95 agenzie napoletane della rilevazione, 77 offrono grafica e branding: circa l'80%, la quota più alta delle dieci città insieme a Bari.",
-    "Circa il 65% lavora soprattutto con piccole e medie imprese."
+    "La keyword «agenzia grafica napoli» ha su Google circa 20 ricerche al mese. Delle 95 agenzie napoletane della rilevazione, 77 offrono grafica e branding: circa l'80%, il valore più alto tra le dieci città insieme a Bari.",
+    "Circa il 65% ha come clienti principali le piccole e medie imprese."
    ]
   },
   {
@@ -3720,14 +3720,14 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "Le agenzie creative a Napoli",
    "paragrafi": [
     "A Napoli la keyword «agenzia creativa napoli» non ha un volume di ricerca misurabile su Google. Delle 95 agenzie napoletane della rilevazione, 33 si presentano come creative: circa il 35%.",
-    "Circa il 60% lavora soprattutto con piccole e medie imprese, circa il 5% con grandi marchi."
+    "Circa il 60% lavora in prevalenza per aziende piccole e medie, circa il 5% con grandi marchi."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "A Napoli tutte le agenzie creative fanno anche grafica, e circa il 95% realizza siti. «Creativa» qui indica un modo di lavorare più che un servizio separato.",
-    "Lavorando con piccole imprese, è probabile che le agenzie napoletane usino la creatività soprattutto per contenuti social, video brevi e campagne locali, con budget contenuti. È un'ipotesi coerente con la clientela e con l'offerta."
+    "Lavorando con piccole imprese, è probabile che le agenzie napoletane usino la creatività soprattutto per contenuti social, video brevi e campagne locali, con budget contenuti. È una lettura possibile, coerente con la clientela e con l'offerta."
    ]
   },
   {
@@ -3767,14 +3767,14 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "Poche ricerche e tante agenzie che offrono il servizio non sono una contraddizione. Quasi tutte le agenzie napoletane che gestiscono i social realizzano anche siti, e circa l'85% fa web marketing. La gestione dei social si vende dentro un pacchetto, e la domanda passa da ricerche più generiche: «agenzia comunicazione napoli» viene cercata in media 480 volte al mese, «web agency napoli» 390.",
-    "Lo indica anche il costo per clic. Quello di «web agency napoli», 5,50 euro, è il più alto delle dieci città per questa keyword. Competendo soprattutto su quella ricerca, è probabile che le agenzie napoletane vendano i social come servizio che segue il sito: è un'ipotesi coerente con l'offerta a pacchetto.",
+    "Lo indica anche il costo per clic. Quello di «web agency napoli», 5,50 euro, è il più alto delle dieci città per questa keyword. Competendo soprattutto su quella ricerca, è probabile che le agenzie napoletane vendano i social come servizio che segue il sito: è un'ipotesi, in accordo con l'offerta a pacchetto.",
     "C'è poi un limite del dato. Molti negozi e piccole imprese affidano i social a un freelance più che a un'agenzia, e chi cerca questa figura scrive «social media manager napoli», una keyword che non seguiamo. Una parte della domanda di gestione social sfugge quindi al conteggio."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Napoli ha, con Bari e Palermo, la quota più alta di agenzie social che lavorano soprattutto con piccole e medie imprese, circa il 70%, contro circa il 30% di Milano. Il mercato napoletano è anche tra i più giovani: circa il 10% delle agenzie social esisteva prima del 2000, contro circa il 40% di Bari e di Verona.",
+    "Napoli ha, con Bari e Palermo, il maggior numero, in proporzione, di agenzie social che hanno come clienti principali le piccole e medie imprese, circa il 70%, contro circa il 30% di Milano. Il mercato napoletano è anche tra i più giovani: circa il 10% delle agenzie social esisteva prima del 2000, contro circa il 40% di Bari e di Verona.",
     "Il legame con il sito è il più stretto delle dieci città: quasi tutte le agenzie social napoletane realizzano anche siti, contro circa l'80% di Milano, dove i social sono più spesso un servizio specialistico."
    ]
   },
@@ -3801,7 +3801,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "Ufficio stampa e PR a Napoli",
    "paragrafi": [
-    "A Napoli la keyword «ufficio stampa napoli» ha su Google circa 30 ricerche al mese. Delle 95 agenzie napoletane della rilevazione, 14 offrono ufficio stampa e relazioni pubbliche: circa il 15%.",
+    "A Napoli la keyword «ufficio stampa napoli» ha su Google circa 30 ricerche al mese. L'ufficio stampa è nell'offerta di 14 agenzie napoletane su 95: circa il 15%.",
     "Solo sei di queste indicano con che clienti lavorano: non bastano per una percentuale."
    ]
   },
@@ -3809,7 +3809,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "A Napoli tutte le agenzie che offrono ufficio stampa realizzano anche siti e gestiscono i social. Il servizio fa parte di un'offerta completa, non è un mestiere separato.",
-    "Lavorando con piccole imprese, è probabile che l'ufficio stampa napoletano si concentri sulla stampa locale e sui siti di notizie della città, per inaugurazioni, eventi e iniziative. È un'ipotesi coerente con la clientela del mercato napoletano e con il basso costo per clic, 1,32 euro stimati."
+    "Lavorando con piccole imprese, è probabile che l'ufficio stampa napoletano si concentri sulla stampa locale e sui siti di notizie della città, per inaugurazioni, eventi e iniziative. Non è un dato ma un'ipotesi, che si sposa con la clientela del mercato napoletano e con il basso costo per clic, 1,32 euro stimati."
    ]
   },
   {
@@ -3842,7 +3842,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "La SEO a Napoli",
    "paragrafi": [
     "A Napoli la keyword «agenzia seo napoli» viene cercata su Google in media 90 volte al mese. Delle 95 agenzie napoletane della rilevazione, 66 offrono SEO: circa il 70%.",
-    "Circa l'80% lavora soprattutto con piccole e medie imprese, la quota più alta delle dieci città. Quasi nessuna esisteva prima del 2000: circa il 60% è nato tra il 2000 e il 2010."
+    "Circa l'80% lavora soprattutto con piccole e medie imprese, un primato tra le dieci città. Quasi nessuna esisteva prima del 2000: circa il 60% ha aperto nel decennio 2000-2010."
    ]
   },
   {
@@ -3928,7 +3928,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "A Bari la ricerca di un'agenzia passa quasi tutta da questa keyword: vale circa il 50% delle ricerche di agenzie in città, la quota più alta delle dieci città. Le altre ricerche sono poche: «agenzia marketing bari» si ferma a 170 al mese, «web agency bari» a 90.",
+    "A Bari la ricerca di un'agenzia passa quasi tutta da questa keyword: vale circa il 50% delle ricerche di agenzie in città, il valore più alto tra le dieci città. Le altre ricerche sono poche: «agenzia marketing bari» si ferma a 170 al mese, «web agency bari» a 90.",
     "Concentrandosi la domanda su una sola ricerca, è probabile che a Bari «agenzia di comunicazione» sia il nome con cui si cerca qualunque tipo di agenzia, dal sito ai social. Lo suggerisce anche l'offerta, molto ampia: circa il 90% delle agenzie baresi che offrono comunicazione fa anche grafica e circa l'85% gestisce i social. È un'ipotesi, non un dato.",
     "Lo conferma il costo per clic: 2,88 euro stimati, alto per un volume di 390 ricerche. Molte agenzie si contendono la stessa ricerca, perché è quella da cui passano quasi tutti i clienti."
    ]
@@ -3936,7 +3936,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Rispetto a Napoli, Bari ha una quota simile di agenzie che lavorano soprattutto con PMI (circa il 65% contro circa il 60%), ma un mercato più anziano: circa il 35% delle agenzie esisteva prima del 2000, contro circa il 15% a Napoli.",
+    "Rispetto a Napoli, Bari ha una quota simile di agenzie orientate alle PMI (circa il 65% contro circa il 60%), ma un mercato più anziano: circa il 35% delle agenzie esisteva prima del 2000, contro circa il 15% a Napoli.",
     "Rispetto a Palermo, che ha meno ricerche, Bari ha un costo per clic molto più alto: 2,88 euro contro 1,63. A Bari la concorrenza online tra agenzie è più forte."
    ]
   },
@@ -3963,8 +3963,8 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "La pubblicità a Bari",
    "paragrafi": [
-    "Su Google la keyword «agenzia pubblicitaria bari» ha in media 90 ricerche al mese, con il picco ad aprile. Nella rilevazione di AgenziaGiusta.it, 27 agenzie baresi su 80 si presentano anche come pubblicitarie: circa il 35%.",
-    "Le agenzie con clienti indicati sono poche, quindici: circa il 55% lavora soprattutto con piccole e medie imprese."
+    "Per la keyword «agenzia pubblicitaria bari» Google indica in media 90 ricerche al mese, con il picco ad aprile. La pubblicità è nell'offerta di 27 agenzie baresi su 80: circa il 35%.",
+    "Le agenzie che dichiarano con chi lavorano sono poche, quindici: circa il 55% si rivolge soprattutto a imprese di piccola e media dimensione."
    ]
   },
   {
@@ -3979,7 +3979,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "I confronti",
    "paragrafi": [
     "Rispetto a Palermo, che ha le stesse ricerche, Bari ha un costo per clic quasi cinque volte più alto: 3,89 euro contro 0,80. La concorrenza online tra agenzie è più forte, come per la comunicazione.",
-    "Sulla clientela Bari è vicina a Palermo, con circa il 55% di agenzie che lavorano soprattutto con PMI, e lontana da Milano (circa il 25%)."
+    "Sulla clientela Bari è vicina a Palermo, con circa il 55% di agenzie con una clientela soprattutto di PMI, e lontana da Milano (circa il 25%)."
    ]
   },
   {
@@ -4005,8 +4005,8 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "Il marketing a Bari",
    "paragrafi": [
-    "La keyword «agenzia marketing bari» registra su Google in media 170 ricerche al mese, quasi il doppio di «web agency bari». Delle 80 agenzie baresi della rilevazione di AgenziaGiusta.it, 28 dichiarano servizi di marketing: circa il 35%.",
-    "Le agenzie con clienti indicati sono diciannove: circa il 65% lavora soprattutto con piccole e medie imprese."
+    "La keyword «agenzia marketing bari» registra su Google in media 170 ricerche al mese, quasi il doppio di «web agency bari». Delle 80 agenzie baresi che abbiamo esaminato, 28 si occupano di marketing: circa il 35%.",
+    "Sul tipo di clienti abbiamo dati per diciannove agenzie: circa il 65% ha una clientela fatta soprattutto di PMI."
    ]
   },
   {
@@ -4020,7 +4020,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Bari e Napoli hanno una clientela simile, con molte agenzie che lavorano soprattutto con PMI (circa il 65% e circa il 75%), ma un costo per clic molto diverso. Bari ha poche agenzie con grandi clienti, circa il 5%."
+    "Bari e Napoli hanno una clientela simile, con molte agenzie che servono in prevalenza PMI (circa il 65% e circa il 75%), ma un costo per clic molto diverso. Bari ha poche agenzie con grandi clienti, circa il 5%."
    ]
   },
   {
@@ -4053,7 +4053,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "A Bari la pianificazione media è un servizio di poche agenzie, legate soprattutto alla grafica (circa l'80%) e al web marketing (circa il 65%).",
-    "Concentrandosi quasi tutta la domanda di agenzie sulla ricerca «agenzia comunicazione bari», è probabile che anche chi ha bisogno di pianificare una campagna cerchi un'agenzia di comunicazione e non un centro media. È un'ipotesi coerente con il comportamento di ricerca della città."
+    "Concentrandosi quasi tutta la domanda di agenzie sulla ricerca «agenzia comunicazione bari», è probabile che anche chi ha bisogno di pianificare una campagna cerchi un'agenzia di comunicazione e non un centro media. È un'interpretazione, da prendere come ipotesi, che torna con il comportamento di ricerca della città."
    ]
   },
   {
@@ -4086,7 +4086,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "Le web agency a Bari",
    "paragrafi": [
     "La keyword «web agency bari» ha su Google in media 90 ricerche al mese, il valore più basso delle dieci città, con un picco insolito a luglio. Delle 80 agenzie baresi della rilevazione, 66 realizzano siti: circa l'80%.",
-    "Circa il 75% lavora soprattutto con piccole e medie imprese, la quota più alta delle dieci città. Circa il 40% esisteva già prima del 2000."
+    "Circa il 75% conta soprattutto, tra i clienti, le piccole e medie imprese, un primato tra le dieci città. Circa il 40% esisteva già prima del 2000."
    ]
   },
   {
@@ -4100,7 +4100,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Rispetto a Napoli, Bari ha un quarto delle ricerche e un costo per clic che è circa la metà. La clientela è simile, con circa il 70-75% di agenzie che lavorano soprattutto con PMI."
+    "Rispetto a Napoli, Bari ha un quarto delle ricerche e un costo per clic che è circa la metà. La clientela è simile, con circa il 70-75% di agenzie orientate alle PMI."
    ]
   },
   {
@@ -4127,7 +4127,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "Il web marketing a Bari",
    "paragrafi": [
     "Per la keyword «agenzia web marketing bari» Google stima una decina di ricerche al mese. Eppure 56 delle 80 agenzie baresi analizzate fanno campagne online, circa il 70%.",
-    "Circa il 75% lavora soprattutto con piccole e medie imprese, e circa il 35% esisteva già prima del 2000."
+    "Circa il 75% lavora in prevalenza per aziende piccole e medie, e circa il 35% esisteva già prima del 2000."
    ]
   },
   {
@@ -4140,7 +4140,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Bari ha, con Napoli, la quota più alta di agenzie di web marketing orientate alle PMI, ma agenzie più anziane, come Verona."
+    "Bari ha, con Napoli, la percentuale più alta di agenzie di web marketing orientate alle PMI, ma agenzie più anziane, come Verona."
    ]
   },
   {
@@ -4167,7 +4167,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "Grafica e branding a Bari",
    "paragrafi": [
     "A Bari quasi nessuno cerca su Google «agenzia grafica bari»: una decina di ricerche al mese. Ma 64 delle 80 agenzie baresi analizzate lavorano anche sulla grafica, circa l'80%, come a Napoli: nessuna città ha una quota più alta.",
-    "Circa il 65% lavora soprattutto con piccole e medie imprese. Il mercato è giovane: circa il 45% delle agenzie è nato tra il 2011 e il 2020."
+    "Circa il 65% si rivolge soprattutto a imprese di piccola e media dimensione. Il mercato è giovane: circa il 45% delle agenzie è stato fondato tra il 2011 e il 2020."
    ]
   },
   {
@@ -4207,7 +4207,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "Le agenzie creative a Bari",
    "paragrafi": [
     "A Bari la keyword «agenzia creativa bari» viene cercata su Google circa 10 volte al mese. Delle 80 agenzie baresi della rilevazione, 35 si presentano come creative: circa il 45%, una delle quote più alte delle dieci città.",
-    "Circa il 65% lavora soprattutto con piccole e medie imprese, e nessuna soprattutto con grandi marchi."
+    "Circa il 65% ha una clientela fatta soprattutto di PMI, e nessuna soprattutto con grandi marchi."
    ]
   },
   {
@@ -4254,13 +4254,13 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "A Bari i social sono gestiti soprattutto da agenzie con una storia lunga, più che a Napoli e Palermo. Dopo il sito (circa il 90%), il servizio più abbinato è la grafica (circa l'85%).",
-    "Essendo agenzie nate come studi di grafica e comunicazione, è probabile che a Bari la gestione social sia un'estensione del lavoro grafico: contenuti visivi curati per clienti già seguiti per altri materiali. È un'ipotesi coerente con l'età e con l'offerta."
+    "Essendo agenzie nate come studi di grafica e comunicazione, è probabile che a Bari la gestione social sia un'estensione del lavoro grafico: contenuti visivi curati per clienti già seguiti per altri materiali. È un'ipotesi, in accordo con l'età e con l'offerta."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Bari ha, con Verona, la quota più alta di agenzie social nate prima del 2000, circa il 40%. Ha però una clientela molto diversa: circa il 70% di agenzie che lavorano soprattutto con PMI, contro circa il 45% a Verona."
+    "Bari ha, con Verona, il maggior numero, in proporzione, di agenzie social nate prima del 2000, circa il 40%. Ha però una clientela molto diversa: circa il 70% di agenzie orientate alle PMI, contro circa il 45% a Verona."
    ]
   },
   {
@@ -4286,7 +4286,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "Ufficio stampa e PR a Bari",
    "paragrafi": [
-    "A Bari la keyword «ufficio stampa bari» ha su Google circa 10 ricerche al mese. Delle 80 agenzie baresi della rilevazione, 11 offrono ufficio stampa e relazioni pubbliche: circa il 15%.",
+    "A Bari la keyword «ufficio stampa bari» si ferma su Google a una decina di ricerche al mese. L'ufficio stampa è nell'offerta di 11 agenzie baresi su 80: circa il 15%.",
     "Sette indicano i clienti: un campione troppo piccolo per dire con chi lavorano."
    ]
   },
@@ -4294,7 +4294,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "A Bari l'ufficio stampa è un servizio di poche agenzie, tutte con social e quasi tutte con grafica (circa il 90%).",
-    "Concentrandosi la domanda di agenzie sulla comunicazione, è probabile che a Bari l'ufficio stampa venga chiesto dentro un incarico di comunicazione più ampio, per occasioni come eventi, inaugurazioni e fiere. È un'ipotesi coerente con le ricerche della città."
+    "Concentrandosi la domanda di agenzie sulla comunicazione, è probabile che a Bari l'ufficio stampa venga chiesto dentro un incarico di comunicazione più ampio, per occasioni come eventi, inaugurazioni e fiere. Resta un'ipotesi, ma in linea con le ricerche della città."
    ]
   },
   {
@@ -4327,7 +4327,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "La SEO a Bari",
    "paragrafi": [
     "A Bari la keyword «agenzia seo bari» viene cercata su Google circa 30 volte al mese. Delle 80 agenzie baresi della rilevazione, 49 offrono SEO: circa il 60%.",
-    "Circa il 70% lavora soprattutto con piccole e medie imprese. Circa il 40% delle agenzie SEO baresi esisteva già prima del 2000."
+    "Circa il 70% lavora in prevalenza per aziende piccole e medie. Circa il 40% delle agenzie SEO baresi esisteva già prima del 2000."
    ]
   },
   {
@@ -4340,7 +4340,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Bari e Verona hanno le agenzie SEO più anziane, circa il 40% nate prima del 2000, ma clientele molto diverse: a Bari circa il 70% lavora soprattutto con PMI, a Verona circa il 50%."
+    "Bari e Verona hanno le agenzie SEO più anziane, circa il 40% nate prima del 2000, ma clientele molto diverse: a Bari circa il 70% ha come clienti principali le PMI, a Verona circa il 50%."
    ]
   },
   {
@@ -4367,14 +4367,14 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "Video e foto a Bari",
    "paragrafi": [
     "Per Bari le due ricerche che seguiamo, «casa di produzione video bari» e «fotografo aziendale bari», sono sotto la soglia di Google. Ma più della metà delle agenzie baresi analizzate, 43 su 80, produce video e foto: circa il 55%.",
-    "Circa il 70% lavora soprattutto con piccole e medie imprese, la quota più alta delle dieci città per questo servizio."
+    "Circa il 70% si rivolge soprattutto a imprese di piccola e media dimensione, la quota più alta delle dieci città per questo servizio."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "A Bari le agenzie video sono legate soprattutto alla grafica (circa il 95%) e ai social (circa l'85%).",
-    "Lavorando quasi solo con piccole imprese, è probabile che a Bari video e foto siano venduti come parte di un lavoro grafico e social continuo, più che come produzioni a sé. È un'ipotesi coerente con l'offerta e con la clientela."
+    "Lavorando quasi solo con piccole imprese, è probabile che a Bari video e foto siano venduti come parte di un lavoro grafico e social continuo, più che come produzioni a sé. È solo un'ipotesi, compatibile con l'offerta e con la clientela."
    ]
   },
   {
@@ -4407,21 +4407,21 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "La comunicazione a Palermo",
    "paragrafi": [
     "A Palermo la keyword «agenzia comunicazione palermo» viene cercata su Google in media 260 volte al mese, il valore più basso delle dieci città. Delle 66 agenzie palermitane analizzate da AgenziaGiusta.it, 51 offrono comunicazione: circa il 75%.",
-    "Circa il 60% di queste agenzie lavora soprattutto con piccole e medie imprese e meno del 5% soprattutto con grandi marchi. Circa il 25% esisteva già prima del 2000."
+    "Circa il 60% di queste agenzie ha una clientela fatta soprattutto di PMI e meno del 5% soprattutto con grandi marchi. Circa il 25% esisteva già prima del 2000."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "Il costo per clic di «agenzia comunicazione palermo» è il più basso delle dieci città: 1,63 euro stimati. Su «agenzia pubblicitaria palermo» si scende a 0,80 euro. Poche ricerche e pochissimi annunci: a Palermo quasi nessuna agenzia investe per farsi trovare su Google.",
-    "Investendo così poco online, è probabile che le agenzie palermitane trovino i clienti soprattutto per conoscenza diretta, in un mercato piccolo dove le imprese si conoscono. È un'ipotesi coerente con le dimensioni: imprese con pochi addetti, che scelgono un fornitore anche per fiducia personale.",
+    "Investendo così poco online, è probabile che le agenzie palermitane trovino i clienti soprattutto per conoscenza diretta, in un mercato piccolo dove le imprese si conoscono. Si tratta di un'ipotesi, che si accorda con le dimensioni: imprese con pochi addetti, che scelgono un fornitore anche per fiducia personale.",
     "Per un'agenzia palermitana vuol dire che anche una presenza curata nei risultati di ricerca, senza annunci, può bastare per distinguersi. Per un'azienda vuol dire che Google mostra solo una parte delle agenzie della città."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Palermo ha, con Bari e Napoli, la quota più alta di agenzie di comunicazione che lavorano soprattutto con PMI, circa il 60%. Rispetto a Bari ha agenzie un po' più giovani (circa il 25% esisteva prima del 2000, contro circa il 35%) e un costo per clic molto più basso.",
+    "Palermo ha, con Bari e Napoli, la percentuale più alta di agenzie di comunicazione orientate alle PMI, circa il 60%. Rispetto a Bari ha agenzie un po' più giovani (circa il 25% esisteva prima del 2000, contro circa il 35%) e un costo per clic molto più basso.",
     "L'offerta è centrata sul sito: circa l'85% delle agenzie di comunicazione palermitane realizza siti e circa l'80% gestisce i social."
    ]
   },
@@ -4434,12 +4434,12 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
      "Per un poliambulatorio o uno studio odontoiatrico l'agenzia di comunicazione lavora su identità e fiducia: nome e immagine riconoscibili, presentazione dei medici e delle specializzazioni, linguaggio chiaro con i pazienti."
     ],
     [
-     "Commercio al dettaglio",
-     "Per i negozi del centro e delle zone turistiche l'agenzia di comunicazione aiuta a costruire un'immagine che parli sia ai residenti sia ai visitatori: identità, vetrine, materiali in più lingue, partecipazione a iniziative di quartiere ed eventi della città."
-    ],
-    [
      "Costruzione di edifici",
      "Per un'impresa edile la comunicazione è reputazione: cantieri ordinati e riconoscibili, presentazione dei lavori completati, rapporti con il quartiere durante i lavori. Per chi costruisce e vende, l'agenzia cura anche il nome e l'identità del progetto immobiliare, prima della campagna di vendita."
+    ],
+    [
+     "Commercio al dettaglio",
+     "Per i negozi del centro e delle zone turistiche l'agenzia di comunicazione aiuta a costruire un'immagine che parli sia ai residenti sia ai visitatori: identità, vetrine, materiali in più lingue, partecipazione a iniziative di quartiere ed eventi della città."
     ]
    ]
   }
@@ -4448,7 +4448,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "La pubblicità a Palermo",
    "paragrafi": [
-    "Su Google la keyword «agenzia pubblicitaria palermo» ha in media 90 ricerche al mese. Nella rilevazione di AgenziaGiusta.it, 30 agenzie palermitane su 66 si presentano anche come pubblicitarie: circa il 45%, la quota più alta delle dieci città insieme a Milano.",
+    "Per la keyword «agenzia pubblicitaria palermo» Google indica in media 90 ricerche al mese. La pubblicità è nell'offerta di 30 agenzie palermitane su 66: circa il 45%, un primato tra le dieci città insieme a Milano.",
     "Circa il 55% di queste agenzie lavora soprattutto con piccole e medie imprese."
    ]
   },
@@ -4456,14 +4456,14 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "A Palermo la pubblicità è molto diffusa tra le agenzie e poco cercata, e il costo per clic è il più basso delle dieci città: 0,80 euro stimati. Quasi nessuna agenzia paga per comparire su questa ricerca.",
-    "Offrendola circa il 45% delle agenzie, è probabile che a Palermo sia rimasta un servizio di base del mestiere, legato a affissioni, stampa locale e materiali promozionali, più che una specializzazione. È un'ipotesi coerente con un mercato di piccole imprese che comprano soprattutto pubblicità locale.",
+    "Offrendola circa il 45% delle agenzie, è probabile che a Palermo sia rimasta un servizio di base del mestiere, legato a affissioni, stampa locale e materiali promozionali, più che una specializzazione. È un'ipotesi, che va d'accordo con un mercato di piccole imprese che comprano soprattutto pubblicità locale.",
     "Per un'agenzia palermitana, con un costo per clic così basso, anche un piccolo investimento su Google basterebbe a comparire in cima. Per un'azienda vuol dire che gli annunci mostrano pochissimo del mercato."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Palermo e Milano hanno la stessa quota di agenzie che offrono pubblicità, circa il 45%, ma con clienti opposti: a Palermo circa il 55% lavora soprattutto con PMI, a Milano circa il 25%.",
+    "Palermo e Milano hanno la stessa quota di agenzie che offrono pubblicità, circa il 45%, ma con clienti opposti: a Palermo circa il 55% conta soprattutto, tra i clienti, le PMI, a Milano circa il 25%.",
     "Le agenzie pubblicitarie palermitane offrono anche grafica e siti, entrambi intorno all'85%."
    ]
   },
@@ -4476,12 +4476,12 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
      "Gli studi usano poca pubblicità tradizionale: la scelta di un medico passa dal passaparola e dalle recensioni. Funzionano gli annunci digitali sulle ricerche locali per una prestazione precisa e la presenza curata nei portali di prenotazione."
     ],
     [
-     "Commercio al dettaglio",
-     "Per i negozi palermitani la pubblicità resta molto tradizionale: affissioni, volantini, stampa e radio locali, promozioni per saldi e feste. L'agenzia aiuta a dare a questi materiali un'immagine coerente e a scegliere i periodi in cui conviene investire."
-    ],
-    [
      "Costruzione di edifici",
      "Per chi costruisce e vende, la pubblicità segue le fasi del cantiere: annunci sui portali immobiliari all'apertura delle vendite, inserzioni sulla stampa locale, giornate di visita all'appartamento campione."
+    ],
+    [
+     "Commercio al dettaglio",
+     "Per i negozi palermitani la pubblicità resta molto tradizionale: affissioni, volantini, stampa e radio locali, promozioni per saldi e feste. L'agenzia aiuta a dare a questi materiali un'immagine coerente e a scegliere i periodi in cui conviene investire."
     ]
    ]
   }
@@ -4490,15 +4490,15 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "Il marketing a Palermo",
    "paragrafi": [
-    "La keyword «agenzia marketing palermo» registra su Google in media 70 ricerche al mese, il valore più basso delle dieci città. Delle 66 agenzie palermitane della rilevazione di AgenziaGiusta.it, 22 dichiarano servizi di marketing: circa il 35%.",
-    "Le agenzie con clienti indicati sono diciannove: circa il 55% lavora soprattutto con piccole e medie imprese."
+    "La keyword «agenzia marketing palermo» registra su Google in media 70 ricerche al mese, il valore più basso delle dieci città. Delle 66 agenzie palermitane che abbiamo esaminato, 22 si occupano di marketing: circa il 35%.",
+    "Le agenzie con clienti indicati sono diciannove: circa il 55% ha come clienti principali le piccole e medie imprese."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "A Palermo il marketing si cerca poco, ma costa più della comunicazione: 2,63 euro per clic stimati, contro 1,63 per «agenzia comunicazione palermo».",
-    "Pagando di più per il marketing che per la comunicazione, è probabile che a Palermo a comprare annunci siano soprattutto le agenzie più digitali, che vendono campagne e risultati misurabili e sono abituate a usare Google per sé. È un'ipotesi coerente con l'offerta: circa il 90% realizza siti e circa il 90% gestisce i social."
+    "Pagando di più per il marketing che per la comunicazione, è probabile che a Palermo a comprare annunci siano soprattutto le agenzie più digitali, che vendono campagne e risultati misurabili e sono abituate a usare Google per sé. Lo proponiamo come ipotesi, in linea con l'offerta: circa il 90% realizza siti e circa il 90% gestisce i social."
    ]
   },
   {
@@ -4516,12 +4516,12 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
      "Il marketing di un poliambulatorio lavora su quali prestazioni sviluppare, a quali prezzi, come far tornare i pazienti per controlli e visite periodiche, come gestire le prenotazioni per ridurre gli appuntamenti persi."
     ],
     [
-     "Commercio al dettaglio",
-     "Per un negozio il marketing è conoscenza dei clienti: chi compra, quando, cosa. Con questi dati si costruiscono promozioni, programmi fedeltà e offerte per i turisti nei mesi di maggiore afflusso."
-    ],
-    [
      "Costruzione di edifici",
      "Per chi costruisce e vende, il marketing parte prima del progetto: analisi della domanda nella zona, tipologia di appartamenti da costruire, prezzi. L'agenzia aiuta a progettare l'offerta prima di pubblicizzarla."
+    ],
+    [
+     "Commercio al dettaglio",
+     "Per un negozio il marketing è conoscenza dei clienti: chi compra, quando, cosa. Con questi dati si costruiscono promozioni, programmi fedeltà e offerte per i turisti nei mesi di maggiore afflusso."
     ]
    ]
   }
@@ -4537,7 +4537,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "A Palermo le agenzie che pianificano media sono soprattutto agenzie pubblicitarie: circa l'85% offre anche pubblicità. Il servizio resta legato ai mezzi tradizionali.",
-    "Avendo Palermo molte agenzie pubblicitarie rispetto alle altre città, è probabile che la pianificazione su affissioni, radio e televisioni locali sia ancora una parte importante del mestiere, per imprese che comunicano soprattutto in Sicilia. È un'ipotesi coerente con un mercato di piccole imprese locali."
+    "Avendo Palermo molte agenzie pubblicitarie rispetto alle altre città, è probabile che la pianificazione su affissioni, radio e televisioni locali sia ancora una parte importante del mestiere, per imprese che comunicano soprattutto in Sicilia. È una lettura possibile, coerente con un mercato di piccole imprese locali."
    ]
   },
   {
@@ -4555,12 +4555,12 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
      "Pianificazione minima e soprattutto digitale, sulle ricerche locali e nei portali di prenotazione; i mezzi tradizionali si usano poco."
     ],
     [
-     "Commercio al dettaglio",
-     "Affissioni, radio e televisioni locali restano importanti, insieme al digitale. La pianificazione si concentra su saldi, feste e stagione turistica."
-    ],
-    [
      "Costruzione di edifici",
      "Si pianifica all'apertura delle vendite: portali immobiliari, stampa locale, affissioni nella zona del cantiere."
+    ],
+    [
+     "Commercio al dettaglio",
+     "Affissioni, radio e televisioni locali restano importanti, insieme al digitale. La pianificazione si concentra su saldi, feste e stagione turistica."
     ]
    ]
   }
@@ -4570,7 +4570,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "Le web agency a Palermo",
    "paragrafi": [
     "La keyword «web agency palermo» ha su Google in media 170 ricerche al mese. Delle 66 agenzie palermitane della rilevazione, 58 realizzano siti: circa il 90%.",
-    "Circa il 70% lavora soprattutto con piccole e medie imprese; quasi nessuna con grandi marchi."
+    "Circa il 70% si rivolge soprattutto a imprese di piccola e media dimensione; quasi nessuna con grandi marchi."
    ]
   },
   {
@@ -4596,12 +4596,12 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
      "Il sito di uno studio medico deve rendere facile prenotare: elenco delle prestazioni, medici, orari, prenotazione online collegata all'agenda. I dati dei pazienti richiedono attenzione particolare alla privacy."
     ],
     [
-     "Commercio al dettaglio",
-     "Siti semplici, collegati alla scheda su Google, con orari, prodotti e contatti. Per i negozi nelle zone turistiche servono versioni in inglese e informazioni pratiche per i visitatori."
-    ],
-    [
      "Costruzione di edifici",
      "Per chi vende appartamenti, siti di progetto con piantine, disponibilità aggiornata e richiesta di appuntamento. Per chi ristruttura, una galleria di lavori completati e un modulo per i preventivi."
+    ],
+    [
+     "Commercio al dettaglio",
+     "Siti semplici, collegati alla scheda su Google, con orari, prodotti e contatti. Per i negozi nelle zone turistiche servono versioni in inglese e informazioni pratiche per i visitatori."
     ]
    ]
   }
@@ -4610,8 +4610,8 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "Il web marketing a Palermo",
    "paragrafi": [
-    "La keyword «agenzia web marketing palermo» ha su Google circa 10 ricerche al mese. Delle 66 agenzie palermitane della rilevazione, 47 offrono web marketing: circa il 70%.",
-    "Circa il 65% lavora soprattutto con piccole e medie imprese, e il sito fa parte dell'offerta di tutte."
+    "La keyword «agenzia web marketing palermo» raccoglie su Google una decina di ricerche al mese. Delle 66 agenzie palermitane della rilevazione, 47 offrono web marketing: circa il 70%.",
+    "Circa il 65% ha una clientela fatta soprattutto di PMI, e il sito fa parte dell'offerta di tutte."
    ]
   },
   {
@@ -4624,7 +4624,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Palermo ha una clientela simile a Napoli e Bari, con circa il 65% di agenzie che lavorano soprattutto con PMI, e un costo per clic intermedio tra le due (4,41 a Napoli, 1,37 a Bari)."
+    "Palermo ha una clientela simile a Napoli e Bari, con circa il 65% di agenzie con una clientela soprattutto di PMI, e un costo per clic intermedio tra le due (4,41 a Napoli, 1,37 a Bari)."
    ]
   },
   {
@@ -4636,12 +4636,12 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
      "Campagne locali su prestazioni precise, con pagine dedicate e prenotazione online. Le piattaforme pubblicitarie hanno regole specifiche per la salute, che l'agenzia deve conoscere."
     ],
     [
-     "Commercio al dettaglio",
-     "Campagne locali e, nelle zone turistiche, campagne in lingua per i visitatori nei mesi di maggiore afflusso."
-    ],
-    [
      "Costruzione di edifici",
      "Campagne per raccogliere contatti di possibili acquirenti all'apertura delle vendite, con pagine di progetto e misura del costo per appuntamento."
+    ],
+    [
+     "Commercio al dettaglio",
+     "Campagne locali e, nelle zone turistiche, campagne in lingua per i visitatori nei mesi di maggiore afflusso."
     ]
    ]
   }
@@ -4657,7 +4657,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "A Palermo la grafica è offerta quasi sempre insieme al sito: circa il 95% delle agenzie che la fanno realizza anche siti. È la combinazione più stretta delle dieci città, insieme a Napoli.",
-    "Lavorando con imprese piccole e locali, è probabile che a Palermo il lavoro di grafica riguardi soprattutto materiali concreti, come insegne, menu, volantini, grafica per i social, più che progetti di identità complessi. È un'ipotesi coerente con la clientela."
+    "Lavorando con imprese piccole e locali, è probabile che a Palermo il lavoro di grafica riguardi soprattutto materiali concreti, come insegne, menu, volantini, grafica per i social, più che progetti di identità complessi. Non è un dato ma un'ipotesi, che si sposa con la clientela."
    ]
   },
   {
@@ -4675,12 +4675,12 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
      "Identità chiare e rassicuranti per poliambulatori e studi: logo, segnaletica interna, materiali informativi per i pazienti."
     ],
     [
-     "Commercio al dettaglio",
-     "Insegne, vetrine e materiali per i negozi, con attenzione a chi arriva in città da turista: grafica leggibile anche da chi non parla italiano."
-    ],
-    [
      "Costruzione di edifici",
      "Nome e identità dei progetti immobiliari, grafica dei cartelloni di cantiere, brochure di vendita con piantine e finiture."
+    ],
+    [
+     "Commercio al dettaglio",
+     "Insegne, vetrine e materiali per i negozi, con attenzione a chi arriva in città da turista: grafica leggibile anche da chi non parla italiano."
     ]
    ]
   }
@@ -4690,14 +4690,14 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "Le agenzie creative a Palermo",
    "paragrafi": [
     "A Palermo la keyword «agenzia creativa palermo» non ha un volume di ricerca misurabile su Google. Delle 66 agenzie palermitane della rilevazione, 19 si presentano come creative: circa il 30%, la quota più bassa delle dieci città.",
-    "Le agenzie con clienti indicati sono sedici: circa il 45% lavora soprattutto con piccole e medie imprese."
+    "Quelle che indicano i propri clienti sono sedici: circa il 45% conta soprattutto, tra i clienti, le piccole e medie imprese."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "A Palermo poche agenzie si definiscono creative, e quelle che lo fanno realizzano tutte anche siti. La creatività è un servizio dentro un'offerta digitale.",
-    "Avendo molte agenzie pubblicitarie tradizionali, è probabile che a Palermo l'ideazione delle campagne sia considerata parte del lavoro pubblicitario e non venga presentata come servizio a parte. È un'ipotesi coerente con l'offerta delle agenzie della città."
+    "Avendo molte agenzie pubblicitarie tradizionali, è probabile che a Palermo l'ideazione delle campagne sia considerata parte del lavoro pubblicitario e non venga presentata come servizio a parte. È un'interpretazione, da prendere come ipotesi, che torna con l'offerta delle agenzie della città."
    ]
   },
   {
@@ -4715,12 +4715,12 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
      "Contenuti che spieghino in modo semplice prestazioni e prevenzione, con un tono rassicurante e lontano dalla pubblicità aggressiva."
     ],
     [
-     "Commercio al dettaglio",
-     "Idee per vetrine, eventi e contenuti social, anche per i turisti, che raccontino il negozio e il quartiere."
-    ],
-    [
      "Costruzione di edifici",
      "Nomi e concept per i progetti immobiliari, idee per presentare gli appartamenti prima che siano costruiti, come rendering e visite virtuali."
+    ],
+    [
+     "Commercio al dettaglio",
+     "Idee per vetrine, eventi e contenuti social, anche per i turisti, che raccontino il negozio e il quartiere."
     ]
    ]
   }
@@ -4730,7 +4730,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "I social a Palermo",
    "paragrafi": [
     "Nessuno, o quasi, cerca su Google la keyword «agenzia social media palermo». Ma 51 agenzie palermitane su 66 gestiscono profili social per i clienti, circa il 75%.",
-    "Circa il 70% lavora soprattutto con piccole e medie imprese. È il mercato social più giovane delle dieci città: età media di circa 12 anni."
+    "Circa il 70% lavora in prevalenza per aziende piccole e medie. È il mercato social più giovane delle dieci città: età media di circa 12 anni."
    ]
   },
   {
@@ -4755,12 +4755,12 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
      "Contenuti informativi su prevenzione e prestazioni, presentazione dei medici, risposte ai messaggi dei pazienti. Il tono deve essere professionale e rassicurante."
     ],
     [
-     "Commercio al dettaglio",
-     "Instagram e TikTok per farsi notare in città e dai turisti, con contenuti sui prodotti e sul quartiere."
-    ],
-    [
      "Costruzione di edifici",
      "Avanzamento dei cantieri, lavori completati, prima e dopo delle ristrutturazioni: contenuti che funzionano bene anche per chi non sta cercando casa."
+    ],
+    [
+     "Commercio al dettaglio",
+     "Instagram e TikTok per farsi notare in città e dai turisti, con contenuti sui prodotti e sul quartiere."
     ]
    ]
   }
@@ -4769,7 +4769,7 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "Ufficio stampa e PR a Palermo",
    "paragrafi": [
-    "A Palermo la keyword «ufficio stampa palermo» ha su Google circa 10 ricerche al mese. Delle 66 agenzie palermitane della rilevazione, 8 offrono ufficio stampa e relazioni pubbliche: circa il 10%.",
+    "A Palermo la keyword «ufficio stampa palermo» conta su Google una decina di ricerche mensili. L'ufficio stampa è nell'offerta di 8 agenzie palermitane su 66: circa il 10%.",
     "Cinque soltanto dichiarano i clienti, e i numeri si fermano qui."
    ]
   },
@@ -4795,12 +4795,12 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
      "Articoli divulgativi dei medici sulla stampa locale, partecipazione a giornate di prevenzione, interviste su temi di salute."
     ],
     [
-     "Commercio al dettaglio",
-     "Stampa locale per aperture e iniziative, e giornalisti di viaggio per i negozi storici e di prodotti tipici."
-    ],
-    [
      "Costruzione di edifici",
      "Stampa locale per nuovi progetti e recuperi di edifici storici, con attenzione al dialogo con il quartiere."
+    ],
+    [
+     "Commercio al dettaglio",
+     "Stampa locale per aperture e iniziative, e giornalisti di viaggio per i negozi storici e di prodotti tipici."
     ]
    ]
   }
@@ -4810,14 +4810,14 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "titolo": "La SEO a Palermo",
    "paragrafi": [
     "A Palermo la keyword «agenzia seo palermo» viene cercata su Google circa 30 volte al mese. Delle 66 agenzie palermitane della rilevazione, 39 offrono SEO: circa il 60%.",
-    "Circa il 65% lavora soprattutto con piccole e medie imprese."
+    "Circa il 65% ha una clientela fatta soprattutto di PMI."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
     "A Palermo la SEO è offerta da agenzie legate al sito (tutte lo realizzano) e ai social (circa il 90%). Google non indica un costo per clic per questa ricerca.",
-    "Avendo molti negozi, studi e strutture turistiche, è probabile che a Palermo la SEO più richiesta sia quella locale e turistica: farsi trovare da chi cerca un servizio in città e da chi la visita. È un'ipotesi coerente con il tessuto di imprese."
+    "Avendo molti negozi, studi e strutture turistiche, è probabile che a Palermo la SEO più richiesta sia quella locale e turistica: farsi trovare da chi cerca un servizio in città e da chi la visita. È un'ipotesi, in accordo con il tessuto di imprese."
    ]
   },
   {
@@ -4835,12 +4835,12 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
      "SEO locale per prestazioni e specialità, con contenuti affidabili scritti o rivisti dai medici: Google è severo con le pagine che parlano di salute."
     ],
     [
-     "Commercio al dettaglio",
-     "SEO locale e turistica, con scheda su Google curata e informazioni in più lingue."
-    ],
-    [
      "Costruzione di edifici",
      "SEO su ristrutturazioni e nuove costruzioni in città, con galleria dei lavori e pagine per i progetti in vendita."
+    ],
+    [
+     "Commercio al dettaglio",
+     "SEO locale e turistica, con scheda su Google curata e informazioni in più lingue."
     ]
    ]
   }
@@ -4875,12 +4875,12 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
      "Video informativi con i medici, foto degli ambienti e delle attrezzature, contenuti rassicuranti per i pazienti."
     ],
     [
-     "Commercio al dettaglio",
-     "Foto dei prodotti, video brevi per i social, contenuti per i turisti."
-    ],
-    [
      "Costruzione di edifici",
      "Riprese con drone dei cantieri, video dei lavori completati, foto per le campagne di vendita."
+    ],
+    [
+     "Commercio al dettaglio",
+     "Foto dei prodotti, video brevi per i social, contenuti per i turisti."
     ]
    ]
   }
