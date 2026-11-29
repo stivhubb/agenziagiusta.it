@@ -21,7 +21,7 @@ export const seoSem: Testi = {
     testo: [
       "La ricerca a pagamento vale il 24% della pubblicità online nel nostro paese, secondo i dati dell'Osservatorio Internet Media del Politecnico di Milano, ed è prevista in crescita del 9% nel 2026. La crescita avviene in controtendenza rispetto al traffico organico: gli investimenti si spostano verso nuove forme di visibilità, comprese le prime sperimentazioni sui motori di ricerca generativi.",
       "Per un'azienda vuol dire che la visibilità nelle ricerche si gioca sempre di più su due fronti: la SEO, che oggi deve tenere conto anche delle risposte degli assistenti AI, e gli annunci a pagamento.",
-      "Delle circa 930 agenzie che AgenziaGiusta.it ha analizzato in dieci città a ottobre 2026, più di 6 su 10 offrono SEO o pubblicità sui motori di ricerca, praticamente sempre insieme alla realizzazione di siti. È il servizio più orientato alle piccole imprese: guardando i clienti dichiarati sui siti, circa 6 agenzie SEO su 10 servono in prevalenza PMI.",
+      "Tra le circa 930 agenzie trovate da AgenziaGiusta.it su Google con le ricerche più comuni in dieci città (ottobre 2026), circa 7 su 10 offrono SEO o pubblicità sui motori di ricerca, praticamente sempre insieme alla realizzazione di siti. È uno dei servizi più orientati alle piccole imprese: guardando i clienti dichiarati sui siti, circa metà delle agenzie SEO serve in prevalenza PMI.",
     ],
     fonti: [
       { nome: "Osservatorio Internet Media del Politecnico di Milano, luglio 2026", url: "https://www.osservatori.net/blog/internet-media-advertising/15-statistiche-sul-digital-advertising-in-italia-nel-2026-tutto-quello-che-devi-sapere/" },

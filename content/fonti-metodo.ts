@@ -18,8 +18,10 @@ export const fontiMetodo = {
       titolo: "La rilevazione di AgenziaGiusta.it",
       blocchi: [
         "Nell'ottobre 2026 AgenziaGiusta.it ha esaminato le prime dieci pagine dei risultati di Google per quattro ricerche in ognuna delle dieci città: agenzia di comunicazione, agenzia pubblicitaria, agenzia marketing e web agency seguite dal nome della città. Tra i siti trovati sono state considerate le agenzie con sede nella città o in provincia, 929 in tutto.",
+        "Le quattro ricerche trovano soprattutto agenzie che offrono più servizi. Le agenzie specializzate, come centri media, agenzie di PR, società di produzione video o agenzie SEO, si cercano con altre parole e sono meno rappresentate: per questi servizi i dati descrivono le agenzie che li offrono insieme ad altri.",
         "Per ogni agenzia sono stati letti i testi del sito: servizi dichiarati, tipo di clienti, sede, anno di fondazione quando indicato. Da qui vengono le stime delle pagine: la quota di agenzie che offre un servizio, il tipo di clienti, i servizi offerti più spesso insieme, l'età delle agenzie.",
         "Le quote sono arrotondate al 5%. I dati sui clienti, sui servizi abbinati e sull'età compaiono solo quando si basano su almeno 15 agenzie. L'età è calcolata solo sulle agenzie che indicano sul sito l'anno di fondazione o gli anni di attività: sono soprattutto le agenzie più affermate, e quelle nate di recente sono sottorappresentate.",
+        "Nelle pagine dei singoli servizi, che riuniscono le dieci città, ogni città pesa in base alle ricerche mensili del servizio in quella città. Per media, video e social, che hanno poche ricerche, il peso è il totale delle ricerche di agenzie della città.",
         "I risultati di Google cambiano nel tempo e da un utente all'altro: i dati descrivono le agenzie visibili su Google in quel momento, non l'intero mercato cittadino.",
       ],
     },

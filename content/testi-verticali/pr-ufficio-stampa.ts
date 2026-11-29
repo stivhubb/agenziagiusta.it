@@ -20,11 +20,12 @@ export const prUfficioStampa: Testi = {
   mercato: {
     testo: [
       "Non esistono stime istituzionali recenti del solo mercato delle relazioni pubbliche. Le stime di UNA sulla comunicazione non pubblicitaria danno però il peso di due attività vicine al lavoro delle agenzie PR: nel 2026 gli eventi valgono il 25% di questa spesa, in crescita del 14,9%, la voce più dinamica; le sponsorizzazioni il 16,4%, in crescita del 5%.",
-      "Le agenzie PR sono relativamente poche: a ottobre 2026 AgenziaGiusta.it ha contato circa 2 agenzie su 10, tra le circa 930 analizzate in dieci città, che offrono relazioni pubbliche o ufficio stampa, con una presenza più alta a Milano. Più di 9 su 10 di queste gestiscono anche i social media, segno che il lavoro sui media tradizionali e quello sui canali digitali vanno ormai insieme.",
-      "Rispetto ad altri servizi lavorano più spesso con aziende di dimensioni diverse: nei portafogli clienti visibili online prevalgono le agenzie che seguono sia piccole imprese sia aziende più grandi, e quasi 2 su 10 servono soprattutto grandi marchi.",
+      "Tra le circa 930 agenzie trovate da AgenziaGiusta.it su Google con le ricerche più comuni in dieci città (ottobre 2026), circa 2 su 10 offrono anche relazioni pubbliche o ufficio stampa, e quasi tutte queste gestiscono anche i social media. Sono agenzie che offrono più servizi: le agenzie specializzate in PR si cercano con altre parole e compaiono poco in quei risultati. Per le dimensioni del settore conta l'Istat: in Italia ci sono 9.414 sedi di imprese di pubbliche relazioni e comunicazione (codice ATECO 70.21), circa il 23% in provincia di Milano, che ha circa un terzo degli addetti.",
+      "Tra quelle che mostrano i clienti online, circa metà segue sia piccole imprese sia aziende più grandi, la quota più alta tra i servizi, e circa 2 su 10 servono soprattutto grandi marchi.",
     ],
     fonti: [
       { nome: "UNA, Media Hub: stime sul mercato della comunicazione, giugno 2026", url: "https://www.primaonline.it/wp-content/uploads/2026/06/Una-chart.pdf" },
+      { nome: "Istat, Registro statistico delle unità locali delle imprese (ASIA), dati 2024", url: "https://esploradati.istat.it/databrowser/" },
     ],
   },
   costi: {

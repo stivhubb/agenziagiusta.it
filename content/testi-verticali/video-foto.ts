@@ -21,11 +21,13 @@ export const videoFoto: Testi = {
     testo: [
       "Secondo il 7° Rapporto di APA, l'associazione dei produttori audiovisivi, nel 2024 il settore audiovisivo italiano ha raggiunto un valore di 16,3 miliardi di euro (+9%) e coinvolge oltre 124.000 professionisti. Il dato riguarda l'intero settore, dalla televisione al cinema alle piattaforme: la produzione per le aziende ne è una parte.",
       "La domanda di video da parte delle aziende è sostenuta dalla pubblicità online: secondo l'Osservatorio Internet Media del Politecnico di Milano, nel 2026 gli investimenti in video online raggiungono 2,9 miliardi di euro (+16%), il 41% della pubblicità su Internet.",
-      "Su circa 930 agenzie di dieci città, AgenziaGiusta.it ha rilevato a ottobre 2026 che circa metà produce video o foto, e circa 9 su 10 di queste offrono anche siti, grafica e social media: il video è spesso parte di un servizio più ampio. Nei lavori mostrati sui siti, circa metà ha come committenti soprattutto aziende piccole e medie.",
+      "Tra le circa 930 agenzie trovate da AgenziaGiusta.it su Google con le ricerche più comuni in dieci città (ottobre 2026), circa metà produce video o foto, e circa 9 su 10 di queste offrono anche siti, grafica e social media: il video è spesso parte di un servizio più ampio. Le società di produzione specializzate si cercano con altre parole e compaiono poco in quei risultati. Nei lavori mostrati sui siti, poco meno della metà ha come committenti soprattutto aziende piccole e medie.",
+      "Secondo l'Istat, Roma ha 1.524 delle 6.241 sedi italiane di imprese di produzione cinematografica e video (codice ATECO 59.11), circa il 24%, e quasi metà degli addetti, per il peso di cinema e televisione.",
     ],
     fonti: [
       { nome: "APA, 7° Rapporto sulla produzione audiovisiva nazionale, ottobre 2025", url: "https://www.apaonline.it/news/apa-presenta-il-7-rapporto-sulla-produzione-audiovisiva-nazionale/" },
       { nome: "Osservatorio Internet Media del Politecnico di Milano, giugno 2026", url: "https://www.osservatori.net/comunicato/internet-media/internet-advertising-italia-in-crescita/" },
+      { nome: "Istat, Registro statistico delle unità locali delle imprese (ASIA), dati 2024", url: "https://esploradati.istat.it/databrowser/" },
     ],
   },
   costi: {

@@ -21,12 +21,14 @@ export const media: Testi = {
     testo: [
       "Nel 2025, rileva l'Osservatorio Internet Media del Politecnico di Milano, gli investimenti pubblicitari in Italia hanno raggiunto 11,8 miliardi di euro (+5%) e nel 2026 sono previsti a 12,7 miliardi, circa 900 milioni in più. UPA, l'associazione delle aziende che investono in pubblicità, è più prudente e prevede per il 2026 una crescita dell'1,2%.",
       "Nelle stime di UNA, che per questo dato non considerano le piccole imprese, nel 2026 la televisione tra lineare e advanced TV raccoglie il 46,3% della spesa, il digitale il 36,1%, la pubblicità esterna il 7,5% e la radio il 5%. Il confine tra i mezzi si assottiglia: la pubblicità sulle TV connesse vale circa 832 milioni (+19%), il 18% del video visto sul televisore, e quasi metà delle aziende gestisce ormai il budget video in modo unico tra televisione e online.",
-      "I centri media sono pochi: su circa 930 agenzie esaminate da AgenziaGiusta.it a ottobre 2026 in dieci grandi città, circa una su dieci offre pianificazione e acquisto media, con una presenza più alta a Milano. È il servizio con la quota più alta di agenzie che lavorano soprattutto con grandi marchi, circa 2 su 10 tra quelle con un elenco dei clienti pubblico.",
+      "Tra le circa 930 agenzie trovate da AgenziaGiusta.it su Google con le ricerche più comuni in dieci città (ottobre 2026), circa una su dieci offre anche pianificazione e acquisto media. Il dato riguarda agenzie che offrono più servizi: i centri media specializzati si cercano con altre parole e compaiono poco in quei risultati. Tra quelle che mostrano i clienti, circa 3 su 10 lavorano soprattutto con grandi marchi, una delle quote più alte tra i servizi.",
+      "Il settore è concentrato a Milano: secondo l'Istat la provincia ha 427 delle 2.147 sedi italiane di concessionarie e centri media (codice ATECO 73.12), circa il 20%, e circa il 40% degli addetti.",
     ],
     fonti: [
       { nome: "Osservatorio Internet Media del Politecnico di Milano, luglio 2026", url: "https://www.osservatori.net/blog/internet-media-advertising/15-statistiche-sul-digital-advertising-in-italia-nel-2026-tutto-quello-che-devi-sapere/" },
       { nome: "UNA, Media Hub: stime sul mercato della comunicazione, giugno 2026", url: "https://www.primaonline.it/wp-content/uploads/2026/06/Una-chart.pdf" },
       { nome: "UPA, luglio 2026", url: "https://www.upa.it/static/upload/com/0000/comunicato-stampa-upa26.pdf" },
+      { nome: "Istat, Registro statistico delle unità locali delle imprese (ASIA), dati 2024", url: "https://esploradati.istat.it/databrowser/" },
     ],
   },
   costi: {
