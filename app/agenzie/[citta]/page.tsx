@@ -11,6 +11,7 @@ import { a, citta, percorsoCitta, percorsoLocale } from "@/content/citta";
 import { notaMetodo } from "@/content/dati-citta";
 import { metadati } from "@/content/metadati";
 import { circa, datiCittaPagina, ordinale, percento, stima } from "@/content/statistiche";
+import { testiCitta } from "@/content/settori-citta";
 import { fonteTerritorio } from "@/content/territorio";
 import { verticali } from "@/content/verticali";
 
@@ -51,6 +52,7 @@ export default async function Pagina({ params }: PageProps<"/agenzie/[citta]">) 
     .map(([s, quota, media]) => ({ v: verticali.find((v) => v.slug === s)!, quota, media }))
     .sort((x, y) => y.quota - x.quota);
   const istat = d.istat;
+  const testi = testiCitta[c.slug];
   return (
     <>
       <DatiPercorso voci={[{ nome: c.nome, percorso: percorsoCitta(c) }]} />
@@ -96,6 +98,7 @@ export default async function Pagina({ params }: PageProps<"/agenzie/[citta]">) 
             </tr>
           </tbody>
         </table>
+        {testi?.posizione.map((t) => <BloccoTesto key={t} blocco={t} />)}
         <div className="dati-locali__grafici">
           <GraficoClienti
             titolo="Con che clienti lavorano le agenzie"
@@ -178,6 +181,44 @@ export default async function Pagina({ params }: PageProps<"/agenzie/[citta]">) 
           </tbody>
         </table>
       </section>
+
+      {testi && (
+        <section className="contenitore dati-locali">
+          <h2 className="titolo-blocco">I settori che distinguono la provincia di {c.nome}</h2>
+          <table className="dati-tabella">
+            <caption className="dati-tabella__titolo">Istat, addetti delle unità locali delle imprese, 2024</caption>
+            <thead>
+              <tr>
+                <th scope="col">Settore (codice Ateco)</th>
+                <th scope="col">Addetti</th>
+                <th scope="col">Peso sugli addetti in provincia</th>
+                <th scope="col">Peso in Italia</th>
+                <th scope="col">Quota degli addetti italiani del settore</th>
+              </tr>
+            </thead>
+            <tbody>
+              {testi.settori.map((x) => (
+                <tr key={x.nome}>
+                  <th scope="row">
+                    {x.nome} ({x.ateco})
+                  </th>
+                  <td>{circa(x.addetti)}</td>
+                  <td>{percento(x.quota)}</td>
+                  <td>{percento(x.italia)}</td>
+                  <td>{percento(x.nazionale)}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+          {testi.settori.map((x) => (
+            <div key={x.nome}>
+              <h3 className="titolo-scheda">{x.nome}</h3>
+              <BloccoTesto blocco={x.testo} />
+            </div>
+          ))}
+          <Fonti fonti={[fonteTerritorio]} />
+        </section>
+      )}
 
       <section className="contenitore dati-locali">
         <h2 className="titolo-blocco">Il settore della comunicazione in provincia di {c.nome}</h2>

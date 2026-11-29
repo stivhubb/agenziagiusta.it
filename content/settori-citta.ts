@@ -1,0 +1,144 @@
+// Testi delle pagine città (/agenzie/[citta]/) che non nascono dal generatore delle statistiche.
+// - posizione: spiega la quota di agenzie che lavorano soprattutto con PMI e la posizione tra le dieci città.
+//   Due cause: il mercato (addetti per sede delle imprese e delle agenzie, Istat) e la rilevazione
+//   (agenzie analizzate rispetto a quelle registrate con il codice Ateco 73.11).
+// - settori: due o tre settori che distinguono la provincia, con dati Istat 2024 (unità locali e addetti,
+//   file istat.csv) e il tipo di comunicazione che comprano.
+//   addetti, quota = peso sugli addetti della provincia, italia = peso sugli addetti italiani,
+//   nazionale = quota degli addetti italiani del settore che lavorano in provincia.
+
+export type Settore = {
+  nome: string;
+  ateco: string;
+  sedi: number;
+  addetti: number;
+  quota: number;
+  italia: number;
+  nazionale: number;
+  testo: string;
+};
+
+export type TestiCitta = { posizione: string[]; settori: Settore[] };
+
+export const testiCitta: Record<string, TestiCitta> = {
+  milano: {
+    posizione: [
+      "Circa il 30% delle agenzie analizzate a Milano lavora soprattutto con piccole e medie imprese: è la quota più bassa delle dieci città, dove la media è circa il 50%. Al contrario, circa il 25% lavora soprattutto con grandi marchi, la quota più alta.",
+      "Pesano due cause. La prima è il mercato. In provincia di Milano le imprese hanno in media 4,4 addetti per sede, contro 3,65 in Italia, perché qui hanno sede banche, assicurazioni e molti grandi gruppi. Anche le agenzie pubblicitarie sono più grandi: 5,7 addetti in media, più del doppio di Torino (2,4) e di Roma (2,1). La seconda è la rilevazione. Le agenzie pubblicitarie registrate in provincia sono circa 4.400 e AgenziaGiusta.it ne ha analizzate 133: sono le più visibili su Google, di solito anche le più grandi e strutturate, che lavorano più spesso con grandi aziende.",
+      "Per capire quale delle due cause pesa di più basta guardare Roma. Anche lì la rilevazione copre una parte piccola del mercato, 117 agenzie su circa 3.100, eppure circa il 55% delle agenzie lavora soprattutto con PMI. La copertura bassa da sola non basta a spiegare il dato di Milano: conta soprattutto la struttura del mercato milanese.",
+    ],
+    settori: [
+      { nome: "Finanza e assicurazioni", ateco: "64-66", sedi: 14961, addetti: 93109, quota: 0.054, italia: 0.028, nazionale: 0.174, testo: "Banche, assicurazioni e società di gestione del risparmio comprano comunicazione istituzionale e di prodotto in un quadro regolato: ogni messaggio su rendimenti, costi e rischi passa dalla funzione di compliance. Per questo scelgono agenzie abituate a tempi di approvazione lunghi, a campagne su più mezzi e a contenuti pensati sia per i clienti sia per le reti di consulenti." },
+      { nome: "Software e servizi digitali", ateco: "62-63", sedi: 13951, addetti: 100435, quota: 0.059, italia: 0.027, nazionale: 0.194, testo: "Le software house e le società di servizi informatici vendono quasi sempre ad altre imprese, con decisioni d'acquisto lente e prese da più persone. La comunicazione che comprano serve a generare contatti qualificati: contenuti tecnici, webinar, campagne su LinkedIn e Google, siti costruiti per raccogliere richieste di demo." },
+      { nome: "Design, fotografia e altri servizi professionali", ateco: "74", sedi: 22589, addetti: 33175, quota: 0.019, italia: 0.013, nazionale: 0.137, testo: "Sono in gran parte professionisti e piccoli studi, con 1,5 addetti per sede. Per le agenzie sono insieme clienti e fornitori: comprano siti, portfolio e visibilità sui social, e lavorano in subappalto per le agenzie su progetti di design, fotografia e traduzione." },
+    ],
+  },
+  torino: {
+    posizione: [
+      "A Torino circa il 45% delle agenzie analizzate lavora soprattutto con piccole e medie imprese, poco sotto la media delle dieci città (circa 50%). La città è settima, ma la posizione dice poco: Firenze, Padova, Torino e Bologna, dalla quinta all'ottava, sono separate da circa un punto percentuale. Più significativa è la quota di agenzie che lavorano soprattutto con grandi marchi, circa il 15%: la seconda dopo Milano.",
+      "Il mercato spiega questo dato. La provincia concentra circa il 21% degli addetti italiani della fabbricazione di autoveicoli, in poche sedi molto grandi (65 addetti in media), e attorno a questi gruppi lavora una filiera di fornitori. Nel complesso, invece, le imprese torinesi hanno 3,8 addetti per sede, vicino alla media italiana, e anche le agenzie pubblicitarie (2,4 addetti) sono nella media.",
+      "La rilevazione copre circa il 9% delle agenzie registrate, 114 su circa 1.300: più che a Milano e a Roma, meno che nelle città medie. Spinge quindi verso le agenzie più strutturate meno che a Milano, ma più che a Bologna o a Verona. Il risultato è un mercato a due livelli: tante agenzie che lavorano con piccole imprese e un gruppo più ristretto legato all'industria.",
+    ],
+    settori: [
+      { nome: "Automotive", ateco: "29", sedi: 525, addetti: 34128, quota: 0.045, italia: 0.008, nazionale: 0.214, testo: "Costruttori e fornitori di componenti vendono in gran parte ad altre imprese. La comunicazione che comprano è fatta di fiere di settore, cataloghi tecnici, siti in più lingue, video di prodotto e comunicazione per attirare tecnici e ingegneri. Le campagne al pubblico dei marchi automobilistici, invece, si decidono di solito a livello di gruppo, spesso fuori dall'Italia." },
+      { nome: "Aerospazio e ferroviario", ateco: "30", sedi: 121, addetti: 10195, quota: 0.013, italia: 0.006, nazionale: 0.093, testo: "Pochi stabilimenti molto grandi, con 84 addetti per sede in media, che lavorano per enti pubblici e grandi committenti. Comunicano soprattutto con relazioni istituzionali, ufficio stampa, fiere ed eventi di settore, più che con la pubblicità." },
+      { nome: "Imprese edili specializzate", ateco: "43", sedi: 18946, addetti: 40923, quota: 0.054, italia: 0.054, nazionale: 0.04, testo: "Non pesano più che nel resto d'Italia, ma contano per numero: circa 18.900 sedi, quasi tutte piccole (2,2 addetti in media). Impiantisti, serramentisti e ditte di finiture comprano siti semplici, schede su Google e campagne locali per farsi trovare da chi deve ristrutturare." },
+    ],
+  },
+  bologna: {
+    posizione: [
+      "A Bologna circa il 45% delle agenzie analizzate lavora soprattutto con piccole e medie imprese, poco sotto la media delle dieci città (circa 50%): è ottava, ma con uno scarto di circa un punto dalla quinta. La differenza vera è altrove: circa il 45% delle agenzie dichiara clienti di ogni dimensione, una delle quote più alte.",
+      "La rilevazione qui pesa poco: AgenziaGiusta.it ha analizzato 85 agenzie su circa 560 registrate, circa il 15%, una copertura tra le più ampie. Conta di più il mercato. Le imprese della provincia hanno in media 4,1 addetti per sede, il valore più alto dopo Milano, e la fabbricazione di macchinari pesa sugli addetti due volte e mezza la media italiana, con stabilimenti da circa 30 addetti.",
+      "Le agenzie, però, sono piccole: 2,25 addetti in media. È questo incontro tra agenzie piccole e clienti industriali di dimensione media a spiegare la quota alta di clienti misti: le agenzie bolognesi lavorano sia con il negozio sia con l'azienda manifatturiera da cento dipendenti, ma raramente con i grandi marchi di consumo.",
+    ],
+    settori: [
+      { nome: "Macchinari e packaging", ateco: "28", sedi: 918, addetti: 27396, quota: 0.066, italia: 0.026, nazionale: 0.056, testo: "È il distretto delle macchine automatiche, a partire da quelle per l'imballaggio. Le imprese esportano gran parte della produzione e comprano comunicazione per i mercati esteri: fiere internazionali, cataloghi e siti in più lingue, video delle macchine in funzione, contenuti tecnici per i buyer." },
+      { nome: "Elettronica e apparecchiature elettriche", ateco: "26-27", sedi: 492, addetti: 9484, quota: 0.023, italia: 0.013, nazionale: 0.038, testo: "Imprese che vendono componenti e sistemi ad altre imprese. La comunicazione serve a spiegare prodotti tecnici a chi li progetta e li acquista: schede e documentazione, siti con cataloghi consultabili, campagne mirate su LinkedIn e sulle riviste di settore." },
+      { nome: "Chimica e farmaceutica", ateco: "20-21", sedi: 170, addetti: 4897, quota: 0.012, italia: 0.01, nazionale: 0.027, testo: "Il peso è vicino alla media italiana, ma le sedi sono grandi, circa 29 addetti. Un farmaco o un prodotto chimico si comunica dentro regole precise: per questo il settore compra soprattutto comunicazione scientifica, istituzionale e rivolta a medici e tecnici, più che pubblicità." },
+    ],
+  },
+  padova: {
+    posizione: [
+      "A Padova circa il 45% delle agenzie analizzate lavora soprattutto con piccole e medie imprese, poco sotto la media delle dieci città (circa 50%). La città è sesta, in un gruppo di quattro città separate da circa un punto. Il dato più netto è un altro: solo circa il 5% delle agenzie lavora soprattutto con grandi marchi, la quota più bassa del Centro-Nord dopo Verona.",
+      "La rilevazione non altera molto il quadro: 84 agenzie analizzate su circa 540 registrate, circa il 15%. Il mercato, invece, è fatto di imprese di dimensione media: 3,9 addetti per sede, sopra la media italiana, con lavorazioni dei metalli e della plastica che pesano più che nel resto d'Italia. Le agenzie sono tra le più piccole delle dieci città, 1,7 addetti in media.",
+      "Agenzie piccole e clienti manifatturieri medi danno lo stesso risultato visto a Bologna: molte agenzie dichiarano clienti di ogni dimensione (circa il 45%) e pochissime lavorano con grandi marchi. In più, circa il 40% delle agenzie ha sede in provincia, vicino ai distretti, e non nel comune.",
+    ],
+    settori: [
+      { nome: "Prodotti in metallo", ateco: "25", sedi: 2108, addetti: 19028, quota: 0.052, italia: 0.034, nazionale: 0.03, testo: "Carpenterie, minuterie e lavorazioni conto terzi: molte imprese lavorano per altre aziende e spesso non hanno mai avuto una comunicazione organizzata. Comprano per prima cosa un sito che presenti le lavorazioni, poi cataloghi, presenza a fiere e campagne su LinkedIn, usate sempre più spesso anche per cercare personale." },
+      { nome: "Gomma e plastica", ateco: "22", sedi: 327, addetti: 6028, quota: 0.016, italia: 0.01, nazionale: 0.032, testo: "Stampaggio e trasformazione per l'industria, con circa 18 addetti per sede. La comunicazione è simile a quella della meccanica, tecnica e rivolta ad altre imprese, ma con un tema in più: riciclo e materiali riciclati, da raccontare con dati verificabili per non rischiare affermazioni ambientali generiche." },
+      { nome: "Commercio all'ingrosso", ateco: "46", sedi: 8920, addetti: 28107, quota: 0.076, italia: 0.059, nazionale: 0.025, testo: "Distributori e grossisti vendono a negozi, artigiani e altre imprese. Comprano comunicazione per farsi trovare e per seguire i clienti: cataloghi online, negozi online riservati alle imprese, newsletter e materiali per gli agenti di vendita." },
+    ],
+  },
+  verona: {
+    posizione: [
+      "A Verona circa il 40% delle agenzie analizzate lavora soprattutto con piccole e medie imprese: è nona tra le dieci città, dove la media è circa il 50%. In compenso circa il 55% dichiara clienti di ogni dimensione, la quota più alta, mentre i grandi marchi restano intorno al 5%.",
+      "Qui la rilevazione pesa meno che altrove: AgenziaGiusta.it ha analizzato 86 agenzie su circa 510 registrate, circa il 17%, la copertura più ampia delle dieci città. Il dato dipende quindi soprattutto dal mercato. Le imprese della provincia hanno 4,1 addetti per sede, come a Bologna, e logistica e industria alimentare hanno sedi da circa 20 addetti, molto sopra la media.",
+      "Sono imprese medie, spesso esportatrici e abituate alle fiere internazionali che si tengono in città. Le agenzie veronesi, piccole (1,9 addetti in media), lavorano con loro e con le piccole imprese insieme: per questo la quota di clienti misti è alta e quella di clienti solo PMI è bassa, senza che le agenzie lavorino con grandi marchi.",
+    ],
+    settori: [
+      { nome: "Logistica", ateco: "52", sedi: 697, addetti: 14622, quota: 0.04, italia: 0.022, nazionale: 0.036, testo: "Verona è un nodo tra l'asse del Brennero e quello est-ovest, con l'interporto Quadrante Europa. Le imprese di magazzinaggio e dei servizi ai trasporti vendono ad altre imprese: comprano siti, comunicazione istituzionale e contenuti su LinkedIn, e con la carenza di autisti e magazzinieri sempre più comunicazione per trovare personale." },
+      { nome: "Industria alimentare e delle bevande", ateco: "10-11", sedi: 796, addetti: 16059, quota: 0.044, italia: 0.025, nazionale: 0.034, testo: "Vino, dolciario, lavorazione delle carni. Tra i tre settori è quello che comunica di più al consumatore finale: confezioni, fotografie e video di prodotto, social, fiere come Vinitaly e, per chi vende nella grande distribuzione, anche campagne pubblicitarie." },
+      { nome: "Marmo e pietra", ateco: "23.70", sedi: 387, addetti: 2847, quota: 0.008, italia: 0.002, nazionale: 0.09, testo: "Le imprese della Valpolicella lavorano e vendono pietra in tutto il mondo, spesso ad architetti, progettisti e imprese edili. Comprano fotografie e video dei materiali e delle opere realizzate, cataloghi, siti in più lingue e la presenza a Marmomac, la fiera del settore che si tiene a Verona." },
+    ],
+  },
+  roma: {
+    posizione: [
+      "A Roma circa il 55% delle agenzie analizzate lavora soprattutto con piccole e medie imprese: è quarta tra le dieci città, sopra la media (circa 50%). Allo stesso tempo circa il 15% lavora soprattutto con grandi marchi, come a Torino e dietro solo a Milano.",
+      "Il dato è interessante perché va contro la rilevazione. AgenziaGiusta.it ha analizzato 117 agenzie su circa 3.100 registrate, meno del 4%: come a Milano, si vedono soprattutto le agenzie più visibili e strutturate, che dovrebbero spingere verso i grandi clienti. Eppure la quota di PMI resta sopra la media. Il motivo è il mercato: le imprese romane hanno 3,5 addetti per sede, sotto la media italiana, e le agenzie 2,1.",
+      "I grandi clienti ci sono, ma sono concentrati in pochi settori: telecomunicazioni, audiovisivo, grandi aziende con sede direzionale a Roma. Ne nasce un mercato in cui convivono molte agenzie piccole che lavorano con PMI e professionisti e un gruppo di agenzie più grandi legato a questi committenti.",
+    ],
+    settori: [
+      { nome: "Cinema e audiovisivo", ateco: "59", sedi: 2643, addetti: 12289, quota: 0.008, italia: 0.002, nazionale: 0.376, testo: "Roma concentra più di un terzo degli addetti italiani del settore. Case di produzione e distribuzione comprano il lancio di film e serie: ufficio stampa, contenuti per i social, materiali promozionali. E sono a loro volta fornitori delle agenzie, per la produzione di spot e video." },
+      { nome: "Telecomunicazioni", ateco: "61", sedi: 555, addetti: 16528, quota: 0.011, italia: 0.004, nazionale: 0.25, testo: "Molti operatori hanno qui sedi direzionali, con circa 30 addetti per sede. Sono tra i maggiori investitori pubblicitari in Italia, ma le grandi campagne passano di solito da centri media e agenzie di rete; alle agenzie locali arrivano più spesso progetti per i rivenditori, eventi e comunicazione interna." },
+      { nome: "Studi legali e commercialisti", ateco: "69", sedi: 33734, addetti: 48828, quota: 0.033, italia: 0.027, nazionale: 0.094, testo: "È il più numeroso dei tre settori: circa 33.700 sedi, quasi tutte molto piccole. Gli avvocati possono comunicare entro i limiti del codice deontologico forense, che chiede un'informazione corretta e non comparativa. Studi e professionisti comprano soprattutto siti, articoli di approfondimento, profili LinkedIn e schede su Google." },
+    ],
+  },
+  firenze: {
+    posizione: [
+      "A Firenze circa il 45% delle agenzie analizzate lavora soprattutto con piccole e medie imprese, appena sotto la media delle dieci città (circa 50%): è quinta, la prima di un gruppo di quattro città del Centro-Nord separate da circa un punto. Circa il 10% lavora soprattutto con grandi marchi.",
+      "La rilevazione copre circa il 14% delle agenzie registrate, 86 su circa 640, quindi altera poco il quadro. Il mercato ha due facce. Da una parte le agenzie sono molto piccole, 1,6 addetti in media, e la provincia vive di turismo, commercio e studi professionali. Dall'altra c'è il distretto della pelletteria, che pesa sugli addetti otto volte e mezza la media italiana e lavora in gran parte per le grandi case di moda.",
+      "I grandi marchi della moda, però, scelgono di solito la comunicazione a Milano o all'estero, dove hanno le direzioni marketing. Alle agenzie fiorentine arrivano soprattutto le imprese del distretto, gli alberghi e i professionisti: per questo la quota di grandi clienti resta bassa nonostante la presenza di un settore legato a marchi internazionali.",
+    ],
+    settori: [
+      { nome: "Pelletteria", ateco: "15", sedi: 2818, addetti: 25643, quota: 0.063, italia: 0.007, nazionale: 0.184, testo: "Il distretto produce in gran parte per le grandi case di moda, spesso come terzista. Le imprese che lavorano per i marchi comunicano poco al pubblico: comprano siti e cataloghi per farsi conoscere dai committenti, presenza a fiere e comunicazione per trovare artigiani. Chi ha un marchio proprio compra invece fotografia, social e commercio elettronico." },
+      { nome: "Alberghi", ateco: "55", sedi: 2061, addetti: 10164, quota: 0.025, italia: 0.019, nazionale: 0.029, testo: "Con un turismo in gran parte internazionale, gli alberghi comprano soprattutto visibilità online: siti con prenotazione diretta, per pagare meno commissioni ai portali, fotografie, social e campagne su Google, spesso in più lingue." },
+      { nome: "Studi di architettura e ingegneria", ateco: "71", sedi: 6294, addetti: 11686, quota: 0.029, italia: 0.019, nazionale: 0.032, testo: "Piccoli studi, con 1,9 addetti per sede, che lavorano su reputazione e concorsi. Comprano portfolio, siti, fotografia di architettura e contenuti sui social per mostrare i progetti realizzati." },
+    ],
+  },
+  napoli: {
+    posizione: [
+      "A Napoli circa il 70% delle agenzie analizzate lavora soprattutto con piccole e medie imprese: è seconda tra le dieci città, molto sopra la media (circa 50%). Le agenzie che lavorano soprattutto con grandi marchi sono meno del 5%.",
+      "Napoli è il caso più utile per capire quanto pesa il mercato. La rilevazione copre circa il 6% delle agenzie registrate, 95 su circa 1.600, una copertura bassa come quella di Milano e Roma: anche qui si vedono soprattutto le agenzie più visibili. Eppure il risultato è l'opposto di Milano.",
+      "Il motivo è nel tessuto delle imprese: 3,2 addetti per sede, tra i valori più bassi delle dieci città, con il commercio al dettaglio che da solo occupa circa il 13% degli addetti della provincia. Le agenzie seguono la stessa dimensione: 1,5 addetti in media, il valore più basso. Anche le agenzie più visibili, a Napoli, lavorano con negozi, professionisti e piccole imprese.",
+    ],
+    settori: [
+      { nome: "Commercio al dettaglio", ateco: "47", sedi: 37259, addetti: 94591, quota: 0.132, italia: 0.101, nazionale: 0.05, testo: "È il settore con più sedi e più addetti della provincia. Negozi e piccole catene comprano gestione dei social, schede su Google, campagne locali sui social e, sempre più spesso, negozi online. Sono clienti con budget contenuti, che misurano la comunicazione in visite al negozio e vendite." },
+      { nome: "Abbigliamento e sartoria", ateco: "14", sedi: 2323, addetti: 13217, quota: 0.018, italia: 0.01, nazionale: 0.069, testo: "Sartorie e laboratori lavorano sia con marchi propri sia per conto di altri. Chi ha un marchio compra fotografia di moda, social, commercio elettronico e presenza a fiere come Pitti Uomo; chi produce per terzi comunica soprattutto con i committenti, attraverso sito e cataloghi." },
+      { nome: "Scuole e formazione", ateco: "85", sedi: 2064, addetti: 11368, quota: 0.016, italia: 0.008, nazionale: 0.075, testo: "Scuole paritarie, enti di formazione, centri di preparazione a test e concorsi: il settore pesa il doppio della media italiana. Comprano campagne per raccogliere iscrizioni, concentrate nei mesi che precedono i corsi, social e siti con moduli di contatto: una comunicazione misurata sul numero di richieste." },
+    ],
+  },
+  bari: {
+    posizione: [
+      "Bari ha la quota più alta di agenzie che lavorano soprattutto con piccole e medie imprese: circa il 70% di quelle analizzate, contro una media di circa il 50%. Napoli e Palermo sono subito dietro, a meno di tre punti: le tre città del Sud formano un gruppo a sé.",
+      "La rilevazione copre circa il 13% delle agenzie registrate, 80 su circa 600, e quindi conta poco. Il mercato, invece, spiega il risultato solo in parte: le imprese della provincia hanno in media 3,65 addetti per sede, esattamente come in Italia. A fare la differenza è la composizione: commercio e ristorazione pesano molto e le imprese manifatturiere, come quelle del mobile, sono in gran parte piccole.",
+      "Il dato Istat sulle agenzie, 4,3 addetti in media, non contraddice questo quadro: è alzato da poche imprese grandi registrate con lo stesso codice, mentre le agenzie analizzate sono in gran parte piccole e lavorano con clienti locali.",
+    ],
+    settori: [
+      { nome: "Mobili e arredo", ateco: "31", sedi: 598, addetti: 5796, quota: 0.016, italia: 0.007, nazionale: 0.045, testo: "In provincia c'è il distretto del mobile imbottito, tra Altamura e Santeramo in Colle, che produce divani e poltrone anche per l'estero. Le imprese comprano fotografia e video di prodotto, cataloghi, presenza a fiere come il Salone del Mobile e, chi vende al pubblico, social e commercio elettronico." },
+      { nome: "Industria alimentare e delle bevande", ateco: "10-11", sedi: 1591, addetti: 11948, quota: 0.033, italia: 0.025, nazionale: 0.025, testo: "Pasta, olio, vino, conserve: molte imprese esportano o puntano a farlo. Comprano confezioni, fotografia, siti in più lingue, presenza a fiere internazionali e, per i prodotti a denominazione d'origine, comunicazione che racconti il territorio." },
+      { nome: "Ristorazione", ateco: "56", sedi: 5719, addetti: 27192, quota: 0.075, italia: 0.074, nazionale: 0.019, testo: "Il peso è nella media italiana, ma con circa 5.700 sedi è uno dei clienti più frequenti delle piccole agenzie. Ristoranti, bar e pasticcerie comprano gestione dei social, fotografie dei piatti, schede su Google, gestione delle recensioni e campagne locali." },
+    ],
+  },
+  palermo: {
+    posizione: [
+      "A Palermo circa il 65% delle agenzie analizzate lavora soprattutto con piccole e medie imprese: è terza tra le dieci città, nel gruppo con Bari e Napoli, a meno di tre punti dalla prima. La media delle dieci città è circa il 50%.",
+      "Qui le due cause vanno nella stessa direzione. Il mercato è il più piccolo delle dieci città: le imprese hanno 3,1 addetti per sede, il valore più basso, il commercio al dettaglio occupa circa il 15% degli addetti, la quota più alta, e le agenzie hanno 1,6 addetti in media. La rilevazione, poi, copre circa il 15% delle agenzie registrate, 66 su circa 430: arriva quindi anche alle agenzie meno strutturate.",
+      "Con clienti così piccoli e una copertura ampia, la quota alta di PMI è il risultato atteso. Che Palermo sia terza e non prima dipende da poche agenzie: su 48 agenzie con clienti classificati, una in più o in meno sposta la quota di circa due punti.",
+    ],
+    settori: [
+      { nome: "Studi medici e sanità privata", ateco: "86", sedi: 7711, addetti: 15737, quota: 0.067, italia: 0.035, nazionale: 0.024, testo: "Studi medici, odontoiatrici e poliambulatori: il settore pesa quasi il doppio della media italiana. La pubblicità sanitaria è consentita ma deve restare informativa e rispettare il codice deontologico. Il settore compra siti, schede su Google, contenuti divulgativi e sistemi di prenotazione online." },
+      { nome: "Trasporto marittimo", ateco: "50", sedi: 24, addetti: 2888, quota: 0.012, italia: 0.002, nazionale: 0.063, testo: "Poche sedi molto grandi, con circa 120 addetti ciascuna, per i collegamenti con le isole minori e con il continente. Comunicano ai passeggeri, con siti di prenotazione, campagne stagionali e social, e alle imprese per il trasporto delle merci." },
+      { nome: "Commercio al dettaglio", ateco: "47", sedi: 12232, addetti: 35726, quota: 0.153, italia: 0.101, nazionale: 0.019, testo: "Pesa più che in ogni altra delle dieci province. Negozi e piccole catene comprano social, schede su Google e campagne locali; nelle zone turistiche si aggiunge la comunicazione rivolta ai visitatori, anche in più lingue." },
+    ],
+  },
+};
