@@ -296,25 +296,24 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
  ],
  "creativita/milano": [
   {
-   "titolo": "La creatività a Milano",
+   "titolo": "Le agenzie creative a Milano",
    "paragrafi": [
-    "Milano è la prima città per ricerche di un'agenzia creativa, circa 170 al mese, con un picco in ottobre, quando si progettano le campagne di fine anno. Le agenzie creative milanesi lavorano con i grandi marchi più che altrove: è la sola città in cui questa clientela pesa quasi quanto quella delle piccole imprese.",
-    "Circa il 30% delle agenzie che dichiarano la nascita è attivo da prima del 2000, ma la maggior parte è nata dopo il 2010."
+    "A Milano la keyword «agenzia creativa milano» viene cercata su Google in media 170 volte al mese. Delle 133 agenzie milanesi della rilevazione, 63 si presentano come creative, cioè offrono ideazione di campagne e contenuti: circa il 45%.",
+    "È il servizio più legato ai grandi marchi di tutta la rilevazione: circa il 45% di queste agenzie lavora soprattutto con loro, e solo circa il 10% soprattutto con piccole e medie imprese."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "L'agenzia creativa milanese lavora per i grandi marchi: quasi metà delle agenzie dichiara questa clientela, e solo una su dieci lavora soprattutto con piccole imprese. È il profilo più sbilanciato tra tutti i servizi e tutte le città. L'ipotesi è che a Milano \"creativa\" indichi ancora un mestiere preciso, quello delle idee per le grandi campagne, svolto per committenti che hanno budget per pagarlo.",
-    "Il picco delle ricerche in ottobre è coerente: è il momento in cui le aziende preparano le campagne dell'anno successivo e cercano nuovi partner. Per una piccola impresa la lettura pratica è che molte agenzie creative milanesi hanno metodi e costi pensati per committenti molto più grandi, e conviene chiarire subito budget e aspettative."
+    "A Milano «creativa» è quasi un sinonimo di agenzia per grandi clienti. Nessun altro servizio, in nessuna città, ha una quota di grandi marchi così alta.",
+    "Lavorando per grandi aziende, che di solito hanno già un centro media e un ufficio marketing interno, è probabile che alle agenzie creative milanesi venga chiesta soprattutto l'idea: il concetto della campagna, i testi, la direzione artistica. È un'ipotesi coerente con il mercato milanese, dove i servizi sono più divisi tra fornitori specializzati.",
+    "Il costo per clic, 2,96 euro stimati, è contenuto: come per la comunicazione, i grandi clienti scelgono l'agenzia con gare e consulenti, non da Google."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Milano ha la quota più alta d'Italia di agenzie che offrono servizi creativi, quasi una su due, e la clientela più sbilanciata verso i grandi marchi. Il rapporto tra ricerche e agenzie è secondo, dietro Roma, e l'unico caso in cui Roma supera Milano tra i servizi legati all'immagine.",
-    "Nella città la creatività è un servizio di fascia media per domanda, ottavo su dodici. Il confronto con la pubblicità è istruttivo: la pubblicità ha quattro volte le ricerche per agenzia. Le aziende milanesi cercano chi realizza le campagne più di chi le inventa, anche se spesso è la stessa agenzia.",
-    "Per la finanza la creatività deve rendere comprensibili concetti astratti, per il software visibili tecnologie invisibili, per il design sorprendere un pubblico esigente. In tutti e tre i casi il lavoro creativo è richiesto da aziende con budget importanti, coerentemente con la clientela delle agenzie milanesi."
+    "Dopo Milano, le città con più agenzie creative orientate ai grandi marchi sono Torino (circa il 30%) e Roma (circa il 20%). A Napoli e Bari quasi nessuna."
    ]
   },
   {
@@ -323,15 +322,15 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "voci": [
     [
      "Finanza e assicurazioni",
-     "Parlare di soldi senza annoiare e senza promettere troppo: è la sfida creativa del settore. Le idee migliori trasformano concetti astratti, come la protezione o il risparmio, in storie quotidiane, e devono passare il vaglio degli uffici legali senza perdere forza."
+     "Le campagne del settore devono rendere comprensibili prodotti complicati e costruire fiducia. All'agenzia creativa si chiede soprattutto un tono riconoscibile e storie che parlino di persone, non di tassi e condizioni."
     ],
     [
      "Software e servizi digitali",
-     "La creatività per la tecnologia rende visibile ciò che non si vede: un algoritmo, una piattaforma, un servizio cloud. Si lavora con illustrazioni, animazioni, metafore visive, e con campagne pensate per eventi di settore e per i social professionali."
+     "La creatività lavora su prodotti difficili da mostrare: metafore visive, video brevi che spiegano cosa cambia per il cliente, campagne di lancio che si facciano notare in mercati molto rumorosi."
     ],
     [
-     "Design e servizi professionali",
-     "Un pubblico esigente, abituato al bello. La creatività per questo settore punta su progetti speciali: installazioni per la Design Week, pubblicazioni, collaborazioni con artisti, più che su campagne pubblicitarie tradizionali."
+     "Design, fotografia e altri servizi professionali",
+     "Qui la creatività è spesso scambio tra pari: gli studi sono a loro volta creativi, e un'agenzia viene coinvolta soprattutto per progetti speciali, come eventi, libri o campagne per anniversari."
     ]
    ]
   }
@@ -795,24 +794,24 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
  ],
  "creativita/torino": [
   {
-   "titolo": "Quanto si cerca un'agenzia creativa a Torino",
+   "titolo": "Le agenzie creative a Torino",
    "paragrafi": [
-    "Con circa 90 ricerche al mese Torino è terza in Italia per questo servizio, dietro Milano e Roma e molto sopra Bologna, Padova e Firenze, ferme intorno a 30. Il picco arriva a febbraio, quando si preparano le campagne di primavera; il minimo, come quasi ovunque, ad agosto. In proporzione alle agenzie della rilevazione si tratta di circa due ricerche al mese ciascuna."
+    "A Torino la keyword «agenzia creativa torino» viene cercata su Google in media 90 volte al mese. Delle 114 agenzie torinesi della rilevazione, 47 si presentano come creative: circa il 40%.",
+    "Circa il 30% lavora soprattutto con grandi marchi, la seconda quota dopo Milano; circa il 25% soprattutto con piccole e medie imprese."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "Torino è terza per ricerche di un'agenzia creativa e ha una clientela più spostata verso i grandi marchi rispetto ad altri servizi della città: quasi un terzo delle agenzie lavora soprattutto con loro. È probabile che una parte di questa domanda venga dai grandi gruppi presenti sul territorio, nell'auto, nell'alimentare e nella finanza, che comprano idee creative anche da studi locali.",
-    "Le agenzie creative abbinano quasi sempre grafica e social: la creatività torinese sembra più legata alla produzione visiva che alla grande campagna pubblicitaria. Il picco di febbraio coincide con la preparazione delle campagne di primavera."
+    "Torino ha un mercato creativo più orientato ai grandi clienti di quanto la sua dimensione farebbe pensare. Il costo per clic, invece, è basso: 1,50 euro stimati.",
+    "Avendo in città grandi gruppi industriali, fondazioni culturali ed eventi di richiamo nazionale, è probabile che una parte delle agenzie creative torinesi lavori per committenti di grandi dimensioni, anche nel settore della cultura. È un'ipotesi coerente con la quota di grandi clienti.",
+    "Circa l'85% di queste agenzie fa anche grafica e circa l'85% gestisce i social."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Torino è terza tra le città per domanda di creatività per agenzia, con circa due ricerche al mese, e la proporzione di agenzie che hanno in listino servizi creativi è nella media. Le agenzie creative lavorano meno con piccole imprese rispetto ad altre città, e circa un terzo soprattutto con grandi marchi.",
-    "Il confronto con il branding è interessante: le agenzie creative sono meno della metà di quelle di branding, ma ricevono più ricerche per agenzia. La creatività a Torino è un servizio più raro e più richiesto, rispetto alla grafica.",
-    "L'automotive, con le sue fiere internazionali, è il settore più adatto alla creatività torinese. L'aerospazio ne fa un uso tecnico, per stand e presentazioni di gara. L'edilizia ne beneficia con idee semplici e ripetibili sui mezzi locali. Per i fornitori industriali, un'idea creativa ben fatta in fiera può valere più di molte inserzioni."
+    "Rispetto a Milano, Torino ha meno grandi clienti (circa il 30% contro circa il 45%) e più PMI (circa il 25% contro circa il 10%). Rispetto a Roma ha più grandi clienti."
    ]
   },
   {
@@ -821,15 +820,15 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "voci": [
     [
      "Automotive",
-     "La creatività nel mondo dell'auto ha una tradizione lunga proprio a Torino: lanci di modelli, saloni, cataloghi. Oggi il lavoro riguarda sempre più spesso la componentistica, cioè aziende che non vendono al pubblico. Qui l'idea creativa deve rendere interessante un pezzo meccanico: un'illustrazione tecnica ben fatta, una campagna per una fiera internazionale, un video che mostra un componente in movimento."
+     "Ai fornitori della filiera la creatività serve soprattutto per le fiere e per i lanci: idee per lo stand, video che rendano interessante un componente, campagne per presentarsi in settori nuovi."
     ],
     [
-     "Aerospazio e ferroviario",
-     "Il racconto è fatto di precisione e affidabilità. La creatività lavora sui materiali istituzionali, sulle presentazioni per le gare, sugli stand per le fiere di settore, dove pochi metri quadrati devono comunicare competenza a un pubblico di ingegneri."
+     "Prodotti in metallo",
+     "Per un'impresa di subfornitura un'idea creativa può fare la differenza in fiera o su LinkedIn, dove tutti mostrano macchine e pezzi allo stesso modo."
     ],
     [
-     "Imprese edili specializzate",
-     "Per un'impresa che ristruttura case la creatività è soprattutto riconoscibilità: un marchio che si ricorda sul furgone e sul cartello di cantiere, un tono di voce chiaro nelle pubblicità locali, un'idea semplice ripetuta su tutti i mezzi."
+     "Software e servizi informatici",
+     "Campagne e contenuti che spieghino prodotti tecnici con un linguaggio semplice, e idee per farsi notare agli eventi dell'innovazione."
     ]
    ]
   }
@@ -1291,24 +1290,24 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
  ],
  "creativita/bologna": [
   {
-   "titolo": "La creatività a Bologna",
+   "titolo": "Le agenzie creative a Bologna",
    "paragrafi": [
-    "A Bologna un'agenzia creativa si cerca circa 30 volte al mese, quanto a Padova e Firenze, con il picco in ottobre. In proporzione alle agenzie della rilevazione la domanda è di circa una ricerca al mese ciascuna. Poco più di un'agenzia su tre offre servizi creativi in senso stretto."
+    "A Bologna la keyword «agenzia creativa bologna» viene cercata su Google circa 30 volte al mese. Delle 85 agenzie bolognesi della rilevazione, 29 si presentano come creative: circa il 35%.",
+    "Le agenzie con clienti indicati sono diciassette: circa il 40% lavora soprattutto con piccole e medie imprese."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "Solo un'agenzia su tre offre servizi creativi a Bologna, ma quasi tutte quelle che lo fanno si occupano anche di grafica e siti. La creatività bolognese sembra quindi legata alla produzione concreta, più che alla grande campagna. Le ricerche sono poche, alla pari con Padova e Firenze.",
-    "Un'ipotesi sul perché: in un'economia industriale e B2B la creatività serve soprattutto a presentare prodotti tecnici in modo chiaro e memorabile, con cataloghi, video e stand, e le aziende la chiedono insieme ai materiali che devono produrre, non come servizio separato."
+    "A Bologna le agenzie creative fanno quasi tutte anche grafica e siti (circa il 95% ciascuno). La creatività qui non è un mestiere separato dall'esecuzione.",
+    "Essendo un mercato di agenzie integrate e anziane, è probabile che a Bologna l'idea creativa venga venduta insieme alla sua realizzazione, dal concetto ai materiali finiti. È un'ipotesi coerente con l'offerta.",
+    "Il costo per clic è basso, 1,25 euro stimati."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Bologna ha una delle quote più basse d'Italia di agenzie che offrono servizi creativi, circa una su tre, e una domanda per agenzia nella media tra le città misurabili. Le agenzie creative lavorano per quattro su dieci con piccole imprese.",
-    "Nella città la creatività è un servizio poco diffuso, decimo su dodici per quota. Il confronto con il branding è netto: le agenzie di branding sono il doppio. A Bologna la produzione grafica prevale sull'ideazione di campagne.",
-    "Per i macchinari la creatività può rendere memorabile una fiera o un video di prodotto, per l'elettronica semplificare concetti tecnici, per la farmaceutica trovare un tono credibile. Un'impresa industriale bolognese che vuole distinguersi con un'idea forte trova poche agenzie specializzate in città, e spesso deve cercare anche fuori."
+    "Rispetto a Torino, Bologna ha molti meno grandi clienti tra le agenzie creative (circa il 10% contro circa il 30%), su numeri piccoli."
    ]
   },
   {
@@ -1317,15 +1316,15 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "voci": [
     [
      "Macchinari e packaging",
-     "Raccontare una macchina in modo creativo è possibile: un video che segue un prodotto dalla materia prima alla confezione, uno stand che riproduce una linea di produzione, una campagna che parla di efficienza con ironia. Il pubblico è tecnico ma resta un pubblico di persone."
+     "Per le imprese del packaging la creatività ha un ruolo particolare: devono saper parlare di confezioni ai propri clienti, e un'idea forte per lo stand o per un video può mostrare cosa una macchina permette di fare."
     ],
     [
-     "Elettronica e apparecchiature elettriche",
-     "La creatività qui semplifica: illustrazioni che spiegano come funziona un componente, infografiche, animazioni per le fiere. L'obiettivo è far capire in pochi secondi un vantaggio che a parole richiederebbe una pagina."
+     "Software e servizi informatici",
+     "Campagne e contenuti che diano personalità a imprese tecniche, spesso poco conosciute fuori dal settore."
     ],
     [
-     "Chimica e farmaceutica",
-     "Campagne di sensibilizzazione, materiali per congressi medici, comunicazione sulla sostenibilità dei processi. La creatività deve trovare un tono credibile in un settore in cui ogni affermazione va dimostrata."
+     "Logistica",
+     "La creatività può cambiare l'immagine di un settore percepito come grigio: campagne di reclutamento originali, decorazione della flotta, racconti delle persone che lavorano nei magazzini."
     ]
    ]
   }
@@ -1787,25 +1786,23 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
  ],
  "creativita/padova": [
   {
-   "titolo": "La creatività a Padova",
+   "titolo": "Le agenzie creative a Padova",
    "paragrafi": [
-    "Le ricerche di un'agenzia creativa a Padova sono una trentina al mese, alla pari con Bologna e Firenze. Settembre è il mese più cercato: si riprende dopo l'estate preparando campagne e fiere autunnali.",
-    "Tra le quattro città con abbastanza dati, Padova ha le agenzie creative con più esperienza: età mediana di circa ventun anni. Una piccola parte è nata negli ultimi cinque anni, segno di un ricambio che altrove non si vede."
+    "A Padova la keyword «agenzia creativa padova» viene cercata su Google circa 30 volte al mese, con il picco a settembre. Delle 84 agenzie padovane della rilevazione, 39 si presentano come creative: circa il 45%, una delle quote più alte.",
+    "Circa il 40% lavora soprattutto con piccole e medie imprese, circa il 10% soprattutto con grandi marchi."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "Tra le quattro città con dati sufficienti, Padova ha le agenzie creative più esperte, e qualcuna è nata negli ultimi cinque anni. Il picco delle ricerche in settembre è un'eccezione: la creatività viene cercata al rientro dalle ferie, quando si preparano campagne autunnali e fiere.",
-    "Quasi tutte le agenzie creative gestiscono anche social e grafica. In un territorio di imprese manifatturiere la creatività sembra servire soprattutto a rendere comprensibili e memorabili prodotti tecnici, con materiali concreti più che con grandi campagne."
+    "Con lo stesso volume di Bologna e Firenze, a Padova la ricerca costa più del doppio: 3,16 euro per clic stimati, contro 1,25 e 1,28.",
+    "Pagando di più per una ricerca rara, è probabile che alcune agenzie padovane puntino sulla parola «creativa» per distinguersi in un mercato di agenzie molto simili tra loro, quasi tutte con social e grafica (circa il 90% ciascuno). È un'ipotesi coerente con l'offerta."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Padova è seconda in Italia per proporzione di agenzie che hanno in listino servizi creativi, quasi una su due, ma la domanda per agenzia è tra le più basse delle città misurabili. Il picco di settembre la distingue da tutte le altre città.",
-    "Il confronto con Bologna, che ha le stesse ricerche, mostra che a Padova la creatività è più offerta: le agenzie creative sono una quota più alta, quasi una su due contro una su tre. Padova ha un mercato creativo più sviluppato di quanto la domanda online farebbe pensare.",
-    "Per la meccanica la creatività rende memorabile un fornitore in fiera, per la plastica racconta temi ambientali con onestà, per l'ingrosso supporta promozioni e cataloghi. La plastica è il campo in cui la creatività ha la responsabilità maggiore, perché un messaggio ambientale esagerato può danneggiare la reputazione."
+    "Padova ha, con Milano e Bari, la quota più alta di agenzie che si presentano come creative, circa il 45%. Rispetto a Verona ha più agenzie orientate alle PMI."
    ]
   },
   {
@@ -1814,15 +1811,15 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "voci": [
     [
      "Prodotti in metallo",
-     "La creatività rende memorabile un'azienda in un mercato di fornitori che si assomigliano. Un'immagine forte per la fiera, un catalogo fotografato come una rivista, un video che mostra la precisione di una lavorazione con il ritmo di uno spot."
+     "Un'idea creativa aiuta a uscire dall'anonimato: video di lavorazione girati bene, campagne su LinkedIn con un tono diverso, stand che si ricordano."
     ],
     [
      "Gomma e plastica",
-     "Il settore deve confrontarsi con l'opinione pubblica sulla plastica. La creatività aiuta a raccontare riciclo, riuso, materiali alternativi con campagne oneste e comprensibili, evitando promesse ambientali che non si possono dimostrare."
+     "La creatività serve a raccontare i materiali in modo comprensibile e a trattare con intelligenza il tema ambientale, senza slogan generici."
     ],
     [
      "Commercio all'ingrosso",
-     "Promozioni stagionali, cataloghi, materiali per i punti vendita dei clienti. La creatività qui è al servizio della vendita: messaggi chiari, prezzi in evidenza, grafica che funzioni anche su un volantino stampato in grande tiratura."
+     "Campagne e promozioni per la rete di vendita, idee per gli eventi con i clienti, materiali che aiutino i rivenditori a vendere."
     ]
    ]
   }
@@ -2283,24 +2280,23 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
  ],
  "creativita/verona": [
   {
-   "titolo": "La creatività a Verona",
+   "titolo": "Le agenzie creative a Verona",
    "paragrafi": [
-    "Una decina di ricerche al mese, come a Bari: a Verona un'agenzia creativa si cerca poco. Il servizio è offerto da circa quattro agenzie su dieci tra quelle censite, spesso insieme a comunicazione e branding."
+    "A Verona la keyword «agenzia creativa verona» viene cercata su Google circa 10 volte al mese. Delle 86 agenzie veronesi della rilevazione, 34 si presentano come creative: circa il 40%.",
+    "Le agenzie con clienti indicati sono diciannove: circa il 20% lavora soprattutto con PMI e circa il 10% con grandi marchi, la maggior parte con clienti di ogni dimensione."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "Le ricerche di un'agenzia creativa a Verona sono minime, e il servizio è offerto da quattro agenzie su dieci, quasi sempre insieme a grafica e web marketing. Solo un'agenzia su dieci lavora soprattutto per grandi marchi.",
-    "Una lettura possibile è che a Verona la creatività sia richiesta soprattutto per le fiere e per l'alimentare, ma venga chiamata in altro modo: progettazione di stand, packaging, campagne di prodotto. Chi la cerca come \"agenzia creativa\" è raro, anche se il lavoro esiste."
+    "A Verona le agenzie creative lavorano soprattutto per clienti medi: è la città con la quota più alta di clientela mista per questo servizio, circa il 70%.",
+    "Avendo molte imprese alimentari e del vino che comunicano al consumatore, è probabile che la creatività veronese lavori molto su etichette, confezioni e campagne di prodotto per aziende medie. È un'ipotesi coerente con la clientela e con l'offerta, legata alla grafica (circa il 90%) e al web marketing (circa l'80%)."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Verona è tra le ultime città per domanda di creatività per agenzia, e le agenzie creative lavorano raramente con piccole imprese, una su cinque. Tra i servizi della città la creatività è tra i meno cercati.",
-    "Rispetto a Bari, che ha le stesse ricerche, Verona ha meno agenzie creative orientate alle piccole imprese. La creatività veronese sembra servire soprattutto imprese medie e grandi, nell'alimentare e nelle fiere.",
-    "Per l'alimentare la creatività è il terreno più fertile, con campagne di prodotto e personaggi. Per la logistica può distinguere un operatore in un mercato percepito come uniforme, per il marmo lavora con il linguaggio dell'architettura. L'alimentare è il settore in cui un'idea creativa forte ha più probabilità di diventare un vantaggio commerciale duraturo."
+    "Dopo Milano, Verona è la città con meno agenzie creative che lavorano soprattutto con PMI, circa il 20%, contro circa il 65% di Bari."
    ]
   },
   {
@@ -2309,15 +2305,15 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "voci": [
     [
      "Logistica",
-     "Il settore è percepito come grigio e tutto uguale. Un'idea creativa può distinguere un operatore: un racconto dei viaggi delle merci, una campagna di reclutamento che mostri il lavoro con orgoglio, uno stand che non sembri un magazzino."
+     "Campagne di reclutamento e di immagine per un settore che fatica a farsi notare, con idee che raccontino persone e territorio."
     ],
     [
-     "Industria alimentare",
-     "È il terreno più fertile per la creatività: campagne di prodotto, personaggi, video, esperienze di degustazione. Il cibo permette di parlare di piacere, di territorio, di stagioni, con un pubblico ampio."
+     "Industria alimentare e delle bevande",
+     "È il settore in cui la creatività conta di più: idee per le confezioni, nomi dei prodotti, campagne stagionali, racconti per il vino che si distinguano tra migliaia di etichette."
     ],
     [
-     "Marmo e pietra",
-     "La creatività lavora con il linguaggio dell'architettura e dell'arte: installazioni per le fiere, collaborazioni con designer, fotografie che trasformano una lastra in un'opera."
+     "Macchinari",
+     "Idee per gli stand, video che mostrino le macchine al lavoro in modo interessante, campagne per le fiere internazionali."
     ]
    ]
   }
@@ -2779,24 +2775,24 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
  ],
  "creativita/roma": [
   {
-   "titolo": "La creatività a Roma",
+   "titolo": "Le agenzie creative a Roma",
    "paragrafi": [
-    "A Roma un'agenzia creativa si cerca circa 140 volte al mese, seconda città dopo Milano; il picco è ad aprile. Le agenzie che la offrono hanno un'età mediana intorno ai vent'anni, seconda tra le dieci città, ma solo circa il 15% di quelle che indicano l'anno di nascita esisteva prima del 2000: un mercato maturo, ma senza il peso delle agenzie storiche che si trova a Milano."
+    "A Roma la keyword «agenzia creativa roma» viene cercata su Google in media 140 volte al mese. Delle 117 agenzie romane della rilevazione, 48 si presentano come creative: circa il 40%.",
+    "Circa il 50% lavora soprattutto con piccole e medie imprese, circa il 20% soprattutto con grandi marchi. Circa il 55% è nato tra il 2000 e il 2010."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "Le agenzie creative romane hanno una clientela più varia di quelle milanesi: metà lavora con piccole e medie imprese, poco più di una su cinque con grandi marchi. Le ricerche sono seconde solo a Milano. L'ipotesi è che a Roma la creatività sia meno concentrata nelle grandi campagne e più distribuita tra imprese di ogni dimensione.",
-    "Il picco di aprile è coerente con la preparazione delle campagne estive, importanti in una città turistica. Il legame con l'audiovisivo è un tratto distintivo: molte idee creative romane nascono vicino al mondo del cinema e della televisione, con un linguaggio narrativo più che grafico."
+    "Roma è la seconda città per ricerche di agenzie creative dopo Milano, con un costo per clic basso, 2,49 euro stimati.",
+    "Avendo in città il cinema, la televisione e molte istituzioni culturali, è probabile che a Roma la creatività sia legata anche all'audiovisivo e agli eventi, oltre che alla pubblicità. È un'ipotesi coerente con la quota di grandi clienti, più alta che in quasi tutte le altre città.",
+    "Circa il 90% delle agenzie creative romane gestisce anche i social e circa il 90% fa grafica."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Roma è prima in Italia per domanda di creatività per agenzia, sopra anche Milano, ed è terza per quota di agenzie creative che hanno come clienti principali le PMI. La creatività romana ha un pubblico più ampio di quella milanese.",
-    "Rispetto a Milano, dove quasi metà delle agenzie creative lavora per grandi marchi, Roma ha una clientela più equilibrata, con metà di piccole imprese. La creatività è meno elitaria e più distribuita.",
-    "Per il cinema la creatività lavora su manifesti e trailer, per le telecomunicazioni su personaggi e campagne riconoscibili, per gli studi professionali su identità discrete. Il cinema è il settore che dà alla creatività romana il suo carattere, con un linguaggio narrativo che si ritrova anche nelle campagne per altri settori."
+    "Rispetto a Milano, Roma ha molte più agenzie creative orientate alle PMI (circa il 50% contro circa il 10%) e meno grandi clienti (circa il 20% contro circa il 45%)."
    ]
   },
   {
@@ -2804,16 +2800,16 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "paragrafi": [],
    "voci": [
     [
-     "Cinema e audiovisivo",
-     "A Roma creatività e cinema si incrociano da sempre. Il lavoro riguarda manifesti, trailer, campagne di lancio, materiali per i festival. Il ritmo è quello delle uscite in sala e sulle piattaforme: settimane di preparazione e pochi giorni in cui la campagna deve farsi notare."
+     "Software e servizi informatici",
+     "Idee e contenuti per rendere visibili imprese che lavorano dietro le quinte, per la pubblica amministrazione e i grandi gruppi."
     ],
     [
-     "Telecomunicazioni",
-     "Qui la creatività deve distinguere offerte che si assomigliano: stesse velocità, prezzi simili. L'idea creativa costruisce personaggi, toni e campagne riconoscibili, che durano anni e si declinano su tutti i mezzi, dalla televisione al punto vendita."
+     "Servizi di supporto alle imprese",
+     "Per gli organizzatori di eventi la creatività è il cuore del lavoro: concept dell'evento, allestimenti, momenti che i partecipanti ricordino e condividano."
     ],
     [
      "Studi legali e commercialisti",
-     "La creatività per uno studio professionale è discreta: un'identità visiva sobria, un sito chiaro, materiali per eventi e convegni. L'obiettivo è trasmettere serietà e competenza, senza effetti che contrastino con la natura del lavoro."
+     "La creatività si usa con misura: contenuti divulgativi chiari, eventi per i clienti, materiali che spieghino in modo semplice temi complessi."
     ]
    ]
   }
@@ -3272,24 +3268,23 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
  ],
  "creativita/firenze": [
   {
-   "titolo": "La creatività a Firenze",
+   "titolo": "Le agenzie creative a Firenze",
    "paragrafi": [
-    "Circa 30 ricerche al mese, come a Bologna e Padova: la domanda di un'agenzia creativa a Firenze è contenuta, con il massimo in ottobre. Il servizio è offerto da poco più di un'agenzia su tre tra quelle censite."
+    "A Firenze la keyword «agenzia creativa firenze» viene cercata su Google circa 30 volte al mese. Delle 86 agenzie fiorentine della rilevazione, 31 si presentano come creative: circa il 35%.",
+    "Le agenzie con clienti indicati sono diciannove: circa il 35% lavora soprattutto con PMI, circa il 15% con grandi marchi."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "Una clientela mista, con una quota non trascurabile di grandi marchi, e un'offerta ridotta: è probabile che la creatività a Firenze sia concentrata in pochi studi legati alla moda e al lusso, che lavorano più per committenti internazionali che per le imprese locali.",
-    "Gli abbinamenti con grafica e siti indicano agenzie che producono materiali concreti. Il picco di ottobre coincide con quello degli altri servizi di immagine in città, a conferma di un calendario dettato dalla fine della stagione turistica e dalla preparazione delle collezioni."
+    "Con soli diciannove casi, il dato va preso con prudenza, ma le agenzie creative fiorentine hanno qualche grande cliente in più di quelle bolognesi: circa il 15% contro circa il 10%. Gli annunci costano poco, 1,28 euro a clic.",
+    "La moda e il turismo di alto livello offrono probabilmente alle agenzie creative fiorentine qualche committente importante, soprattutto per servizi fotografici e progetti d'immagine. È un'ipotesi, coerente con quel poco di grandi clienti che emerge."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Firenze è quarta tra le città misurabili per domanda di creatività per agenzia, e la quota di agenzie creative è sotto la media. Meno di quattro agenzie su dieci hanno clienti soprattutto tra le PMI.",
-    "Rispetto a Bologna e Padova, che hanno le stesse ricerche, Firenze ha una clientela creativa più orientata ai grandi marchi. La moda porta in città committenti che chiedono idee di livello internazionale.",
-    "Per la pelletteria la creatività lavora su campagne e presentazioni ai saloni, per gli alberghi su un concetto di ospitalità, per gli studi tecnici su mostre e concorsi. La pelletteria con un marchio proprio è il settore in cui la creatività fiorentina può fare la differenza, evitando i luoghi comuni sull'artigianato."
+    "Firenze è vicina a Bologna per quota di agenzie creative (circa il 35%) e per clientela, con un po' più di grandi marchi."
    ]
   },
   {
@@ -3298,15 +3293,15 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "voci": [
     [
      "Pelletteria",
-     "Le aziende del distretto che lanciano un marchio proprio hanno bisogno di un'idea forte per farsi notare accanto ai grandi nomi della moda. La creatività lavora su campagne di stagione, servizi fotografici, presentazioni per i saloni internazionali, raccontando l'artigianalità senza i soliti luoghi comuni."
+     "Per i marchi propri la creatività lavora su immagine e racconto: campagne fotografiche, idee per le vetrine, contenuti che mostrino il lavoro artigianale senza retorica."
     ],
     [
-     "Alberghi e strutture ricettive",
-     "La creatività dà un carattere alla struttura: un concetto per l'ospitalità, un tono di voce riconoscibile, campagne per i periodi di bassa stagione. In una città con migliaia di camere, avere un'identità chiara aiuta a non competere solo sul prezzo."
+     "Alberghi",
+     "Idee per raccontare l'albergo e la città in modo diverso dalle solite immagini, contenuti per i social, iniziative con artisti ed eventi locali."
     ],
     [
      "Studi di architettura e ingegneria",
-     "Presentazioni per i concorsi, mostre, pubblicazioni, allestimenti. La creatività qui è al servizio del progetto, e ne valorizza l'idea con impaginazioni, modelli e video."
+     "Progetti speciali come mostre, libri, installazioni, in cui la creatività aiuta a presentare il lavoro dello studio a un pubblico più ampio."
     ]
    ]
   }
@@ -3766,24 +3761,23 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
  ],
  "creativita/napoli": [
   {
-   "titolo": "La creatività a Napoli",
+   "titolo": "Le agenzie creative a Napoli",
    "paragrafi": [
-    "A Napoli le agenzie che propongono servizi creativi sono poco più di una su tre, e la loro ricerca online è sotto la soglia di misura. Quelle che indicano una data di fondazione sono nate in maggioranza tra il 2000 e il 2010."
+    "A Napoli la keyword «agenzia creativa napoli» non ha un volume di ricerca misurabile su Google. Delle 95 agenzie napoletane della rilevazione, 33 si presentano come creative: circa il 35%.",
+    "Circa il 60% lavora soprattutto con piccole e medie imprese, circa il 5% con grandi marchi."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "Le agenzie creative napoletane lavorano soprattutto con piccole e medie imprese, sei su dieci, e tutte offrono anche grafica. Le ricerche non sono misurabili. La creatività a Napoli sembra quindi legata alla produzione grafica e ai bisogni delle imprese piccole, più che alle grandi campagne.",
-    "Napoli ha però una forte tradizione creativa, dal teatro alla musica alla comicità, che si riflette nel linguaggio della comunicazione locale. È plausibile che le idee più efficaci per le imprese del territorio nascano proprio da questo patrimonio, usato con misura."
+    "A Napoli tutte le agenzie creative fanno anche grafica, e circa il 95% realizza siti. «Creativa» qui indica un modo di lavorare più che un servizio separato.",
+    "Lavorando con piccole imprese, è probabile che le agenzie napoletane usino la creatività soprattutto per contenuti social, video brevi e campagne locali, con budget contenuti. È un'ipotesi coerente con la clientela e con l'offerta."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Napoli non raggiunge su Google una domanda misurabile per la creatività, ed è tra le ultime per presenza del servizio nell'offerta delle agenzie. È però seconda in Italia per quota di agenzie creative con una clientela di PMI.",
-    "Rispetto a Roma, che ha agenzie creative con clientela mista, Napoli ha un mercato creativo quasi solo di piccole imprese. La creatività è legata alla produzione grafica, e tutte le agenzie creative offrono anche grafica.",
-    "Per il commercio la creatività lavora su idee locali, per la sartoria evita i cliché, per la formazione parla a due pubblici. La formazione è il campo in cui la creatività napoletana ha le occasioni più regolari, perché ogni anno le campagne per le iscrizioni richiedono idee nuove."
+    "Rispetto a Roma, Napoli ha più agenzie creative orientate alle PMI (circa il 60% contro circa il 50%) e quasi nessuna con grandi clienti."
    ]
   },
   {
@@ -3792,15 +3786,15 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "voci": [
     [
      "Commercio al dettaglio",
-     "La creatività per i negozi lavora su idee semplici e locali: una campagna di quartiere, una vetrina che diventa evento, un messaggio ironico che sfrutta il linguaggio della città. Le idee migliori costano poco e si ricordano a lungo."
+     "Idee per vetrine, promozioni e contenuti social che facciano notare un negozio nel quartiere, spesso con un tono ironico e locale."
     ],
     [
      "Abbigliamento e sartoria",
-     "Il racconto della sartoria napoletana è già forte: la creatività deve evitare i cliché e trovare un punto di vista proprio. Servizi fotografici in luoghi inattesi, video che seguono un capo dal taglio alla consegna, collaborazioni con artisti."
+     "La creatività lavora sul racconto della sartoria napoletana: video di laboratorio, servizi fotografici in città, campagne che uniscano tradizione e stile contemporaneo."
     ],
     [
      "Scuole e formazione",
-     "Campagne per le iscrizioni che parlino davvero ai ragazzi, con il loro linguaggio e i loro canali, e materiali che rassicurino le famiglie. La creatività deve tenere insieme i due pubblici."
+     "Contenuti che parlino davvero ai ragazzi, con video e formati dei social, e materiali diversi per le famiglie."
     ]
    ]
   }
@@ -4259,24 +4253,23 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
  ],
  "creativita/bari": [
   {
-   "titolo": "La creatività a Bari",
+   "titolo": "Le agenzie creative a Bari",
    "paragrafi": [
-    "Bari compare appena nelle statistiche di ricerca per i servizi creativi, con una decina di richieste mensili. Eppure l'offerta non manca: più di quattro agenzie baresi su dieci propongono ideazione di campagne e concept, spesso accanto alla grafica."
+    "A Bari la keyword «agenzia creativa bari» viene cercata su Google circa 10 volte al mese. Delle 80 agenzie baresi della rilevazione, 35 si presentano come creative: circa il 45%, una delle quote più alte delle dieci città.",
+    "Circa il 65% lavora soprattutto con piccole e medie imprese, e nessuna soprattutto con grandi marchi."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "Le agenzie creative baresi lavorano per due terzi con piccole e medie imprese e nessuna soprattutto per grandi marchi. Le ricerche sono minime, e il servizio è offerto da più di quattro agenzie su dieci, sempre insieme a grafica e siti.",
-    "Un'ipotesi sul perché: in un mercato di imprese piccole, la creatività viene richiesta come parte di un lavoro concreto, come un'etichetta, una vetrina, una campagna social, e raramente come servizio a sé. Il turismo e la ristorazione offrono però occasioni crescenti per idee creative legate al territorio."
+    "A Bari circa il 45% delle agenzie si definisce creativa, ma la ricerca con questo nome è quasi nulla: chi ha bisogno di un'idea per una campagna scrive «agenzia comunicazione bari».",
+    "Lavorando quasi solo con piccole imprese, le agenzie baresi useranno la creatività soprattutto nei contenuti di tutti i giorni, post, video, volantini, più che in grandi campagne. È un'ipotesi: la clientela la suggerisce, così come un'offerta in cui grafica e siti sono presenti in circa il 90% dei casi."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Le agenzie creative di Bari hanno la clientela più piccola d'Italia: due su tre lavorano per PMI e nessuna soprattutto per grandi marchi. In proporzione sono anche molte, terze tra le dieci città, mentre chi le cerca su Google è raro.",
-    "Rispetto a Verona, che ha le stesse ricerche, Bari ha più agenzie creative e una clientela molto più piccola. La creatività barese è un servizio diffuso tra le agenzie, legato alla produzione grafica.",
-    "Per il mobile la creatività costruisce ambientazioni e racconti di stile di vita, per l'alimentare idee per mercati lontani, per la ristorazione eventi e campagne. Il mobile è l'ambito dove la creatività barese ha più occasioni di lavoro strutturato, con cataloghi e fiere che richiedono idee nuove ogni stagione."
+    "Bari ha la quota più alta di agenzie creative orientate alle PMI, circa il 65%, e nessuna con grandi clienti, come Napoli."
    ]
   },
   {
@@ -4285,15 +4278,15 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "voci": [
     [
      "Mobili e arredo",
-     "La creatività trasforma un divano in una storia: ambientazioni che parlano di stile di vita, campagne stagionali, allestimenti per le fiere che fanno vivere il prodotto. Nel settore conta molto la fotografia d'ambiente, pensata come una scenografia."
+     "Idee per presentare i prodotti in modo nuovo: ambientazioni fotografiche, video, campagne con i rivenditori, stand che si ricordino."
     ],
     [
-     "Industria alimentare",
-     "Idee che rendano riconoscibile un prodotto tipico in mercati lontani: un personaggio, un racconto della terra, un formato originale. La creatività deve parlare a chi non conosce la Puglia senza ridurla a cartolina."
+     "Industria alimentare e delle bevande",
+     "Nomi, confezioni e racconti per prodotti tipici che devono distinguersi in mercati affollati, in Italia e all'estero."
     ],
     [
-     "Ristorazione",
-     "Eventi, menu a tema, collaborazioni con artisti locali, campagne sui social con un'idea forte. Per un ristorante la creatività è ciò che fa parlare di sé."
+     "Software e servizi informatici",
+     "Contenuti e campagne che diano personalità a imprese tecniche giovani."
     ]
    ]
   }
@@ -4749,24 +4742,23 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
  ],
  "creativita/palermo": [
   {
-   "titolo": "La creatività a Palermo",
+   "titolo": "Le agenzie creative a Palermo",
    "paragrafi": [
-    "A Palermo le ricerche di un'agenzia creativa sono troppo poche per essere misurate, e anche i dati sull'esperienza delle agenzie non bastano per una stima affidabile. Il servizio è offerto da circa tre agenzie su dieci tra quelle analizzate, una delle quote più basse d'Italia."
+    "A Palermo la keyword «agenzia creativa palermo» non ha un volume di ricerca misurabile su Google. Delle 66 agenzie palermitane della rilevazione, 19 si presentano come creative: circa il 30%, la quota più bassa delle dieci città.",
+    "Le agenzie con clienti indicati sono sedici: circa il 45% lavora soprattutto con piccole e medie imprese."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "La quota più bassa d'Italia di agenzie creative e nessuna ricerca misurabile: a Palermo la creatività non è un servizio che le agenzie mettono in evidenza. Quelle che la offrono realizzano tutte anche siti, segno che le idee creative vengono vendute dentro progetti più ampi.",
-    "Una lettura possibile è che la creatività, a Palermo, sia molto presente nel mondo culturale, nel teatro, nel cinema e nelle arti visive, ma poco nelle agenzie che lavorano per le imprese. C'è quindi un potenziale non sfruttato: collaborazioni tra imprese e creativi del territorio potrebbero dare alla comunicazione locale un carattere più forte."
+    "A Palermo poche agenzie si definiscono creative, e quelle che lo fanno realizzano tutte anche siti. La creatività è un servizio dentro un'offerta digitale.",
+    "Avendo molte agenzie pubblicitarie tradizionali, è probabile che a Palermo l'ideazione delle campagne sia considerata parte del lavoro pubblicitario e non venga presentata come servizio a parte. È un'ipotesi coerente con l'offerta delle agenzie della città."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Nessuna ricerca misurabile e l'offerta creativa più ridotta d'Italia. Le poche agenzie creative lavorano per meno di metà con imprese piccole, un profilo diverso da quello delle altre città del sud.",
-    "Rispetto a Napoli, che ha più agenzie creative e una clientela più piccola, Palermo ha un'offerta creativa molto ridotta. È probabile che la creatività della città si esprima più nel mondo culturale che nelle agenzie.",
-    "Per la sanità privata la creatività rassicura senza banalizzare, per il trasporto marittimo racconta il viaggio, per il commercio gioca con la cultura della città. Il trasporto marittimo rappresenta il caso in cui la creatività palermitana ha le occasioni più forti, perché il racconto del viaggio verso la Sicilia e le sue isole ha un grande potenziale emotivo."
+    "Palermo ha meno agenzie creative di Bari (circa il 30% contro circa il 45%) e una clientela meno concentrata sulle PMI, su numeri piccoli."
    ]
   },
   {
@@ -4775,15 +4767,15 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "voci": [
     [
      "Studi medici e sanità privata",
-     "La creatività in sanità deve rassicurare senza banalizzare: campagne di prevenzione comprensibili, materiali informativi per i pazienti, un tono umano in un ambiente spesso freddo. Le regole sulla pubblicità sanitaria limitano promesse e confronti, e l'idea creativa deve nascere già dentro quei limiti."
-    ],
-    [
-     "Trasporto marittimo",
-     "Il viaggio in nave è un'esperienza, non solo uno spostamento. La creatività lavora su campagne stagionali che raccontino l'arrivo in Sicilia o la partenza per le isole minori, e su materiali a bordo e nei porti."
+     "Contenuti che spieghino in modo semplice prestazioni e prevenzione, con un tono rassicurante e lontano dalla pubblicità aggressiva."
     ],
     [
      "Commercio al dettaglio",
-     "Vetrine, eventi, campagne di quartiere che giocano con la cultura e la lingua della città. Un'idea semplice e riconoscibile vale più di un grande budget."
+     "Idee per vetrine, eventi e contenuti social, anche per i turisti, che raccontino il negozio e il quartiere."
+    ],
+    [
+     "Costruzione di edifici",
+     "Nomi e concept per i progetti immobiliari, idee per presentare gli appartamenti prima che siano costruiti, come rendering e visite virtuali."
     ]
    ]
   }
