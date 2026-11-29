@@ -21,7 +21,7 @@ export const branding: Testi = {
     testo: [
       "Secondo il rapporto Design Economy 2026 di Fondazione Symbola, Deloitte Private, POLI.design e ADI, in Italia il design genera circa 4 miliardi di euro di valore aggiunto e impiega oltre 76 mila addetti, il 21,5% di quelli europei: è il primo paese dell'Unione per numero di addetti. Il dato riguarda l'intero settore del design, di cui la comunicazione visiva e il branding sono una parte.",
       "L'attività è concentrata al Nord: la Lombardia ha il 28,7% degli occupati del settore e Milano, con oltre 7.300 imprese di design, produce il 19% del valore aggiunto nazionale.",
-      "Tra le circa 930 agenzie trovate da AgenziaGiusta.it su Google con le ricerche più comuni in dieci città (ottobre 2026), circa il 70% offre grafica e branding, quasi sempre insieme ad altro: circa l'85% realizza anche siti e circa l'80% gestisce i social media. Nei portfolio pubblicati, circa il 40% di queste agenzie ha come clienti soprattutto piccole imprese.",
+      "Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/) sulle circa 930 agenzie trovate su Google con le ricerche più comuni in dieci città (ottobre 2026), circa il 70% delle agenzie analizzate offre grafica e branding, quasi sempre insieme ad altro: circa l'85% realizza anche siti e circa l'80% gestisce i social media. Nei portfolio pubblicati, circa il 40% di queste agenzie ha come clienti soprattutto piccole imprese.",
     ],
     fonti: [
       { nome: "Fondazione Symbola, Deloitte Private, POLI.design e ADI, Design Economy 2026", url: "https://symbola.net/ricerca/design-economy-2026/" },

@@ -8,7 +8,7 @@ import { GraficoClienti, GraficoQuote } from "@/components/Grafici";
 import { Luoghi } from "@/components/Luoghi";
 import { PulsanteContatti } from "@/components/PulsanteContatti";
 import { StrisciaAgenzie } from "@/components/StrisciaAgenzie";
-import { Intro } from "@/components/Testo";
+import { ConLink, Intro } from "@/components/Testo";
 import {
   a,
   citta,
@@ -142,12 +142,12 @@ export default async function Pagina({ params }: PageProps<"/[slug]/[citta]">) {
               <h2 className="titolo-blocco">{s.titolo}</h2>
               {s.paragrafi.map((p) => (
                 <p className="paragrafo" key={p}>
-                  {p}
+                  <ConLink testo={p} />
                 </p>
               ))}
               {s.voci?.map(([nome, testo]) => (
                 <p className="paragrafo" key={nome}>
-                  <strong>{nome}.</strong> {testo}
+                  <strong>{nome}.</strong> <ConLink testo={testo} />
                 </p>
               ))}
             </div>

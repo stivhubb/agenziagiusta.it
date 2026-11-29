@@ -20,7 +20,7 @@ export const comunicazione: Testi = {
   mercato: {
     testo: [
       "Secondo le stime di UNA, l'associazione delle aziende della comunicazione, nel 2026 il mercato italiano della comunicazione vale 17,8 miliardi di euro, il 4,4% in più del 2025. Il 71% è pubblicità sui mezzi, circa 12,6 miliardi; il restante 29%, pari a 5,2 miliardi, comprende eventi, sponsorizzazioni, influencer marketing e branded content, che sono le voci in maggiore crescita.",
-      "Il nome \"agenzia di comunicazione\" è il più diffuso: tra le circa 930 agenzie trovate da AgenziaGiusta.it su Google con le ricerche più comuni in dieci città (rilevazione di ottobre 2026), circa il 70% indica la comunicazione tra i propri servizi. Quasi sempre è un'etichetta ampia: circa l'85% di queste agenzie offre anche grafica e branding e circa l'80% siti web e gestione dei social media.",
+      "Il nome \"agenzia di comunicazione\" è il più diffuso: secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/) sulle circa 930 agenzie trovate su Google con le ricerche più comuni in dieci città (rilevazione di ottobre 2026), circa il 70% delle agenzie analizzate indica la comunicazione tra i propri servizi. Quasi sempre è un'etichetta ampia: circa l'85% di queste agenzie offre anche grafica e branding e circa l'80% siti web e gestione dei social media.",
       "Tra le agenzie che rendono pubblici i propri clienti, circa il 45% si rivolge in prevalenza a PMI e circa il 40% ad aziende di ogni dimensione. Per una PMI significa che il nome dice poco: conviene guardare quali servizi l'agenzia segue davvero e per quali clienti.",
     ],
     fonti: [

@@ -20,7 +20,7 @@ export const webAgency: Testi = {
   mercato: {
     testo: [
       "Secondo Netcomm e l'Osservatorio eCommerce B2c del Politecnico di Milano, nel 2026 gli acquisti online degli italiani superano i 66,6 miliardi di euro (+6%) e valgono l'11,5% degli acquisti di prodotto al dettaglio. Le imprese italiane con un sito e-commerce sono 87.000, per oltre il 90% micro o piccole. La diffusione resta però limitata: secondo l'Istat, nel 2025 vende online il 14,7% delle imprese con almeno 10 addetti.",
-      "La realizzazione di siti è il servizio più diffuso tra le agenzie: tra le circa 930 agenzie trovate da AgenziaGiusta.it su Google con le ricerche più comuni in dieci città (ottobre 2026), circa l'85% realizza siti web o e-commerce, e circa il 90% di queste gestisce anche social media e web marketing.",
+      "La realizzazione di siti è il servizio più diffuso tra le agenzie: secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/) sulle circa 930 agenzie trovate su Google con le ricerche più comuni in dieci città (ottobre 2026), circa l'85% delle agenzie analizzate realizza siti web o e-commerce, e circa il 90% di queste gestisce anche social media e web marketing.",
       "È anche il servizio più orientato alle piccole imprese: dai clienti mostrati online, circa il 55% delle agenzie lavora in prevalenza con PMI e circa il 10% con grandi marchi.",
     ],
     fonti: [

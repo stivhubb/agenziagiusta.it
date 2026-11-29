@@ -8,25 +8,25 @@ Fonti: volumi di ricerca Google (media ottobre 2025 – settembre 2026); rilevaz
 
 ### La comunicazione a Milano
 
-A Milano la keyword «agenzia comunicazione milano» viene cercata su Google in media 720 volte al mese, meno di «agenzia comunicazione roma» e «agenzia comunicazione torino», entrambe a 880. Tra le 133 agenzie milanesi analizzate da AgenziaGiusta.it, 93 indicano la comunicazione tra i propri servizi: circa il 70%.
+A Milano la keyword «agenzia comunicazione milano» viene cercata su Google in media 720 volte al mese, meno di «agenzia comunicazione roma» e «agenzia comunicazione torino», entrambe a 880. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 93 delle 133 agenzie milanesi analizzate indicano la comunicazione tra i propri servizi: circa il 70%.
 
-È il mercato più anziano delle dieci città: circa il 45% delle agenzie di comunicazione che indicano l'anno di fondazione esisteva già prima del 2000, contro circa il 15% a Napoli.
+È il mercato più anziano delle dieci città: circa il 45% delle agenzie di comunicazione analizzate che indicano l'anno di fondazione esisteva già prima del 2000, contro circa il 15% a Napoli.
 
 ### La nostra lettura
 
 Il volume della keyword, da solo, dice poco sulla domanda milanese. Conta di più quanto pesa sul totale. Tra le 17 keyword di agenzie che seguiamo per ogni città, «agenzia comunicazione milano» raccoglie circa il 15% delle ricerche: 720 su circa 4.260 al mese. A Torino la stessa keyword pesa circa il 40%, a Bologna circa il 45%. A Milano le ricerche si dividono tra servizi più precisi: «agenzia pubblicitaria milano» e «web agency milano» valgono quanto la comunicazione, «agenzia marketing milano» 590, «agenzia seo milano» 390.
 
-Dividendosi le ricerche tra servizi specifici, è probabile che a Milano chi cerca un'agenzia sappia già di quale servizio ha bisogno: è un'ipotesi, coerente con un mercato di aziende abituate a comprare comunicazione. Per i grandi clienti la keyword misura poco in ogni caso. Circa il 30% di queste agenzie lavora soprattutto con grandi marchi, che di solito scelgono l'agenzia con una gara, spesso con l'aiuto di un consulente, più che partendo da Google.
+Dividendosi le ricerche tra servizi specifici, è probabile che a Milano chi cerca un'agenzia sappia già di quale servizio ha bisogno: è un'ipotesi, coerente con un mercato di aziende abituate a comprare comunicazione. Per i grandi clienti la keyword misura poco in ogni caso. Circa il 30% delle agenzie di comunicazione analizzate lavora soprattutto con grandi marchi, che di solito scelgono l'agenzia con una gara, spesso con l'aiuto di un consulente, più che partendo da Google.
 
 Il costo per clic stimato di «agenzia comunicazione milano» è di 2,92 euro, vicino a Roma (2,95) e sopra Torino (2,57) e Bologna (1,76). Il costo per clic lo fanno le agenzie che comprano annunci su quella ricerca: un valore alto indica che anche a Milano, accanto alle agenzie che lavorano su gara, molte cercano clienti online.
 
-Per un'azienda che cerca un'agenzia a Milano la conseguenza pratica è definire prima il perimetro del lavoro. Sotto l'etichetta «comunicazione» si trovano gruppi che seguono grandi clienti su tutti i mezzi e studi più piccoli che lavorano soprattutto su social e grafica: circa l'80% e circa il 75% di queste agenzie offrono anche questi due servizi.
+Per un'azienda che cerca un'agenzia a Milano la conseguenza pratica è definire prima il perimetro del lavoro. Sotto l'etichetta «comunicazione» si trovano gruppi che seguono grandi clienti su tutti i mezzi e studi più piccoli che lavorano soprattutto su social e grafica: circa l'80% e circa il 75% delle agenzie di comunicazione analizzate offrono anche questi due servizi.
 
 ### I confronti
 
 Milano ha la quota più bassa di agenzie di comunicazione che hanno come clienti principali le piccole e medie imprese, circa il 25%, contro circa il 60% di Napoli e circa il 65% di Bari. Ha invece la quota più alta di agenzie che lavorano soprattutto con grandi marchi, circa il 30%, davanti a Torino (circa 25%) e Roma (circa 15%).
 
-Sull'anzianità la distanza da Napoli è netta: lì circa la metà delle agenzie di comunicazione è nata tra il 2000 e il 2010. Essendosi formati in epoche diverse, i due mercati hanno probabilmente origini diverse, Milano attorno alla pubblicità tradizionale e Napoli con l'arrivo del web. È un'ipotesi, ma spiega perché a Napoli circa il 90% delle agenzie di comunicazione realizza anche siti.
+Sull'anzianità la distanza da Napoli è netta: lì circa la metà delle agenzie di comunicazione è nata tra il 2000 e il 2010. Essendosi formati in epoche diverse, i due mercati hanno probabilmente origini diverse, Milano attorno alla pubblicità tradizionale e Napoli con l'arrivo del web. È un'ipotesi, ma spiega perché a Napoli circa il 90% delle agenzie di comunicazione analizzate realizza anche siti.
 
 ### La comunicazione e le imprese milanesi
 
@@ -42,9 +42,9 @@ Sull'anzianità la distanza da Napoli è netta: lì circa la metà delle agenzie
 
 ### La pubblicità a Milano
 
-Per la keyword «agenzia pubblicitaria milano» Google indica in media 720 ricerche al mese, quanto «agenzia comunicazione milano»; «agenzia di pubblicità milano» ha lo stesso volume, probabilmente perché Google le raggruppa come un'unica ricerca. La pubblicità è nell'offerta di 60 agenzie milanesi su 133: circa il 45%.
+Per la keyword «agenzia pubblicitaria milano» Google indica in media 720 ricerche al mese, quanto «agenzia comunicazione milano»; «agenzia di pubblicità milano» ha lo stesso volume, probabilmente perché Google le raggruppa come un'unica ricerca. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), la pubblicità è nell'offerta di 60 delle 133 agenzie milanesi analizzate: circa il 45%.
 
-Circa il 25% di queste agenzie ha come clienti principali i grandi marchi, e altrettante soprattutto con piccole e medie imprese.
+Circa il 25% delle agenzie pubblicitarie analizzate ha come clienti principali i grandi marchi, e altrettante soprattutto con piccole e medie imprese.
 
 ### La nostra lettura
 
@@ -74,15 +74,15 @@ Milano ha il maggior numero, in proporzione, di agenzie pubblicitarie che lavora
 
 ### Il marketing a Milano
 
-Google stima per la keyword «agenzia marketing milano» una media di 590 ricerche al mese. Delle 133 agenzie milanesi che abbiamo esaminato, 50 si occupano di marketing: circa il 40%.
+Google stima per la keyword «agenzia marketing milano» una media di 590 ricerche al mese. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 50 delle 133 agenzie milanesi analizzate si occupano di marketing: circa il 40%.
 
 Sono agenzie giovani: circa il 50% di quelle che indicano l'anno di fondazione è nato tra il 2011 e il 2020. E sono quasi tutte digitali: circa il 95% realizza siti, circa il 90% fa web marketing.
 
 ### La nostra lettura
 
-A Milano il marketing è il servizio delle agenzie di nuova generazione. Mentre circa il 45% delle agenzie di comunicazione milanesi esisteva prima del 2000, tra quelle di marketing la quota scende a circa il 30%, e la metà ha meno di quindici anni.
+A Milano il marketing è il servizio delle agenzie di nuova generazione. Mentre circa il 45% delle agenzie di comunicazione milanesi analizzate esisteva prima del 2000, tra quelle di marketing la quota scende a circa il 30%, e la metà ha meno di quindici anni.
 
-Essendo nate in pieno digitale, è probabile che per queste agenzie «marketing» voglia dire soprattutto acquisizione di clienti online: campagne, siti, contenuti, automazioni. È un'ipotesi coerente con l'offerta e con la clientela: solo circa il 5% lavora in prevalenza per grandi aziende, contro circa il 30% delle agenzie di comunicazione.
+Essendo nate in pieno digitale, è probabile che per queste agenzie «marketing» voglia dire soprattutto acquisizione di clienti online: campagne, siti, contenuti, automazioni. È un'ipotesi coerente con l'offerta e con la clientela: solo circa il 5% lavora in prevalenza per grandi aziende, contro circa il 30% delle agenzie di comunicazione analizzate.
 
 Il costo per clic, 3,99 euro stimati, è più alto di quello della comunicazione (2,92): chi cerca un'agenzia di marketing di solito vuole risultati commerciali misurabili, e le agenzie sono disposte a pagare di più per intercettarlo.
 
@@ -106,7 +106,7 @@ Il costo per clic milanese è il terzo più alto delle dieci città, dopo Napoli
 
 ### I centri media a Milano
 
-Su Google la keyword «centro media milano» ha in media 50 ricerche al mese, poche in assoluto ma cinque volte quelle di Roma, Torino e Bologna, dove si ferma a una decina. Nella rilevazione di AgenziaGiusta.it, 23 agenzie milanesi su 133 dichiarano di pianificare e acquistare spazi pubblicitari: circa il 15%.
+Su Google la keyword «centro media milano» ha in media 50 ricerche al mese, poche in assoluto ma cinque volte quelle di Roma, Torino e Bologna, dove si ferma a una decina. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 23 delle 133 agenzie milanesi analizzate dichiarano di pianificare e acquistare spazi pubblicitari: circa il 15%.
 
 Milano è l'unica città con abbastanza agenzie media da dire qualcosa sui clienti: circa il 25% serve soprattutto marchi di grandi dimensioni, circa il 20% soprattutto con piccole e medie imprese.
 
@@ -136,9 +136,9 @@ Con circa il 15% di agenzie che pianificano media, Milano è vicina a Roma e Ver
 
 ### Le web agency a Milano
 
-La keyword «web agency milano» ha su Google in media 720 ricerche al mese, quante «agenzia comunicazione milano». Delle 133 agenzie milanesi della rilevazione, 106 realizzano siti: circa l'80%.
+La keyword «web agency milano» ha su Google in media 720 ricerche al mese, quante «agenzia comunicazione milano». Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 106 delle 133 agenzie milanesi analizzate realizzano siti: circa l'80%.
 
-Circa il 20% di queste agenzie lavora soprattutto con grandi marchi, un primato tra le dieci città, e circa il 45% ha aperto nel decennio 2011-2020.
+Circa il 20% delle web agency analizzate lavora soprattutto con grandi marchi, un primato tra le dieci città, e circa il 45% ha aperto nel decennio 2011-2020.
 
 ### La nostra lettura
 
@@ -150,7 +150,7 @@ Per un'azienda milanese conviene confrontare i preventivi su tutta la durata del
 
 ### I confronti
 
-Milano è l'unica città in cui circa il 20% delle web agency ha come clienti principali i grandi marchi; a Torino, Bologna e Roma sono circa il 10%, a Napoli, Bari e Palermo quasi nessuna.
+Milano è l'unica città in cui circa il 20% delle web agency analizzate ha come clienti principali i grandi marchi; a Torino, Bologna e Roma sono circa il 10%, a Napoli, Bari e Palermo quasi nessuna.
 
 Sull'età, le web agency milanesi sono più anziane di quelle torinesi (circa il 35% esisteva prima del 2000, contro circa il 10%), ma più giovani di quelle veronesi.
 
@@ -168,13 +168,13 @@ Sull'età, le web agency milanesi sono più anziane di quelle torinesi (circa il
 
 ### Il web marketing a Milano
 
-La keyword «agenzia web marketing milano» viene cercata su Google in media 110 volte al mese. Delle 133 agenzie milanesi della rilevazione, 97 offrono web marketing: circa il 75%.
+La keyword «agenzia web marketing milano» viene cercata su Google in media 110 volte al mese. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 97 delle 133 agenzie milanesi analizzate offrono web marketing: circa il 75%.
 
-Circa il 20% di queste agenzie lavora in prevalenza per grandi aziende, circa il 35% soprattutto con piccole e medie imprese.
+Circa il 20% delle agenzie di web marketing analizzate lavora in prevalenza per grandi aziende, circa il 35% soprattutto con piccole e medie imprese.
 
 ### La nostra lettura
 
-Il web marketing a Milano è offerto da circa il 75% delle agenzie, ma cercato con questo nome pochissimo: 110 ricerche al mese, contro 720 per «web agency milano». Chi vuole campagne online cerca più spesso un'agenzia di marketing o una web agency.
+Il web marketing a Milano è offerto da circa il 75% delle agenzie analizzate, ma cercato con questo nome pochissimo: 110 ricerche al mese, contro 720 per «web agency milano». Chi vuole campagne online cerca più spesso un'agenzia di marketing o una web agency.
 
 Il costo per clic, però, è altissimo: 7,06 euro stimati. Su una ricerca così rara, un prezzo così alto indica che le agenzie la considerano tra le più vicine a un contratto. È probabile che chi la usa sappia già cosa vuole, campagne misurabili con un budget, e che per questo valga molto. È solo un'ipotesi, compatibile con il prezzo.
 
@@ -198,9 +198,9 @@ Milano ha la percentuale più alta di agenzie di web marketing orientate ai gran
 
 ### Grafica e branding a Milano
 
-A Milano la keyword «agenzia grafica milano» ha su Google in media 260 ricerche al mese, «agenzia branding milano» 90. Delle 133 agenzie milanesi della rilevazione, 89 offrono grafica e branding: circa il 65%.
+A Milano la keyword «agenzia grafica milano» ha su Google in media 260 ricerche al mese, «agenzia branding milano» 90. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 89 delle 133 agenzie milanesi analizzate offrono grafica e branding: circa il 65%.
 
-Circa il 25% di queste agenzie serve soprattutto marchi di grandi dimensioni, il valore più alto tra le dieci città.
+Circa il 25% delle agenzie di grafica analizzate serve soprattutto marchi di grandi dimensioni, il valore più alto tra le dieci città.
 
 ### La nostra lettura
 
@@ -228,9 +228,9 @@ Rispetto a Torino, seconda città per grandi clienti (circa il 20%), Milano ha p
 
 ### Le agenzie creative a Milano
 
-A Milano la keyword «agenzia creativa milano» viene cercata su Google in media 170 volte al mese. Delle 133 agenzie milanesi della rilevazione, 63 si presentano come creative, cioè offrono ideazione di campagne e contenuti: circa il 45%.
+A Milano la keyword «agenzia creativa milano» viene cercata su Google in media 170 volte al mese. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 63 delle 133 agenzie milanesi analizzate si presentano come creative, cioè offrono ideazione di campagne e contenuti: circa il 45%.
 
-È il servizio più legato ai grandi marchi di tutta la rilevazione: circa il 45% di queste agenzie lavora soprattutto con loro, e solo circa il 10% soprattutto con piccole e medie imprese.
+È il servizio più legato ai grandi marchi di tutta la rilevazione: circa il 45% delle agenzie creative analizzate lavora soprattutto con loro, e solo circa il 10% soprattutto con piccole e medie imprese.
 
 ### La nostra lettura
 
@@ -258,13 +258,13 @@ Dopo Milano, le città con più agenzie creative orientate ai grandi marchi sono
 
 ### I social a Milano
 
-A Milano la keyword «agenzia social media milano» ha su Google in media 40 ricerche al mese, l'unico volume apprezzabile tra le dieci città. Delle 133 agenzie milanesi della rilevazione, 105 gestiscono i social per i clienti: circa l'80%.
+A Milano la keyword «agenzia social media milano» ha su Google in media 40 ricerche al mese, l'unico volume apprezzabile tra le dieci città. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 105 delle 133 agenzie milanesi analizzate gestiscono i social per i clienti: circa l'80%.
 
-Circa il 20% di queste agenzie ha come clienti principali i grandi marchi, circa il 30% soprattutto con piccole e medie imprese.
+Circa il 20% delle agenzie social analizzate ha come clienti principali i grandi marchi, circa il 30% soprattutto con piccole e medie imprese.
 
 ### La nostra lettura
 
-A Milano i social sono più spesso un servizio a sé che altrove: circa l'80% delle agenzie che li gestiscono fa anche siti, contro il 90-100% delle altre città. Qui esistono agenzie che fanno soprattutto social, con contenuti, community e campagne.
+A Milano i social sono più spesso un servizio a sé che altrove: circa l'80% delle agenzie analizzate che li gestiscono fa anche siti, contro il 90-100% delle altre città. Qui esistono agenzie che fanno soprattutto social, con contenuti, community e campagne.
 
 Essendoci più agenzie specializzate, è probabile che i clienti milanesi, soprattutto quelli grandi, affidino i social a un fornitore diverso da quello del sito e della pubblicità. Lo proponiamo come ipotesi, in linea con la quota di grandi clienti e con un mercato in cui i servizi sono più divisi.
 
@@ -272,7 +272,7 @@ Il costo per clic, 4,41 euro stimati, è il più alto delle dieci città per que
 
 ### I confronti
 
-I grandi marchi sono clienti principali per circa il 20% delle agenzie social milanesi. A Roma si scende a circa il 15%, mentre a Napoli e Bari il dato è vicino a zero.
+I grandi marchi sono clienti principali per circa il 20% delle agenzie social milanesi analizzate. A Roma si scende a circa il 15%, mentre a Napoli e Bari il dato è vicino a zero.
 
 ### I social e le imprese milanesi
 
@@ -288,9 +288,9 @@ I grandi marchi sono clienti principali per circa il 20% delle agenzie social mi
 
 ### Ufficio stampa e PR a Milano
 
-A Milano le ricerche si dividono tra due parole: la keyword «agenzia pr milano» ha su Google in media 170 ricerche al mese, «ufficio stampa milano» 140. L'ufficio stampa è nell'offerta di 34 agenzie milanesi su 133: circa il 25%.
+A Milano le ricerche si dividono tra due parole: la keyword «agenzia pr milano» ha su Google in media 170 ricerche al mese, «ufficio stampa milano» 140. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), l'ufficio stampa è nell'offerta di 34 delle 133 agenzie milanesi analizzate: circa il 25%.
 
-Circa il 30% di queste agenzie lavora in prevalenza per grandi aziende, solo circa il 10% soprattutto con piccole e medie imprese.
+Circa il 30% delle agenzie analizzate che offrono ufficio stampa lavora in prevalenza per grandi aziende, solo circa il 10% soprattutto con piccole e medie imprese.
 
 ### La nostra lettura
 
@@ -318,9 +318,9 @@ Milano e Roma sono le uniche città in cui l'ufficio stampa ha una clientela mis
 
 ### La SEO a Milano
 
-A Milano la keyword «agenzia seo milano» viene cercata su Google in media 390 volte al mese; «agenzia sem milano» si ferma a una decina. Delle 133 agenzie milanesi della rilevazione, 84 offrono SEO: circa il 65%.
+A Milano la keyword «agenzia seo milano» viene cercata su Google in media 390 volte al mese; «agenzia sem milano» si ferma a una decina. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 84 delle 133 agenzie milanesi analizzate offrono SEO: circa il 65%.
 
-È un mercato giovane: circa il 55% delle agenzie SEO milanesi ha aperto nel decennio 2011-2020, e l'età media è di circa 15 anni.
+È un mercato giovane: circa il 55% delle agenzie SEO milanesi analizzate ha aperto nel decennio 2011-2020, e l'età media è di circa 15 anni.
 
 ### La nostra lettura
 
@@ -348,9 +348,9 @@ Milano e Roma hanno lo stesso volume di ricerche, 390 al mese, ma a Milano gli a
 
 ### Video e foto a Milano
 
-A Milano la keyword «casa di produzione video milano» viene cercata su Google in media 70 volte al mese; «fotografo aziendale milano» si ferma a una decina. Delle 133 agenzie milanesi della rilevazione, 63 producono video e foto per i clienti: circa il 45%.
+A Milano la keyword «casa di produzione video milano» viene cercata su Google in media 70 volte al mese; «fotografo aziendale milano» si ferma a una decina. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 63 delle 133 agenzie milanesi analizzate producono video e foto per i clienti: circa il 45%.
 
-Circa il 25% di queste agenzie serve soprattutto marchi di grandi dimensioni, circa il 30% soprattutto con piccole e medie imprese.
+Circa il 25% delle agenzie di video e foto analizzate serve soprattutto marchi di grandi dimensioni, circa il 30% soprattutto con piccole e medie imprese.
 
 ### La nostra lettura
 
@@ -380,17 +380,17 @@ Milano ha la quota più alta di agenzie video orientate ai grandi marchi, circa 
 
 ### La comunicazione a Torino
 
-A Torino la keyword «agenzia comunicazione torino» viene cercata su Google in media 880 volte al mese. Delle 114 agenzie torinesi analizzate da AgenziaGiusta.it, 83 offrono comunicazione: circa il 75%.
+A Torino la keyword «agenzia comunicazione torino» viene cercata su Google in media 880 volte al mese. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 83 delle 114 agenzie torinesi analizzate offrono comunicazione: circa il 75%.
 
-È un mercato giovane: circa il 40% delle agenzie di comunicazione che indicano l'anno di fondazione è stato fondato tra il 2011 e il 2020, la quota più alta insieme a Firenze, e solo circa il 25% esisteva prima del 2000.
+È un mercato giovane: circa il 40% delle agenzie di comunicazione analizzate che indicano l'anno di fondazione è stato fondato tra il 2011 e il 2020, la quota più alta insieme a Firenze, e solo circa il 25% esisteva prima del 2000.
 
 ### La nostra lettura
 
 A Torino la keyword ha lo stesso volume di Roma e più di Milano, ma costa meno a chi compra annunci: 2,57 euro per clic stimati, contro 2,95 a Roma e 2,92 a Milano. A parità di ricerche, un prezzo più basso vuol dire che meno agenzie si contendono quella ricerca con la pubblicità.
 
-Cercando così spesso «comunicazione» e così poco servizi precisi («agenzia pubblicitaria torino» si ferma a 260 ricerche al mese), è probabile che a Torino molte aziende usino la parola come etichetta generale, per un fornitore che segua un po' tutto. È un'ipotesi, coerente con l'offerta: circa l'80% di queste agenzie fa anche grafica e circa il 75% gestisce i social.
+Cercando così spesso «comunicazione» e così poco servizi precisi («agenzia pubblicitaria torino» si ferma a 260 ricerche al mese), è probabile che a Torino molte aziende usino la parola come etichetta generale, per un fornitore che segua un po' tutto. È un'ipotesi, coerente con l'offerta: circa l'80% delle agenzie di comunicazione analizzate fa anche grafica e circa il 75% gestisce i social.
 
-C'è però una seconda Torino. Circa il 25% delle agenzie di comunicazione lavora soprattutto con grandi marchi, una quota seconda solo a Milano. Sono le agenzie legate all'industria e ai suoi fornitori, che arrivano ai clienti più per gare e relazioni che dagli annunci.
+C'è però una seconda Torino. Circa il 25% delle agenzie di comunicazione analizzate lavora soprattutto con grandi marchi, una quota seconda solo a Milano. Sono le agenzie legate all'industria e ai suoi fornitori, che arrivano ai clienti più per gare e relazioni che dagli annunci.
 
 ### I confronti
 
@@ -412,15 +412,15 @@ Sull'età Torino sta in fondo alla classifica delle dieci città, insieme a Roma
 
 ### La pubblicità a Torino
 
-Per la keyword «agenzia pubblicitaria torino» Google indica in media 260 ricerche al mese. La pubblicità è nell'offerta di 33 agenzie torinesi su 114: circa il 30%, una delle quote più basse delle dieci città.
+Per la keyword «agenzia pubblicitaria torino» Google indica in media 260 ricerche al mese. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), la pubblicità è nell'offerta di 33 delle 114 agenzie torinesi analizzate: circa il 30%, una delle quote più basse delle dieci città.
 
-Circa il 50% di queste agenzie ha una clientela fatta soprattutto di PMI, circa il 10% soprattutto con grandi marchi.
+Circa il 50% delle agenzie pubblicitarie analizzate ha una clientela fatta soprattutto di PMI, circa il 10% soprattutto con grandi marchi.
 
 ### La nostra lettura
 
 A Torino la pubblicità si cerca poco rispetto alla comunicazione: 260 ricerche al mese contro 880. E poche agenzie la presentano come servizio. Le due cose vanno nella stessa direzione.
 
-Presentandosi poche agenzie come pubblicitarie, è probabile che a Torino la pubblicità venga venduta dentro un'offerta di comunicazione più ampia, e che anche chi cerca la stessa cosa usi la parola «comunicazione». L'offerta la conferma: circa il 90% delle agenzie pubblicitarie torinesi fa anche grafica e siti, quindi vendono pacchetti, non solo campagne. Resta un'ipotesi.
+Presentandosi poche agenzie come pubblicitarie, è probabile che a Torino la pubblicità venga venduta dentro un'offerta di comunicazione più ampia, e che anche chi cerca la stessa cosa usi la parola «comunicazione». L'offerta la conferma: circa il 90% delle agenzie pubblicitarie torinesi analizzate fa anche grafica e siti, quindi vendono pacchetti, non solo campagne. Resta un'ipotesi.
 
 Il costo per clic, 3,25 euro stimati, è comunque alto: chi cerca esplicitamente pubblicità viene considerato un cliente interessante dalle agenzie che comprano annunci.
 
@@ -428,7 +428,7 @@ Il costo per clic, 3,25 euro stimati, è comunque alto: chi cerca esplicitamente
 
 Torino ha meno agenzie pubblicitarie orientate ai grandi marchi rispetto a Milano (circa il 10% contro circa il 25%), ma più agenzie con una clientela soprattutto di PMI: circa il 50% contro circa il 25%.
 
-Rispetto a Bologna, dove la pubblicità è un mestiere più anziano (circa il 40% delle agenzie esisteva prima del 2000), a Torino le agenzie pubblicitarie sono più recenti: circa il 40% ha tra sei e quindici anni.
+Rispetto a Bologna, dove la pubblicità è un mestiere più anziano (circa il 40% delle agenzie pubblicitarie analizzate esisteva prima del 2000), a Torino le agenzie pubblicitarie sono più recenti: circa il 40% ha tra sei e quindici anni.
 
 ### La pubblicità e le imprese torinesi
 
@@ -444,7 +444,7 @@ Rispetto a Bologna, dove la pubblicità è un mestiere più anziano (circa il 40
 
 ### Il marketing a Torino
 
-Google stima per la keyword «agenzia marketing torino» una media di 320 ricerche al mese. Delle 114 agenzie torinesi che abbiamo esaminato, 39 si occupano di marketing: circa il 35%.
+Google stima per la keyword «agenzia marketing torino» una media di 320 ricerche al mese. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 39 delle 114 agenzie torinesi analizzate si occupano di marketing: circa il 35%.
 
 È il mercato del marketing più giovane delle dieci città: l'età media delle agenzie è di circa 14 anni e circa il 55% è nato tra il 2011 e il 2020.
 
@@ -460,7 +460,7 @@ Con meno ricerche della comunicazione, il marketing costa di più agli inserzion
 
 Torino ha una quota di agenzie di marketing che lavorano soprattutto con grandi marchi più alta della media, circa il 15%, come Bologna. A Milano sono circa il 5%.
 
-Rispetto a Milano, il mercato torinese del marketing è ancora più recente: circa il 20% delle agenzie esisteva prima del 2000, contro circa il 30%.
+Rispetto a Milano, il mercato torinese del marketing è ancora più recente: circa il 20% delle agenzie di marketing analizzate esisteva prima del 2000, contro circa il 30%.
 
 ### Il marketing e le imprese torinesi
 
@@ -476,7 +476,7 @@ Rispetto a Milano, il mercato torinese del marketing è ancora più recente: cir
 
 ### I centri media a Torino
 
-«centro media torino» viene cercata su Google una decina di volte al mese in media. E tra le 114 agenzie torinesi della rilevazione, solo 6 comprano spazi pubblicitari per i clienti: circa il 5%, la quota più bassa delle dieci città.
+«centro media torino» viene cercata su Google una decina di volte al mese in media. E secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), solo 6 delle 114 agenzie torinesi analizzate comprano spazi pubblicitari per i clienti: circa il 5%, la quota più bassa delle dieci città.
 
 Sono troppo poche per dire con che clienti lavorano.
 
@@ -506,7 +506,7 @@ Torino ha meno agenzie media di tutte le altre città: circa il 5%, contro circa
 
 ### Le web agency a Torino
 
-La keyword «web agency torino» ha su Google in media 480 ricerche al mese. Delle 114 agenzie torinesi della rilevazione, 91 realizzano siti: circa l'80%.
+La keyword «web agency torino» ha su Google in media 480 ricerche al mese. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 91 delle 114 agenzie torinesi analizzate realizzano siti: circa l'80%.
 
 Nessuna città ha web agency più recenti: prima del 2000 ne esisteva circa il 10%, e circa la metà ha aperto negli anni Dieci.
 
@@ -536,7 +536,7 @@ Torino ha più del doppio delle ricerche di Bologna e Padova, e un costo per cli
 
 ### Il web marketing a Torino
 
-A Torino la keyword «agenzia web marketing torino» ha in media 40 ricerche al mese su Google. Delle 114 agenzie torinesi della rilevazione, 78 offrono web marketing: circa il 70%.
+A Torino la keyword «agenzia web marketing torino» ha in media 40 ricerche al mese su Google. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 78 delle 114 agenzie torinesi analizzate offrono web marketing: circa il 70%.
 
 Circa il 60% si rivolge soprattutto a imprese di piccola e media dimensione.
 
@@ -566,7 +566,7 @@ Rispetto a Milano, Torino ha più agenzie di web marketing con una clientela sop
 
 ### Grafica e branding a Torino
 
-A Torino la keyword «agenzia grafica torino» ha su Google in media 70 ricerche al mese; «agenzia branding torino» non ha un volume misurabile. Delle 114 agenzie torinesi della rilevazione, 84 offrono grafica e branding: circa il 75%.
+A Torino la keyword «agenzia grafica torino» ha su Google in media 70 ricerche al mese; «agenzia branding torino» non ha un volume misurabile. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 84 delle 114 agenzie torinesi analizzate offrono grafica e branding: circa il 75%.
 
 Circa il 20% ha come clienti principali i grandi marchi, la seconda quota dopo Milano.
 
@@ -578,7 +578,7 @@ Pagando così tanto per una ricerca rara, è probabile che le agenzie torinesi c
 
 ### I confronti
 
-Torino ha un mercato della grafica più giovane di Milano: circa il 45% delle agenzie è stato fondato tra il 2011 e il 2020, e circa il 25% esisteva prima del 2000.
+Torino ha un mercato della grafica più giovane di Milano: circa il 45% delle agenzie di grafica analizzate è stato fondato tra il 2011 e il 2020, e circa il 25% esisteva prima del 2000.
 
 ### Grafica, branding e imprese torinesi
 
@@ -594,7 +594,7 @@ Torino ha un mercato della grafica più giovane di Milano: circa il 45% delle ag
 
 ### Le agenzie creative a Torino
 
-A Torino la keyword «agenzia creativa torino» viene cercata su Google in media 90 volte al mese. Delle 114 agenzie torinesi della rilevazione, 47 si presentano come creative: circa il 40%.
+A Torino la keyword «agenzia creativa torino» viene cercata su Google in media 90 volte al mese. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 47 delle 114 agenzie torinesi analizzate si presentano come creative: circa il 40%.
 
 Circa il 30% lavora in prevalenza per grandi aziende, la seconda quota dopo Milano; circa il 25% soprattutto con piccole e medie imprese.
 
@@ -604,7 +604,7 @@ Torino ha un mercato creativo più orientato ai grandi clienti di quanto la sua 
 
 Avendo in città grandi gruppi industriali, fondazioni culturali ed eventi di richiamo nazionale, è probabile che una parte delle agenzie creative torinesi lavori per committenti di grandi dimensioni, anche nel settore della cultura. È solo un'ipotesi, compatibile con la quota di grandi clienti.
 
-Circa l'85% di queste agenzie fa anche grafica e circa l'85% gestisce i social.
+Circa l'85% delle agenzie creative analizzate fa anche grafica e circa l'85% gestisce i social.
 
 ### I confronti
 
@@ -624,9 +624,9 @@ Rispetto a Milano, Torino ha meno grandi clienti (circa il 30% contro circa il 4
 
 ### I social a Torino
 
-A Torino la keyword «agenzia social media torino» ha su Google circa 10 ricerche al mese. Delle 114 agenzie torinesi della rilevazione, 89 gestiscono i social: circa l'80%.
+A Torino la keyword «agenzia social media torino» ha su Google circa 10 ricerche al mese. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 89 delle 114 agenzie torinesi analizzate gestiscono i social: circa l'80%.
 
-Circa il 50% ha come clienti principali le piccole e medie imprese. Il mercato è giovane: età media di circa 16 anni, circa il 50% delle agenzie è nato tra il 2011 e il 2020.
+Circa il 50% ha come clienti principali le piccole e medie imprese. Il mercato è giovane: età media di circa 16 anni, circa il 50% delle agenzie social analizzate è nato tra il 2011 e il 2020.
 
 ### La nostra lettura
 
@@ -652,7 +652,7 @@ Rispetto a Milano, Torino ha più agenzie social orientate alle PMI (circa il 50
 
 ### Ufficio stampa e PR a Torino
 
-A Torino la keyword «ufficio stampa torino» ha su Google in media 50 ricerche al mese; «agenzia pr torino» non ha un volume misurabile. L'ufficio stampa è nell'offerta di 18 agenzie torinesi su 114: circa il 15%.
+A Torino la keyword «ufficio stampa torino» ha su Google in media 50 ricerche al mese; «agenzia pr torino» non ha un volume misurabile. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), l'ufficio stampa è nell'offerta di 18 delle 114 agenzie torinesi analizzate: circa il 15%.
 
 Le agenzie con clienti indicati sono dodici: troppo poche per una percentuale affidabile.
 
@@ -680,9 +680,9 @@ Torino ha meno agenzie che offrono ufficio stampa di Milano e Bologna (circa il 
 
 ### La SEO a Torino
 
-A Torino la keyword «agenzia seo torino» viene cercata su Google in media 70 volte al mese. Delle 114 agenzie torinesi della rilevazione, 72 offrono SEO: circa il 65%.
+A Torino la keyword «agenzia seo torino» viene cercata su Google in media 70 volte al mese. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 72 delle 114 agenzie torinesi analizzate offrono SEO: circa il 65%.
 
-Solo circa il 10% delle agenzie SEO torinesi esisteva prima del 2000; circa il 50% ha aperto nel decennio 2011-2020.
+Solo circa il 10% delle agenzie SEO torinesi analizzate esisteva prima del 2000; circa il 50% ha aperto nel decennio 2011-2020.
 
 ### La nostra lettura
 
@@ -708,9 +708,9 @@ Torino ha agenzie SEO più giovani di Milano (circa il 10% nate prima del 2000 c
 
 ### Video e foto a Torino
 
-A Torino la keyword «casa di produzione video torino» si ferma su Google a una decina di ricerche al mese. Delle 114 agenzie torinesi della rilevazione, 56 producono video e foto: circa il 50%.
+A Torino la keyword «casa di produzione video torino» si ferma su Google a una decina di ricerche al mese. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 56 delle 114 agenzie torinesi analizzate producono video e foto: circa il 50%.
 
-È il mercato più giovane delle dieci città per questo servizio: età media di circa 12 anni, e circa il 60% delle agenzie è nato tra il 2011 e il 2020.
+È il mercato più giovane delle dieci città per questo servizio: età media di circa 12 anni, e circa il 60% delle agenzie di video e foto analizzate è nato tra il 2011 e il 2020.
 
 ### La nostra lettura
 
@@ -738,7 +738,7 @@ Torino ha agenzie video molto più giovani di Verona (circa 12 anni di età medi
 
 ### La comunicazione a Bologna
 
-A Bologna la keyword «agenzia comunicazione bologna» viene cercata su Google in media 590 volte al mese. Delle 85 agenzie bolognesi analizzate da AgenziaGiusta.it, 66 offrono comunicazione: circa l'80%, il valore più alto tra le dieci città.
+A Bologna la keyword «agenzia comunicazione bologna» viene cercata su Google in media 590 volte al mese. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 66 delle 85 agenzie bolognesi analizzate offrono comunicazione: circa l'80%, il valore più alto tra le dieci città.
 
 È anche il mercato più maturo: le agenzie di comunicazione bolognesi hanno in media circa 25 anni, il valore più alto delle dieci città, e circa il 35% esisteva già prima del 2000.
 
@@ -754,7 +754,7 @@ Per chi cerca un'agenzia vuol dire che i risultati degli annunci mostrano solo u
 
 Rispetto a Padova, che ha lo stesso volume di ricerche, Bologna ha agenzie più anziane (circa 35% nate prima del 2000 contro circa 30%) e una quota un po' più alta di grandi clienti, circa il 15% contro circa il 10%. Le piccole e medie imprese pesano quanto a Torino e Firenze, circa il 40%.
 
-Qui la comunicazione è anche il servizio più integrato: circa l'85% delle agenzie che la offrono fa anche grafica e circa l'85% realizza siti. A Bologna l'agenzia di comunicazione è quasi sempre anche studio grafico e web agency.
+Qui la comunicazione è anche il servizio più integrato: circa l'85% delle agenzie analizzate che la offrono fa anche grafica e circa l'85% realizza siti. A Bologna l'agenzia di comunicazione è quasi sempre anche studio grafico e web agency.
 
 ### La comunicazione e le imprese bolognesi
 
@@ -770,9 +770,9 @@ Qui la comunicazione è anche il servizio più integrato: circa l'85% delle agen
 
 ### La pubblicità a Bologna
 
-Per la keyword «agenzia pubblicitaria bologna» Google indica in media 140 ricerche al mese. La pubblicità è nell'offerta di 33 agenzie bolognesi su 85: circa il 40%.
+Per la keyword «agenzia pubblicitaria bologna» Google indica in media 140 ricerche al mese. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), la pubblicità è nell'offerta di 33 delle 85 agenzie bolognesi analizzate: circa il 40%.
 
-È un mercato pubblicitario anziano: circa il 40% delle agenzie esisteva prima del 2000 e l'età media è di circa 25 anni, la più alta tra le città con dati sufficienti.
+È un mercato pubblicitario anziano: circa il 40% delle agenzie pubblicitarie analizzate esisteva prima del 2000 e l'età media è di circa 25 anni, la più alta tra le città con dati sufficienti.
 
 ### La nostra lettura
 
@@ -780,7 +780,7 @@ Il costo per clic di «agenzia pubblicitaria bologna», 2,38 euro stimati, è ba
 
 Essendo agenzie nate in buona parte prima del web, è probabile che la loro clientela si sia formata sulla pubblicità tradizionale, stampa, affissioni, radio locali, e che si rinnovi soprattutto per relazioni. È una lettura possibile, coerente con l'età del mercato e con il basso investimento negli annunci.
 
-Oggi però l'offerta è cambiata: circa il 90% di queste agenzie fa anche grafica e circa l'85% realizza siti. Le agenzie pubblicitarie bolognesi sono diventate studi integrati.
+Oggi però l'offerta è cambiata: circa il 90% delle agenzie pubblicitarie analizzate fa anche grafica e circa l'85% realizza siti. Le agenzie pubblicitarie bolognesi sono diventate studi integrati.
 
 ### I confronti
 
@@ -802,7 +802,7 @@ Rispetto a Roma, il cui mercato pubblicitario si è formato quasi tutto nel prim
 
 ### Il marketing a Bologna
 
-Google stima per la keyword «agenzia marketing bologna» una media di 170 ricerche al mese. Delle 85 agenzie bolognesi che abbiamo esaminato, 32 si occupano di marketing: circa il 40%.
+Google stima per la keyword «agenzia marketing bologna» una media di 170 ricerche al mese. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 32 delle 85 agenzie bolognesi analizzate si occupano di marketing: circa il 40%.
 
 Circa il 45% lavora in prevalenza per aziende piccole e medie e circa il 15% soprattutto con grandi marchi.
 
@@ -832,7 +832,7 @@ Con Torino, Bologna ha il maggior numero, in proporzione, di agenzie di marketin
 
 ### I centri media a Bologna
 
-Su Google la keyword «centro media bologna» si ferma a una decina di ricerche al mese. Nella rilevazione di AgenziaGiusta.it, però, 16 agenzie bolognesi su 85 dichiarano di pianificare e acquistare spazi pubblicitari: circa il 20%, il valore più alto tra le dieci città.
+Su Google la keyword «centro media bologna» si ferma a una decina di ricerche al mese. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), però, 16 delle 85 agenzie bolognesi analizzate dichiarano di pianificare e acquistare spazi pubblicitari: circa il 20%, il valore più alto tra le dieci città.
 
 Quelle che indicano i propri clienti sono nove, troppo poche per una percentuale affidabile.
 
@@ -862,7 +862,7 @@ Rispetto a Milano, dove la pianificazione è fatta anche da grandi strutture spe
 
 ### Le web agency a Bologna
 
-La keyword «web agency bologna» ha su Google in media 210 ricerche al mese. Delle 85 agenzie bolognesi della rilevazione, 74 realizzano siti: circa l'85%.
+La keyword «web agency bologna» ha su Google in media 210 ricerche al mese. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 74 delle 85 agenzie bolognesi analizzate realizzano siti: circa l'85%.
 
 Le web agency bolognesi sono tra le più anziane: età media di circa 24 anni, circa il 30% esisteva prima del 2000.
 
@@ -876,7 +876,7 @@ Per un'azienda bolognese significa che gli annunci per «web agency» sono molto
 
 ### I confronti
 
-Tra le tre città con 210 ricerche al mese, Bologna ha il costo per clic più alto. Sulla clientela è simile a Padova: circa il 50% delle web agency ha come clienti principali le PMI, circa il 10% con grandi marchi.
+Tra le tre città con 210 ricerche al mese, Bologna ha il costo per clic più alto. Sulla clientela è simile a Padova: circa il 50% delle web agency analizzate ha come clienti principali le PMI, circa il 10% con grandi marchi.
 
 ### Le web agency e le imprese bolognesi
 
@@ -892,7 +892,7 @@ Tra le tre città con 210 ricerche al mese, Bologna ha il costo per clic più al
 
 ### Il web marketing a Bologna
 
-La keyword «agenzia web marketing bologna» si ferma su Google a circa 20 ricerche al mese. Delle 85 agenzie bolognesi della rilevazione, 65 offrono web marketing: circa il 75%.
+La keyword «agenzia web marketing bologna» si ferma su Google a circa 20 ricerche al mese. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 65 delle 85 agenzie bolognesi analizzate offrono web marketing: circa il 75%.
 
 Le agenzie di web marketing bolognesi sono anziane rispetto alle altre città: età media di circa 24 anni. Circa il 50% è nato tra il 2000 e il 2010.
 
@@ -902,7 +902,7 @@ A Bologna il web marketing è molto offerto e quasi mai cercato con questo nome.
 
 Essendo agenzie nate in buona parte nel primo decennio del web, è probabile che a Bologna il web marketing sia cresciuto dentro agenzie di comunicazione e web già avviate, che lo hanno aggiunto ai clienti esistenti invece di cercarne di nuovi online. È un'ipotesi coerente con il basso investimento in annunci di tutte le agenzie della città.
 
-Circa il 95% di queste agenzie realizza anche siti e circa l'85% gestisce i social.
+Circa il 95% delle agenzie di web marketing analizzate realizza anche siti e circa l'85% gestisce i social.
 
 ### I confronti
 
@@ -922,7 +922,7 @@ Bologna ha agenzie di web marketing più anziane di Torino (circa 24 anni contro
 
 ### Grafica e branding a Bologna
 
-La keyword «agenzia grafica bologna» ha su Google circa 30 ricerche al mese. Delle 85 agenzie bolognesi della rilevazione, 63 offrono grafica e branding: circa il 75%.
+La keyword «agenzia grafica bologna» ha su Google circa 30 ricerche al mese. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 63 delle 85 agenzie bolognesi analizzate offrono grafica e branding: circa il 75%.
 
 Sono agenzie con una lunga storia: età media di circa 25 anni, la più alta delle dieci città per questo servizio.
 
@@ -950,7 +950,7 @@ Bologna ha meno agenzie di grafica orientate ai grandi marchi rispetto a Torino 
 
 ### Le agenzie creative a Bologna
 
-A Bologna la keyword «agenzia creativa bologna» viene cercata su Google circa 30 volte al mese. Delle 85 agenzie bolognesi della rilevazione, 29 si presentano come creative: circa il 35%.
+A Bologna la keyword «agenzia creativa bologna» viene cercata su Google circa 30 volte al mese. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 29 delle 85 agenzie bolognesi analizzate si presentano come creative: circa il 35%.
 
 Le agenzie che dichiarano con chi lavorano sono diciassette: circa il 40% lavora in prevalenza per aziende piccole e medie.
 
@@ -980,7 +980,7 @@ Rispetto a Torino, Bologna ha molti meno grandi clienti tra le agenzie creative 
 
 ### I social a Bologna
 
-A Bologna la keyword «agenzia social media bologna» raccoglie su Google una decina di ricerche al mese. Delle 85 agenzie bolognesi della rilevazione, 65 gestiscono i social: circa il 75%.
+A Bologna la keyword «agenzia social media bologna» raccoglie su Google una decina di ricerche al mese. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 65 delle 85 agenzie bolognesi analizzate gestiscono i social: circa il 75%.
 
 Le agenzie social bolognesi sono le più anziane delle dieci città: età media di circa 25 anni.
 
@@ -1008,7 +1008,7 @@ Il divario d'età con Torino è di quasi dieci anni: a Bologna le agenzie social
 
 ### Ufficio stampa e PR a Bologna
 
-A Bologna la keyword «ufficio stampa bologna» ha su Google in media 40 ricerche al mese. L'ufficio stampa è nell'offerta di 21 agenzie bolognesi su 85: circa il 25%, la stessa quota di Milano.
+A Bologna la keyword «ufficio stampa bologna» ha su Google in media 40 ricerche al mese. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), l'ufficio stampa è nell'offerta di 21 delle 85 agenzie bolognesi analizzate: circa il 25%, la stessa quota di Milano.
 
 Sul tipo di clienti abbiamo dati per dodici agenzie: troppo poche per una percentuale affidabile.
 
@@ -1036,7 +1036,7 @@ Con circa il 25% di agenzie che offrono ufficio stampa, Bologna è alla pari con
 
 ### La SEO a Bologna
 
-A Bologna la keyword «agenzia seo bologna» viene cercata su Google circa 40 volte al mese. Delle 85 agenzie bolognesi della rilevazione, 53 offrono SEO: circa il 60%.
+A Bologna la keyword «agenzia seo bologna» viene cercata su Google circa 40 volte al mese. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 53 delle 85 agenzie bolognesi analizzate offrono SEO: circa il 60%.
 
 Circa il 55% lavora soprattutto con piccole e medie imprese, e circa il 55% ha aperto nel decennio 2000-2010.
 
@@ -1064,7 +1064,7 @@ Rispetto a Padova, che ha più ricerche (70 al mese), Bologna ha meno agenzie ch
 
 ### Video e foto a Bologna
 
-A Bologna la keyword «casa di produzione video bologna» conta su Google una decina di ricerche mensili. Delle 85 agenzie bolognesi della rilevazione, 46 producono video e foto: circa il 55%.
+A Bologna la keyword «casa di produzione video bologna» conta su Google una decina di ricerche mensili. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 46 delle 85 agenzie bolognesi analizzate producono video e foto: circa il 55%.
 
 Le agenzie video bolognesi hanno un'età media di circa 25 anni, tra le più alte delle dieci città.
 
@@ -1076,7 +1076,7 @@ Avendo molte imprese che esportano macchine e prodotti tecnici, è probabile che
 
 ### I confronti
 
-In proporzione, il video è più diffuso tra le agenzie bolognesi che tra quelle milanesi: circa il 55% contro circa il 45%. I grandi clienti, però, pesano meno: sono la clientela principale di circa il 15% delle agenzie, a Milano di circa il 25%.
+In proporzione, il video è più diffuso tra le agenzie bolognesi che tra quelle milanesi: circa il 55% contro circa il 45%. I grandi clienti, però, pesano meno: sono la clientela principale di circa il 15% delle agenzie di video e foto analizzate, a Milano di circa il 25%.
 
 ### Video, foto e imprese bolognesi
 
@@ -1094,9 +1094,9 @@ In proporzione, il video è più diffuso tra le agenzie bolognesi che tra quelle
 
 ### La comunicazione a Padova
 
-A Padova la keyword «agenzia comunicazione padova» viene cercata su Google in media 590 volte al mese, con il picco a marzo. Delle 84 agenzie padovane analizzate da AgenziaGiusta.it, 64 offrono comunicazione: circa il 75%.
+A Padova la keyword «agenzia comunicazione padova» viene cercata su Google in media 590 volte al mese, con il picco a marzo. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 64 delle 84 agenzie padovane analizzate offrono comunicazione: circa il 75%.
 
-Circa il 40% di queste agenzie è stato fondato tra il 2000 e il 2010, circa il 30% esisteva già prima. Lavorano con clienti di ogni dimensione: circa il 40% soprattutto con piccole e medie imprese, circa il 10% soprattutto con grandi marchi.
+Circa il 40% delle agenzie di comunicazione analizzate è stato fondato tra il 2000 e il 2010, circa il 30% esisteva già prima. Lavorano con clienti di ogni dimensione: circa il 40% soprattutto con piccole e medie imprese, circa il 10% soprattutto con grandi marchi.
 
 ### La nostra lettura
 
@@ -1108,7 +1108,7 @@ Il costo per clic, 2,24 euro stimati, è più alto di Bologna (1,76) a parità d
 
 ### I confronti
 
-Padova e Verona hanno mercati simili per età e clienti, ma a Padova le agenzie di comunicazione sono più integrate con i social: circa il 90% li gestisce, contro circa il 75% a Verona. La grafica è offerta da circa l'85% delle agenzie padovane.
+Padova e Verona hanno mercati simili per età e clienti, ma a Padova le agenzie di comunicazione sono più integrate con i social: circa il 90% li gestisce, contro circa il 75% a Verona. La grafica è offerta da circa l'85% delle agenzie di comunicazione padovane analizzate.
 
 Rispetto alle città del Sud la distanza sulla clientela è netta: circa il 40% di agenzie orientate alle PMI, contro circa il 65% di Bari e circa il 60% di Napoli e Palermo.
 
@@ -1126,7 +1126,7 @@ Rispetto alle città del Sud la distanza sulla clientela è netta: circa il 40% 
 
 ### La pubblicità a Padova
 
-Per la keyword «agenzia pubblicitaria padova» Google indica in media 110 ricerche al mese. La pubblicità è nell'offerta di 31 agenzie padovane su 84: circa il 35%.
+Per la keyword «agenzia pubblicitaria padova» Google indica in media 110 ricerche al mese. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), la pubblicità è nell'offerta di 31 delle 84 agenzie padovane analizzate: circa il 35%.
 
 Il numero di agenzie con clienti indicati è basso, quindici, e i dati sulla clientela vanno presi con cautela: circa il 35% conta soprattutto, tra i clienti, le PMI e nessuna soprattutto con grandi marchi.
 
@@ -1158,9 +1158,9 @@ Le agenzie padovane che fanno pubblicità offrono quasi tutte anche social (circ
 
 ### Il marketing a Padova
 
-Google stima per la keyword «agenzia marketing padova» una media di 320 ricerche al mese. Delle 84 agenzie padovane che abbiamo esaminato, 37 si occupano di marketing: circa il 45%, la quota più alta insieme a Roma.
+Google stima per la keyword «agenzia marketing padova» una media di 320 ricerche al mese. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 37 delle 84 agenzie padovane analizzate si occupano di marketing: circa il 45%, la quota più alta insieme a Roma.
 
-Circa il 40% di queste agenzie ha una clientela fatta soprattutto di PMI; nessuna dichiara di lavorare soprattutto con grandi marchi.
+Circa il 40% delle agenzie di marketing analizzate ha una clientela fatta soprattutto di PMI; nessuna dichiara di lavorare soprattutto con grandi marchi.
 
 ### La nostra lettura
 
@@ -1172,7 +1172,7 @@ Anche qui il marketing costa più della comunicazione: 2,92 euro a clic contro 2
 
 ### I confronti
 
-Padova e Torino hanno lo stesso volume di ricerche, 320 al mese, e un costo per clic simile (2,92 e 2,84 euro). Ma a Torino circa il 15% delle agenzie di marketing lavora con grandi marchi, a Padova nessuna.
+Padova e Torino hanno lo stesso volume di ricerche, 320 al mese, e un costo per clic simile (2,92 e 2,84 euro). Ma a Torino circa il 15% delle agenzie di marketing analizzate lavora con grandi marchi, a Padova nessuna.
 
 Rispetto a Verona, Padova ha agenzie di marketing più legate ai social e ai siti, Verona più alla grafica.
 
@@ -1190,7 +1190,7 @@ Rispetto a Verona, Padova ha agenzie di marketing più legate ai social e ai sit
 
 ### I centri media a Padova
 
-A Padova nessuno cerca su Google la keyword «centro media padova»: il volume è sotto la soglia misurabile. Tra le 84 agenzie padovane della rilevazione, sono 9 quelle che comprano spazi pubblicitari per i clienti, circa il 10%. Solo cinque indicano i propri clienti, e con cinque casi non si può calcolare una quota.
+A Padova nessuno cerca su Google la keyword «centro media padova»: il volume è sotto la soglia misurabile. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 9 delle 84 agenzie padovane analizzate comprano spazi pubblicitari per i clienti, circa il 10%. Solo cinque indicano i propri clienti, e con cinque casi non si può calcolare una quota.
 
 ### La nostra lettura
 
@@ -1216,9 +1216,9 @@ Nel Nord-Est la pianificazione è più presente a Verona (circa il 15%) che a Pa
 
 ### Le web agency a Padova
 
-La keyword «web agency padova» ha su Google in media 210 ricerche al mese, quante «web agency bologna» e «web agency firenze». Delle 84 agenzie padovane della rilevazione, 75 realizzano siti: circa il 90%, una delle quote più alte delle dieci città.
+La keyword «web agency padova» ha su Google in media 210 ricerche al mese, quante «web agency bologna» e «web agency firenze». Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 75 delle 84 agenzie padovane analizzate realizzano siti: circa il 90%, una delle quote più alte delle dieci città.
 
-Il mercato si è formato soprattutto tra il 2000 e il 2010: in quel decennio è nato circa il 45% delle web agency padovane che indicano l'anno di fondazione, mentre circa il 15% esisteva già prima del 2000. Circa il 50% ha come clienti principali le piccole e medie imprese; i grandi marchi sono un'eccezione, meno del 5%.
+Il mercato si è formato soprattutto tra il 2000 e il 2010: in quel decennio è nato circa il 45% delle web agency padovane analizzate che indicano l'anno di fondazione, mentre circa il 15% esisteva già prima del 2000. Circa il 50% ha come clienti principali le piccole e medie imprese; i grandi marchi sono un'eccezione, meno del 5%.
 
 ### La nostra lettura
 
@@ -1230,7 +1230,7 @@ C'è anche un segnale sull'offerta. Quasi tutte le web agency padovane offrono a
 
 ### I confronti
 
-Rispetto a Verona, dove circa il 45% delle web agency esisteva prima del 2000, e a Bologna (circa 30%), il mercato padovano è più giovane. La clientela è simile a quella di Bologna e Verona, con circa il 50% di agenzie che hanno come clienti principali le piccole e medie imprese, lontana dal 70-75% di Napoli, Palermo e Bari.
+Rispetto a Verona, dove circa il 45% delle web agency analizzate esisteva prima del 2000, e a Bologna (circa 30%), il mercato padovano è più giovane. La clientela è simile a quella di Bologna e Verona, con circa il 50% di agenzie che hanno come clienti principali le piccole e medie imprese, lontana dal 70-75% di Napoli, Palermo e Bari.
 
 Tra le tre città con lo stesso volume di ricerche, Padova (3,60 euro) sta tra Firenze (3,15) e Bologna (4,95): a parità di domanda, a Bologna le agenzie spendono di più per comparire negli annunci.
 
@@ -1248,7 +1248,7 @@ Tra le tre città con lo stesso volume di ricerche, Padova (3,60 euro) sta tra F
 
 ### Il web marketing a Padova
 
-A Padova la keyword «agenzia web marketing padova» ha su Google in media 70 ricerche al mese, più che a Torino e Bologna. Delle 84 agenzie padovane della rilevazione, 66 offrono web marketing: circa l'80%.
+A Padova la keyword «agenzia web marketing padova» ha su Google in media 70 ricerche al mese, più che a Torino e Bologna. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 66 delle 84 agenzie padovane analizzate offrono web marketing: circa l'80%.
 
 Tutte, o quasi, realizzano anche siti, e circa il 90% gestisce i social. Circa il 50% lavora in prevalenza per aziende piccole e medie.
 
@@ -1276,7 +1276,7 @@ Rispetto a Verona, che ha meno ricerche, Padova ha agenzie di web marketing più
 
 ### Grafica e branding a Padova
 
-La keyword «agenzia grafica padova» ha su Google circa 20 ricerche al mese. Delle 84 agenzie padovane della rilevazione, 62 offrono grafica e branding: circa il 75%.
+La keyword «agenzia grafica padova» ha su Google circa 20 ricerche al mese. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 62 delle 84 agenzie padovane analizzate offrono grafica e branding: circa il 75%.
 
 Circa il 45% si rivolge soprattutto a imprese di piccola e media dimensione, circa il 10% soprattutto con grandi marchi.
 
@@ -1304,7 +1304,7 @@ Rispetto a Verona, Padova ha agenzie di grafica più legate ai social e meno anz
 
 ### Le agenzie creative a Padova
 
-A Padova la keyword «agenzia creativa padova» viene cercata su Google circa 30 volte al mese, con il picco a settembre. Delle 84 agenzie padovane della rilevazione, 39 si presentano come creative: circa il 45%, una delle quote più alte.
+A Padova la keyword «agenzia creativa padova» viene cercata su Google circa 30 volte al mese, con il picco a settembre. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 39 delle 84 agenzie padovane analizzate si presentano come creative: circa il 45%, una delle quote più alte.
 
 Circa il 40% ha una clientela fatta soprattutto di PMI, circa il 10% soprattutto con grandi marchi.
 
@@ -1332,13 +1332,13 @@ Padova ha, con Milano e Bari, la quota più alta di agenzie che si presentano co
 
 ### I social a Padova
 
-A Padova la keyword «agenzia social media padova» ha su Google circa 10 ricerche al mese. Delle 84 agenzie padovane della rilevazione, 72 gestiscono i social: circa l'85%.
+A Padova la keyword «agenzia social media padova» ha su Google circa 10 ricerche al mese. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 72 delle 84 agenzie padovane analizzate gestiscono i social: circa l'85%.
 
 Circa il 45% lavora soprattutto con piccole e medie imprese, circa il 5% con grandi marchi.
 
 ### La nostra lettura
 
-A Padova la gestione social è uno dei servizi più diffusi tra le agenzie, e quasi sempre insieme al sito: circa il 95% delle agenzie social realizza anche siti.
+A Padova la gestione social è uno dei servizi più diffusi tra le agenzie, e quasi sempre insieme al sito: circa il 95% delle agenzie social analizzate realizza anche siti.
 
 Vendendo social e sito insieme, è probabile che a Padova la gestione social sia proposta come canone mensile dopo la realizzazione del sito, per imprese che non hanno nessuno all'interno che se ne occupi. È un'ipotesi coerente con l'offerta e con un tessuto di imprese medie.
 
@@ -1360,7 +1360,7 @@ Padova ha più agenzie che gestiscono social di Verona (circa l'85% contro circa
 
 ### Ufficio stampa e PR a Padova
 
-A Padova la keyword «ufficio stampa padova» si ferma su Google a una decina di ricerche al mese, con il picco a maggio. L'ufficio stampa è nell'offerta di 14 agenzie padovane su 84: circa il 15%.
+A Padova la keyword «ufficio stampa padova» si ferma su Google a una decina di ricerche al mese, con il picco a maggio. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), l'ufficio stampa è nell'offerta di 14 delle 84 agenzie padovane analizzate: circa il 15%.
 
 Undici indicano i propri clienti: abbastanza per farsi un'idea, non per una percentuale.
 
@@ -1388,7 +1388,7 @@ Con circa il 15% di agenzie che lo offrono, Padova è vicina a Torino; ma un cli
 
 ### La SEO a Padova
 
-A Padova la keyword «agenzia seo padova» viene cercata su Google in media 70 volte al mese, quanto a Torino. Delle 84 agenzie padovane della rilevazione, 65 offrono SEO: circa il 75%, la quota più alta insieme a Roma.
+A Padova la keyword «agenzia seo padova» viene cercata su Google in media 70 volte al mese, quanto a Torino. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 65 delle 84 agenzie padovane analizzate offrono SEO: circa il 75%, la quota più alta insieme a Roma.
 
 Circa il 50% lavora in prevalenza per aziende piccole e medie.
 
@@ -1396,7 +1396,7 @@ Circa il 50% lavora in prevalenza per aziende piccole e medie.
 
 Padova ha la stessa domanda di Torino, ma gli annunci costano meno della metà: 1,64 euro per clic stimati, contro 3,51.
 
-Offrendo la SEO circa il 75% delle agenzie e pagando poco per gli annunci, è probabile che a Padova la SEO sia un servizio normale, venduto a quasi tutti i clienti del sito, più che una specializzazione per cui competere. Resta un'ipotesi, ma in linea con l'offerta: tutte le agenzie che fanno SEO realizzano siti, circa il 90% gestisce anche i social.
+Offrendo la SEO circa il 75% delle agenzie analizzate e pagando poco per gli annunci, è probabile che a Padova la SEO sia un servizio normale, venduto a quasi tutti i clienti del sito, più che una specializzazione per cui competere. Resta un'ipotesi, ma in linea con l'offerta: tutte le agenzie che fanno SEO realizzano siti, circa il 90% gestisce anche i social.
 
 ### I confronti
 
@@ -1416,7 +1416,7 @@ Con circa il 75% di agenzie che offrono SEO, Padova è alla pari con Roma e sopr
 
 ### Video e foto a Padova
 
-A Padova la keyword «fotografo aziendale padova» raccoglie su Google una decina di ricerche al mese, «casa di produzione video padova» non ha un volume misurabile. Delle 84 agenzie padovane della rilevazione, 48 producono video e foto: circa il 55%.
+A Padova la keyword «fotografo aziendale padova» raccoglie su Google una decina di ricerche al mese, «casa di produzione video padova» non ha un volume misurabile. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 48 delle 84 agenzie padovane analizzate producono video e foto: circa il 55%.
 
 Circa il 45% si rivolge soprattutto a imprese di piccola e media dimensione.
 
@@ -1446,9 +1446,9 @@ Padova ha la stessa quota di agenzie che producono video di Bologna e Bari, circ
 
 ### La comunicazione a Verona
 
-A Verona la keyword «agenzia comunicazione verona» viene cercata su Google in media 390 volte al mese, con il picco a gennaio. Delle 86 agenzie veronesi analizzate da AgenziaGiusta.it, 58 offrono comunicazione: circa il 65%, la quota più bassa delle dieci città.
+A Verona la keyword «agenzia comunicazione verona» viene cercata su Google in media 390 volte al mese, con il picco a gennaio. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 58 delle 86 agenzie veronesi analizzate offrono comunicazione: circa il 65%, la quota più bassa delle dieci città.
 
-È però un mercato di lunga tradizione: circa il 40% delle agenzie di comunicazione esisteva già prima del 2000, la quota più alta dopo Milano.
+È però un mercato di lunga tradizione: circa il 40% delle agenzie di comunicazione analizzate esisteva già prima del 2000, la quota più alta dopo Milano.
 
 ### La nostra lettura
 
@@ -1478,7 +1478,7 @@ Sull'età è vicina a Milano, con circa il 40% di agenzie nate prima del 2000, m
 
 ### La pubblicità a Verona
 
-Per la keyword «agenzia pubblicitaria verona» Google indica in media 140 ricerche al mese. La pubblicità è nell'offerta di 27 agenzie veronesi su 86: circa il 30%.
+Per la keyword «agenzia pubblicitaria verona» Google indica in media 140 ricerche al mese. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), la pubblicità è nell'offerta di 27 delle 86 agenzie veronesi analizzate: circa il 30%.
 
 Le agenzie con clienti indicati sono poche, quindici: circa il 35% conta soprattutto, tra i clienti, le PMI, circa il 5% soprattutto con grandi marchi.
 
@@ -1510,7 +1510,7 @@ La clientela è simile a quella delle altre città del Nord-Est, con molte agenz
 
 ### Il marketing a Verona
 
-La keyword «agenzia marketing verona» registra su Google in media 210 ricerche al mese, più di «web agency verona» (170). Delle 86 agenzie veronesi che abbiamo esaminato, 34 si occupano di marketing: circa il 40%.
+La keyword «agenzia marketing verona» registra su Google in media 210 ricerche al mese, più di «web agency verona» (170). Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 34 delle 86 agenzie veronesi analizzate si occupano di marketing: circa il 40%.
 
 Circa il 35% ha come clienti principali le piccole e medie imprese, circa il 5% soprattutto con grandi marchi.
 
@@ -1542,7 +1542,7 @@ Rispetto a Napoli, che ha lo stesso volume di ricerche, il costo per clic è la 
 
 ### I centri media a Verona
 
-Per la keyword «centro media verona» Google non registra un volume di ricerche apprezzabile. Eppure 11 delle 86 agenzie veronesi della rilevazione acquistano spazi per conto dei clienti, circa il 15%, una quota da città più grande. Sei di loro dichiarano con che clienti lavorano: troppo poche per una statistica.
+Per la keyword «centro media verona» Google non registra un volume di ricerche apprezzabile. Eppure, secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 11 delle 86 agenzie veronesi analizzate acquistano spazi per conto dei clienti, circa il 15%, una quota da città più grande. Sei di loro dichiarano con che clienti lavorano: troppo poche per una statistica.
 
 ### La nostra lettura
 
@@ -1568,7 +1568,7 @@ Con circa il 15% di agenzie che pianificano media, Verona è alla pari con Milan
 
 ### Le web agency a Verona
 
-La keyword «web agency verona» ha su Google in media 170 ricerche al mese. Delle 86 agenzie veronesi della rilevazione, 71 realizzano siti: circa l'85%.
+La keyword «web agency verona» ha su Google in media 170 ricerche al mese. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 71 delle 86 agenzie veronesi analizzate realizzano siti: circa l'85%.
 
 Sono le web agency più anziane delle dieci città: circa il 45% esisteva prima del 2000 e l'età media è di circa 25 anni.
 
@@ -1598,7 +1598,7 @@ Rispetto a Padova le web agency veronesi sono molto più anziane: circa il 45% n
 
 ### Il web marketing a Verona
 
-La keyword «agenzia web marketing verona» ha su Google in media 40 ricerche al mese. Delle 86 agenzie veronesi della rilevazione, 67 offrono web marketing: circa l'80%.
+La keyword «agenzia web marketing verona» ha su Google in media 40 ricerche al mese. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 67 delle 86 agenzie veronesi analizzate offrono web marketing: circa l'80%.
 
 Sono agenzie con una storia lunga: circa il 40% esisteva prima del 2000.
 
@@ -1608,7 +1608,7 @@ A Verona, come per i siti, il web marketing è offerto da agenzie nate presto. M
 
 Essendo agenzie anziane con clienti di lunga data, è probabile che a Verona il web marketing si venda soprattutto ai clienti già serviti, più che a nuovi clienti trovati online. È un'ipotesi; Google non indica un costo per clic per questa ricerca, segno che quasi nessuno compra annunci su di essa.
 
-Circa il 90% delle agenzie realizza anche siti, circa l'80% gestisce i social. Quasi nessuna lavora soprattutto con grandi marchi.
+Circa il 90% delle agenzie di web marketing analizzate realizza anche siti, circa l'80% gestisce i social. Quasi nessuna lavora soprattutto con grandi marchi.
 
 ### I confronti
 
@@ -1628,7 +1628,7 @@ Verona ha agenzie di web marketing tra le più anziane, insieme a Bari, e una cl
 
 ### Grafica e branding a Verona
 
-La keyword «agenzia grafica verona» ha su Google circa 40 ricerche al mese, «agenzia branding verona» una decina. Delle 86 agenzie veronesi della rilevazione, 57 offrono grafica e branding: circa il 65%.
+La keyword «agenzia grafica verona» ha su Google circa 40 ricerche al mese, «agenzia branding verona» una decina. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 57 delle 86 agenzie veronesi analizzate offrono grafica e branding: circa il 65%.
 
 Circa il 40% esisteva già prima del 2000, il valore più alto tra le dieci città per questo servizio.
 
@@ -1656,7 +1656,7 @@ Verona ha meno agenzie di grafica che servono in prevalenza PMI rispetto a Padov
 
 ### Le agenzie creative a Verona
 
-A Verona la keyword «agenzia creativa verona» viene cercata su Google circa 10 volte al mese. Delle 86 agenzie veronesi della rilevazione, 34 si presentano come creative: circa il 40%.
+A Verona la keyword «agenzia creativa verona» viene cercata su Google circa 10 volte al mese. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 34 delle 86 agenzie veronesi analizzate si presentano come creative: circa il 40%.
 
 Quelle che indicano i propri clienti sono diciannove: circa il 20% conta soprattutto, tra i clienti, le PMI e circa il 10% con grandi marchi, la maggior parte con clienti di ogni dimensione.
 
@@ -1684,9 +1684,9 @@ Dopo Milano, Verona è la città con meno agenzie creative che lavorano soprattu
 
 ### I social a Verona
 
-Su Google, «agenzia social media verona» raccoglie una ventina di ricerche al mese. Tra le 86 agenzie veronesi analizzate, sono 62 a offrire la gestione dei profili social dei clienti: circa il 70%, meno che quasi ovunque.
+Su Google, «agenzia social media verona» raccoglie una ventina di ricerche al mese. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 62 delle 86 agenzie veronesi analizzate offrono la gestione dei profili social dei clienti: circa il 70%, meno che quasi ovunque.
 
-Circa il 40% di queste agenzie esisteva già prima del 2000.
+Circa il 40% delle agenzie social analizzate esisteva già prima del 2000.
 
 ### La nostra lettura
 
@@ -1712,7 +1712,7 @@ Verona e Bari hanno le agenzie social più anziane, con circa il 40% nate prima 
 
 ### Ufficio stampa e PR a Verona
 
-A Verona la keyword «ufficio stampa verona» ha su Google circa 20 ricerche al mese. L'ufficio stampa è nell'offerta di 10 agenzie veronesi su 86: circa il 10%, una delle quote più basse delle dieci città.
+A Verona la keyword «ufficio stampa verona» ha su Google circa 20 ricerche al mese. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), l'ufficio stampa è nell'offerta di 10 delle 86 agenzie veronesi analizzate: circa il 10%, una delle quote più basse delle dieci città.
 
 Solo quattro dichiarano i propri clienti, e con quattro casi non si fanno statistiche.
 
@@ -1724,7 +1724,7 @@ Avendo la città grandi fiere internazionali, con uffici stampa propri che lavor
 
 ### I confronti
 
-A Milano e Bologna offre ufficio stampa circa il 25% delle agenzie; a Verona meno della metà, circa il 10%.
+A Milano e Bologna offre ufficio stampa circa il 25% delle agenzie analizzate; a Verona meno della metà, circa il 10%.
 
 ### Ufficio stampa e imprese veronesi
 
@@ -1740,7 +1740,7 @@ A Milano e Bologna offre ufficio stampa circa il 25% delle agenzie; a Verona men
 
 ### La SEO a Verona
 
-A Verona la keyword «agenzia seo verona» viene cercata su Google in media 90 volte al mese. Delle 86 agenzie veronesi della rilevazione, 53 offrono SEO: circa il 60%.
+A Verona la keyword «agenzia seo verona» viene cercata su Google in media 90 volte al mese. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 53 delle 86 agenzie veronesi analizzate offrono SEO: circa il 60%.
 
 Sono le agenzie SEO più anziane delle dieci città: circa il 40% esisteva già prima del 2000, l'età media è di circa 25 anni.
 
@@ -1770,7 +1770,7 @@ Verona ha agenzie SEO molto più anziane di Padova (circa il 40% nate prima del 
 
 ### Video e foto a Verona
 
-A Verona le keyword «casa di produzione video verona» e «fotografo aziendale verona» non hanno un volume di ricerca misurabile su Google. Delle 86 agenzie veronesi della rilevazione, 40 producono video e foto: circa il 45%.
+A Verona le keyword «casa di produzione video verona» e «fotografo aziendale verona» non hanno un volume di ricerca misurabile su Google. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 40 delle 86 agenzie veronesi analizzate producono video e foto: circa il 45%.
 
 Sono le agenzie video più anziane delle dieci città: circa il 55% esisteva prima del 2000, con un'età media di circa 27 anni.
 
@@ -1800,15 +1800,15 @@ Verona ha agenzie video molto più anziane di Torino (circa il 55% nate prima de
 
 ### La comunicazione a Roma
 
-A Roma la keyword «agenzia comunicazione roma» viene cercata su Google in media 880 volte al mese, quanto a Torino. Delle 117 agenzie romane analizzate da AgenziaGiusta.it, 81 offrono comunicazione: circa il 70%.
+A Roma la keyword «agenzia comunicazione roma» viene cercata su Google in media 880 volte al mese, quanto a Torino. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 81 delle 117 agenzie romane analizzate offrono comunicazione: circa il 70%.
 
-Le agenzie di comunicazione romane hanno come clienti principali le piccole e medie imprese (circa il 55%), ma circa il 15% ha come clienti principali i grandi marchi. Il mercato si è formato soprattutto tra il 2000 e il 2010, quando è nato circa il 45% delle agenzie.
+Le agenzie di comunicazione romane hanno come clienti principali le piccole e medie imprese (circa il 55%), ma circa il 15% ha come clienti principali i grandi marchi. Il mercato si è formato soprattutto tra il 2000 e il 2010, quando è nato circa il 45% delle agenzie di comunicazione analizzate.
 
 ### La nostra lettura
 
 A Roma la comunicazione non è la porta d'ingresso principale: «web agency roma» viene cercata quasi tre volte di più. La keyword della comunicazione pesa circa il 15% delle ricerche di agenzie in città, come a Milano, ma per un motivo diverso: a Milano la domanda si divide tra molti servizi, a Roma si concentra sul sito.
 
-Partendo così spesso dal sito, è probabile che molte imprese romane arrivino alla comunicazione dopo, quando il sito è fatto e serve qualcuno che lo faccia vivere. È un'ipotesi che trova riscontro nell'offerta: a Roma circa il 90% delle agenzie che offrono comunicazione gestisce anche i social e circa l'85% realizza siti.
+Partendo così spesso dal sito, è probabile che molte imprese romane arrivino alla comunicazione dopo, quando il sito è fatto e serve qualcuno che lo faccia vivere. È un'ipotesi che trova riscontro nell'offerta: a Roma circa il 90% delle agenzie analizzate che offrono comunicazione gestisce anche i social e circa l'85% realizza siti.
 
 Il costo per clic, 2,95 euro stimati, è il più alto delle dieci città per questa ricerca. Su una keyword che non è la principale, è un segnale di quante agenzie cercano clienti online in un mercato molto affollato.
 
@@ -1816,7 +1816,7 @@ Il costo per clic, 2,95 euro stimati, è il più alto delle dieci città per que
 
 Rispetto a Milano, Roma ha il doppio delle agenzie di comunicazione orientate alle PMI, circa il 55% contro circa il 25%, e la metà di quelle che lavorano soprattutto con grandi marchi. Rispetto a Napoli ha più grandi clienti: circa il 15% contro meno del 5%.
 
-È anche uno dei mercati più giovani: solo circa il 15% delle agenzie di comunicazione romane esisteva prima del 2000, contro circa il 45% di Milano.
+È anche uno dei mercati più giovani: solo circa il 15% delle agenzie di comunicazione romane analizzate esisteva prima del 2000, contro circa il 45% di Milano.
 
 ### La comunicazione e le imprese romane
 
@@ -1832,9 +1832,9 @@ Rispetto a Milano, Roma ha il doppio delle agenzie di comunicazione orientate al
 
 ### La pubblicità a Roma
 
-Per la keyword «agenzia pubblicitaria roma» Google indica in media 390 ricerche al mese. La pubblicità è nell'offerta di 48 agenzie romane su 117: circa il 40%.
+Per la keyword «agenzia pubblicitaria roma» Google indica in media 390 ricerche al mese. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), la pubblicità è nell'offerta di 48 delle 117 agenzie romane analizzate: circa il 40%.
 
-È un mercato nato in gran parte tra il 2000 e il 2010, quando è stato fondato circa il 60% delle agenzie pubblicitarie romane: nessun'altra città, tra quelle con abbastanza agenzie per calcolarlo, ha una quota così alta in quel decennio.
+È un mercato nato in gran parte tra il 2000 e il 2010, quando è stato fondato circa il 60% delle agenzie pubblicitarie romane analizzate: nessun'altra città, tra quelle con abbastanza agenzie per calcolarlo, ha una quota così alta in quel decennio.
 
 ### La nostra lettura
 
@@ -1864,9 +1864,9 @@ Rispetto a Napoli, che ha un mercato nato nello stesso periodo, Roma ha più gra
 
 ### Il marketing a Roma
 
-Google stima per la keyword «agenzia marketing roma» una media di 480 ricerche al mese. Delle 117 agenzie romane che abbiamo esaminato, 54 si occupano di marketing: circa il 45%, la quota più alta insieme a Padova.
+Google stima per la keyword «agenzia marketing roma» una media di 480 ricerche al mese. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 54 delle 117 agenzie romane analizzate si occupano di marketing: circa il 45%, la quota più alta insieme a Padova.
 
-Circa il 60% di queste agenzie si rivolge soprattutto a imprese di piccola e media dimensione. Circa la metà delle agenzie è stata fondata nel primo decennio degli anni 2000.
+Circa il 60% delle agenzie di marketing analizzate si rivolge soprattutto a imprese di piccola e media dimensione. Circa la metà delle agenzie è stata fondata nel primo decennio degli anni 2000.
 
 ### La nostra lettura
 
@@ -1878,7 +1878,7 @@ Per un'azienda romana conviene chiedere a queste agenzie risultati misurabili gi
 
 ### I confronti
 
-Le piccole imprese contano molto per il marketing romano: sono la clientela principale di circa il 60% delle agenzie, il doppio di Milano (circa 30%). I grandi marchi restano pochi, circa il 10%, ma a Napoli mancano del tutto.
+Le piccole imprese contano molto per il marketing romano: sono la clientela principale di circa il 60% delle agenzie di marketing analizzate, il doppio di Milano (circa 30%). I grandi marchi restano pochi, circa il 10%, ma a Napoli mancano del tutto.
 
 ### Il marketing e le imprese romane
 
@@ -1894,7 +1894,7 @@ Le piccole imprese contano molto per il marketing romano: sono la clientela prin
 
 ### I centri media a Roma
 
-A Roma la keyword «centro media roma» raccoglie su Google appena una decina di ricerche al mese. Tra le 117 agenzie romane analizzate, 15 offrono la pianificazione degli spazi pubblicitari: circa il 15%.
+A Roma la keyword «centro media roma» raccoglie su Google appena una decina di ricerche al mese. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 15 delle 117 agenzie romane analizzate offrono la pianificazione degli spazi pubblicitari: circa il 15%.
 
 Le agenzie che dichiarano con chi lavorano sono dieci: un numero piccolo, ma con un segnale chiaro, perché circa il 40% ha come clienti principali i grandi marchi.
 
@@ -1922,7 +1922,7 @@ Roma ha la stessa quota di agenzie media di Milano, circa il 15%, ma le ricerche
 
 ### Le web agency a Roma
 
-La keyword «web agency roma» ha su Google in media 2.400 ricerche al mese: è di gran lunga la ricerca di agenzie più frequente delle dieci città. Delle 117 agenzie romane della rilevazione, 105 realizzano siti: circa il 90%.
+La keyword «web agency roma» ha su Google in media 2.400 ricerche al mese: è di gran lunga la ricerca di agenzie più frequente delle dieci città. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 105 delle 117 agenzie romane analizzate realizzano siti: circa il 90%.
 
 Circa il 60% lavora soprattutto con piccole e medie imprese e circa il 10% con grandi marchi.
 
@@ -1936,7 +1936,7 @@ Partendo dal sito, è probabile che le imprese romane scelgano la web agency anc
 
 ### I confronti
 
-Roma ha più del triplo delle ricerche di Milano, ma meno grandi clienti: circa il 10% delle web agency contro circa il 20%. Rispetto a Napoli ha meno agenzie orientate alle PMI (circa il 60% contro circa il 70%).
+Roma ha più del triplo delle ricerche di Milano, ma meno grandi clienti: circa il 10% delle web agency analizzate contro circa il 20%. Rispetto a Napoli ha meno agenzie orientate alle PMI (circa il 60% contro circa il 70%).
 
 ### Le web agency e le imprese romane
 
@@ -1952,7 +1952,7 @@ Roma ha più del triplo delle ricerche di Milano, ma meno grandi clienti: circa 
 
 ### Il web marketing a Roma
 
-La keyword «agenzia web marketing roma» ha su Google in media 170 ricerche al mese, il volume più alto delle dieci città. Delle 117 agenzie romane della rilevazione, 101 offrono web marketing: circa l'85%, anche questa la quota più alta.
+La keyword «agenzia web marketing roma» ha su Google in media 170 ricerche al mese, il volume più alto delle dieci città. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 101 delle 117 agenzie romane analizzate offrono web marketing: circa l'85%, anche questa la quota più alta.
 
 Circa il 60% ha come clienti principali le piccole e medie imprese, circa il 10% soprattutto con grandi marchi.
 
@@ -1982,13 +1982,13 @@ Roma ha più ricerche e un costo per clic più alto di Milano (110 ricerche, 7,0
 
 ### Grafica e branding a Roma
 
-A Roma la keyword «agenzia grafica roma» ha su Google in media 90 ricerche al mese, «agenzia branding roma» una decina. Delle 117 agenzie romane della rilevazione, 85 offrono grafica e branding: circa il 75%.
+A Roma la keyword «agenzia grafica roma» ha su Google in media 90 ricerche al mese, «agenzia branding roma» una decina. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 85 delle 117 agenzie romane analizzate offrono grafica e branding: circa il 75%.
 
 Circa il 55% lavora in prevalenza per aziende piccole e medie, circa il 15% soprattutto con grandi marchi. Solo circa il 10% esisteva prima del 2000.
 
 ### La nostra lettura
 
-A Roma la grafica è un mestiere del primo web: circa il 50% delle agenzie è stato fondato tra il 2000 e il 2010, e circa il 90% offre anche siti e social.
+A Roma la grafica è un mestiere del primo web: circa il 50% delle agenzie di grafica analizzate è stato fondato tra il 2000 e il 2010, e circa il 90% offre anche siti e social.
 
 Essendo nate quando grafica e web andavano già insieme, è probabile che le agenzie romane vendano l'identità visiva come parte di un progetto digitale, con logo, sito e profili social realizzati insieme. È solo un'ipotesi, compatibile con l'età e con l'offerta.
 
@@ -2012,7 +2012,7 @@ Roma ha agenzie di grafica molto più giovani di Milano (circa il 10% nate prima
 
 ### Le agenzie creative a Roma
 
-A Roma la keyword «agenzia creativa roma» viene cercata su Google in media 140 volte al mese. Delle 117 agenzie romane della rilevazione, 48 si presentano come creative: circa il 40%.
+A Roma la keyword «agenzia creativa roma» viene cercata su Google in media 140 volte al mese. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 48 delle 117 agenzie romane analizzate si presentano come creative: circa il 40%.
 
 Circa il 50% si rivolge soprattutto a imprese di piccola e media dimensione, circa il 20% soprattutto con grandi marchi. Circa il 55% ha aperto nel decennio 2000-2010.
 
@@ -2022,7 +2022,7 @@ Roma è la seconda città per ricerche di agenzie creative dopo Milano, con un c
 
 Avendo in città il cinema, la televisione e molte istituzioni culturali, è probabile che a Roma la creatività sia legata anche all'audiovisivo e agli eventi, oltre che alla pubblicità. Si tratta di un'ipotesi, che si accorda con la quota di grandi clienti, più alta che in quasi tutte le altre città.
 
-Circa il 90% delle agenzie creative romane gestisce anche i social e circa il 90% fa grafica.
+Circa il 90% delle agenzie creative romane analizzate gestisce anche i social e circa il 90% fa grafica.
 
 ### I confronti
 
@@ -2042,7 +2042,7 @@ Rispetto a Milano, Roma ha molte più agenzie creative orientate alle PMI (circa
 
 ### I social a Roma
 
-A Roma la keyword «agenzia social media roma» ha su Google circa 20 ricerche al mese. Delle 117 agenzie romane della rilevazione, 104 gestiscono i social: circa il 90%, la quota più alta delle dieci città.
+A Roma la keyword «agenzia social media roma» ha su Google circa 20 ricerche al mese. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 104 delle 117 agenzie romane analizzate gestiscono i social: circa il 90%, la quota più alta delle dieci città.
 
 Circa il 55% ha una clientela fatta soprattutto di PMI, circa il 15% soprattutto con grandi marchi.
 
@@ -2072,9 +2072,9 @@ Roma ha più agenzie social di Milano (circa il 90% contro circa l'80%) e più o
 
 ### Ufficio stampa e PR a Roma
 
-A Roma la keyword «ufficio stampa roma» ha su Google in media 110 ricerche al mese, «agenzia pr roma» 30. L'ufficio stampa è nell'offerta di 26 agenzie romane su 117: circa il 20%.
+A Roma la keyword «ufficio stampa roma» ha su Google in media 110 ricerche al mese, «agenzia pr roma» 30. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), l'ufficio stampa è nell'offerta di 26 delle 117 agenzie romane analizzate: circa il 20%.
 
-Circa il 25% lavora in prevalenza per grandi aziende. Circa il 65% di queste agenzie è stato fondato tra il 2000 e il 2010.
+Circa il 25% lavora in prevalenza per grandi aziende. Circa il 65% delle agenzie analizzate che offrono ufficio stampa è stato fondato tra il 2000 e il 2010.
 
 ### La nostra lettura
 
@@ -2086,7 +2086,7 @@ Quasi tutte queste agenzie gestiscono anche i social (circa il 95%) e realizzano
 
 ### I confronti
 
-Rispetto a Milano, Roma ha meno ricerche per «PR» e più per «ufficio stampa», e un mercato più giovane: circa il 10% delle agenzie esisteva prima del 2000.
+Rispetto a Milano, Roma ha meno ricerche per «PR» e più per «ufficio stampa», e un mercato più giovane: circa il 10% delle agenzie analizzate che offrono ufficio stampa esisteva prima del 2000.
 
 ### Ufficio stampa e imprese romane
 
@@ -2102,7 +2102,7 @@ Rispetto a Milano, Roma ha meno ricerche per «PR» e più per «ufficio stampa�
 
 ### La SEO a Roma
 
-A Roma la keyword «agenzia seo roma» viene cercata su Google in media 390 volte al mese, quanto a Milano, con un picco insolito ad agosto. Delle 117 agenzie romane della rilevazione, 87 offrono SEO: circa il 75%, la quota più alta insieme a Padova.
+A Roma la keyword «agenzia seo roma» viene cercata su Google in media 390 volte al mese, quanto a Milano, con un picco insolito ad agosto. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 87 delle 117 agenzie romane analizzate offrono SEO: circa il 75%, la quota più alta insieme a Padova.
 
 Circa il 55% conta soprattutto, tra i clienti, le piccole e medie imprese.
 
@@ -2132,7 +2132,7 @@ Rispetto a Milano, Roma ha più agenzie che offrono SEO (circa il 75% contro cir
 
 ### Video e foto a Roma
 
-A Roma le keyword «casa di produzione video roma» e «fotografo aziendale roma» hanno su Google volumi minimi, una decina di ricerche al mese al massimo. Delle 117 agenzie romane della rilevazione, 69 producono video e foto: circa il 60%, la quota più alta delle dieci città.
+A Roma le keyword «casa di produzione video roma» e «fotografo aziendale roma» hanno su Google volumi minimi, una decina di ricerche al mese al massimo. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 69 delle 117 agenzie romane analizzate producono video e foto: circa il 60%, la quota più alta delle dieci città.
 
 Circa il 50% lavora in prevalenza per aziende piccole e medie, circa il 15% con grandi marchi.
 
@@ -2162,9 +2162,9 @@ Rispetto a Milano, Roma ha più agenzie che producono video (circa il 60% contro
 
 ### La comunicazione a Firenze
 
-A Firenze la keyword «agenzia comunicazione firenze» viene cercata su Google in media 320 volte al mese, meno che nelle altre città del Centro-Nord. Delle 86 agenzie fiorentine analizzate da AgenziaGiusta.it, 61 offrono comunicazione: circa il 70%.
+A Firenze la keyword «agenzia comunicazione firenze» viene cercata su Google in media 320 volte al mese, meno che nelle altre città del Centro-Nord. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 61 delle 86 agenzie fiorentine analizzate offrono comunicazione: circa il 70%.
 
-È un mercato con una parte storica e una recente: circa il 35% delle agenzie esisteva già prima del 2000, ma circa il 40% è arrivato nel decennio successivo, tra il 2011 e il 2020: come a Torino, una nuova generazione di agenzie si è aggiunta a quelle storiche.
+È un mercato con una parte storica e una recente: circa il 35% delle agenzie di comunicazione analizzate esisteva già prima del 2000, ma circa il 40% è arrivato nel decennio successivo, tra il 2011 e il 2020: come a Torino, una nuova generazione di agenzie si è aggiunta a quelle storiche.
 
 ### La nostra lettura
 
@@ -2174,9 +2174,9 @@ Avendo un tessuto fatto di piccoli laboratori, alberghi e studi professionali, �
 
 ### I confronti
 
-Sulla clientela Firenze sta nel gruppo del Centro-Nord: circa il 40% delle agenzie di comunicazione serve in prevalenza PMI e circa il 10% soprattutto con grandi marchi, valori vicini a Bologna e Torino.
+Sulla clientela Firenze sta nel gruppo del Centro-Nord: circa il 40% delle agenzie di comunicazione analizzate serve in prevalenza PMI e circa il 10% soprattutto con grandi marchi, valori vicini a Bologna e Torino.
 
-L'offerta è centrata su grafica (circa l'85%) e siti (circa l'80%), e meno sui social rispetto a Padova e Roma, dove circa il 90% delle agenzie di comunicazione li gestisce.
+L'offerta è centrata su grafica (circa l'85%) e siti (circa l'80%), e meno sui social rispetto a Padova e Roma, dove circa il 90% delle agenzie di comunicazione analizzate li gestisce.
 
 ### La comunicazione e le imprese fiorentine
 
@@ -2192,7 +2192,7 @@ L'offerta è centrata su grafica (circa l'85%) e siti (circa l'80%), e meno sui 
 
 ### La pubblicità a Firenze
 
-Per la keyword «agenzia pubblicitaria firenze» Google indica in media 110 ricerche al mese. La pubblicità è nell'offerta di 31 agenzie fiorentine su 86: circa il 35%.
+Per la keyword «agenzia pubblicitaria firenze» Google indica in media 110 ricerche al mese. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), la pubblicità è nell'offerta di 31 delle 86 agenzie fiorentine analizzate: circa il 35%.
 
 Sul tipo di clienti abbiamo dati per diciotto agenzie: circa il 45% ha come clienti principali le PMI, circa il 15% soprattutto con grandi marchi.
 
@@ -2224,7 +2224,7 @@ L'offerta è centrata su grafica (circa l'80%) e siti (circa il 75%), meno integ
 
 ### Il marketing a Firenze
 
-Google stima per la keyword «agenzia marketing firenze» una media di 140 ricerche al mese. Delle 86 agenzie fiorentine della rilevazione di AgenziaGiusta.it, solo 22 dichiarano servizi di marketing: circa il 25%, la quota più bassa delle dieci città.
+Google stima per la keyword «agenzia marketing firenze» una media di 140 ricerche al mese. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), solo 22 delle 86 agenzie fiorentine analizzate dichiarano servizi di marketing: circa il 25%, la quota più bassa delle dieci città.
 
 Le agenzie con clienti indicati sono diciannove: circa il 70% lavora soprattutto con piccole e medie imprese, nessuna soprattutto con grandi marchi.
 
@@ -2232,7 +2232,7 @@ Le agenzie con clienti indicati sono diciannove: circa il 70% lavora soprattutto
 
 A Firenze poche agenzie usano l'etichetta «marketing», e quelle che la usano lavorano quasi solo con piccole imprese. È un dato che si basa su numeri piccoli, ma è netto.
 
-Presentandosi come «di marketing» soprattutto agenzie piccole e digitali, è probabile che a Firenze la parola indichi un servizio molto operativo, per negozi, artigiani e strutture turistiche che vogliono più clienti: è un'ipotesi compatibile con l'offerta, con circa il 95% delle agenzie che realizza siti.
+Presentandosi come «di marketing» soprattutto agenzie piccole e digitali, è probabile che a Firenze la parola indichi un servizio molto operativo, per negozi, artigiani e strutture turistiche che vogliono più clienti: è un'ipotesi compatibile con l'offerta, con circa il 95% delle agenzie di marketing analizzate che realizza siti.
 
 Un clic sulla ricerca del marketing costa in media 3,08 euro, quasi un euro più della comunicazione in città (2,21).
 
@@ -2254,7 +2254,7 @@ Firenze ha una quota di agenzie di marketing che servono in prevalenza PMI vicin
 
 ### I centri media a Firenze
 
-«centro media firenze» è una ricerca che su Google quasi non esiste. Delle 86 agenzie fiorentine che abbiamo analizzato, 10 offrono pianificazione e acquisto di spazi, circa il 10%; sui loro clienti abbiamo informazioni solo per quattro, quindi non diamo percentuali.
+«centro media firenze» è una ricerca che su Google quasi non esiste. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 10 delle 86 agenzie fiorentine analizzate offrono pianificazione e acquisto di spazi, circa il 10%; sui loro clienti abbiamo informazioni solo per quattro, quindi non diamo percentuali.
 
 ### La nostra lettura
 
@@ -2280,7 +2280,7 @@ Rispetto a Bologna, che ha circa il doppio di agenzie che pianificano media, Fir
 
 ### Le web agency a Firenze
 
-La keyword «web agency firenze» ha su Google in media 210 ricerche al mese, come a Bologna e Padova. Delle 86 agenzie fiorentine della rilevazione, 70 realizzano siti: circa l'80%.
+La keyword «web agency firenze» ha su Google in media 210 ricerche al mese, come a Bologna e Padova. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 70 delle 86 agenzie fiorentine analizzate realizzano siti: circa l'80%.
 
 Circa il 55% lavora in prevalenza per aziende piccole e medie; quasi nessuna con grandi marchi.
 
@@ -2308,7 +2308,7 @@ Rispetto a Bologna, Firenze ha la stessa domanda e un costo per clic molto più 
 
 ### Il web marketing a Firenze
 
-La keyword «agenzia web marketing firenze» ha su Google in media 30 ricerche al mese. Delle 86 agenzie fiorentine della rilevazione, 58 offrono web marketing: circa il 65%, la quota più bassa delle dieci città.
+La keyword «agenzia web marketing firenze» ha su Google in media 30 ricerche al mese. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 58 delle 86 agenzie fiorentine analizzate offrono web marketing: circa il 65%, la quota più bassa delle dieci città.
 
 Circa il 50% si rivolge soprattutto a imprese di piccola e media dimensione.
 
@@ -2338,7 +2338,7 @@ Rispetto a Bologna, Firenze ha meno agenzie che offrono web marketing (circa il 
 
 ### Grafica e branding a Firenze
 
-La keyword «agenzia grafica firenze» ha su Google circa 30 ricerche al mese, con un picco insolito ad agosto. Delle 86 agenzie fiorentine della rilevazione, 65 offrono grafica e branding: circa il 75%.
+La keyword «agenzia grafica firenze» ha su Google circa 30 ricerche al mese, con un picco insolito ad agosto. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 65 delle 86 agenzie fiorentine analizzate offrono grafica e branding: circa il 75%.
 
 Circa il 50% ha una clientela fatta soprattutto di PMI.
 
@@ -2366,7 +2366,7 @@ Firenze ha una clientela simile a Bologna, con circa il 50% di agenzie di grafic
 
 ### Le agenzie creative a Firenze
 
-A Firenze la keyword «agenzia creativa firenze» viene cercata su Google circa 30 volte al mese. Delle 86 agenzie fiorentine della rilevazione, 31 si presentano come creative: circa il 35%.
+A Firenze la keyword «agenzia creativa firenze» viene cercata su Google circa 30 volte al mese. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 31 delle 86 agenzie fiorentine analizzate si presentano come creative: circa il 35%.
 
 Quelle che indicano i propri clienti sono diciannove: circa il 35% conta soprattutto, tra i clienti, le PMI, circa il 15% con grandi marchi.
 
@@ -2394,7 +2394,7 @@ Firenze è vicina a Bologna per quota di agenzie creative (circa il 35%) e per c
 
 ### I social a Firenze
 
-A Firenze la keyword «agenzia social media firenze» conta su Google una decina di ricerche mensili. Delle 86 agenzie fiorentine della rilevazione, 62 gestiscono i social: circa il 70%, una delle quote più basse delle dieci città.
+A Firenze la keyword «agenzia social media firenze» conta su Google una decina di ricerche mensili. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 62 delle 86 agenzie fiorentine analizzate gestiscono i social: circa il 70%, una delle quote più basse delle dieci città.
 
 Circa il 50% ha come clienti principali le piccole e medie imprese.
 
@@ -2422,7 +2422,7 @@ Firenze e Verona hanno la quota più bassa di agenzie che gestiscono social, cir
 
 ### Ufficio stampa e PR a Firenze
 
-A Firenze la keyword «ufficio stampa firenze» ha su Google circa 20 ricerche al mese. L'ufficio stampa è nell'offerta di 7 agenzie fiorentine su 86: circa il 10%.
+A Firenze la keyword «ufficio stampa firenze» ha su Google circa 20 ricerche al mese. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), l'ufficio stampa è nell'offerta di 7 delle 86 agenzie fiorentine analizzate: circa il 10%.
 
 Sulla clientela i casi sono sei, troppo pochi per qualunque percentuale.
 
@@ -2450,7 +2450,7 @@ Verona ha la stessa quota di agenzie con ufficio stampa, circa il 10%, ma lì gl
 
 ### La SEO a Firenze
 
-A Firenze la keyword «agenzia seo firenze» viene cercata su Google in media 90 volte al mese. Delle 86 agenzie fiorentine della rilevazione, 51 offrono SEO: circa il 60%.
+A Firenze la keyword «agenzia seo firenze» viene cercata su Google in media 90 volte al mese. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 51 delle 86 agenzie fiorentine analizzate offrono SEO: circa il 60%.
 
 Circa il 60% si rivolge soprattutto a imprese di piccola e media dimensione; nessuna soprattutto con grandi marchi.
 
@@ -2478,7 +2478,7 @@ Rispetto a Verona, con lo stesso volume di ricerche, a Firenze nessuno paga per 
 
 ### Video e foto a Firenze
 
-Su Google nessuno cerca, in modo misurabile, «casa di produzione video firenze» o «fotografo aziendale firenze». Delle 86 agenzie fiorentine analizzate, 38 offrono comunque riprese e fotografia ai clienti, circa il 45%.
+Su Google nessuno cerca, in modo misurabile, «casa di produzione video firenze» o «fotografo aziendale firenze». Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 38 delle 86 agenzie fiorentine analizzate offrono comunque riprese e fotografia ai clienti, circa il 45%.
 
 Circa il 45% ha una clientela fatta soprattutto di PMI, circa il 10% con grandi marchi.
 
@@ -2508,9 +2508,9 @@ Firenze ha la stessa quota di agenzie video di Milano e Verona, circa il 45%, e 
 
 ### La comunicazione a Napoli
 
-A Napoli la keyword «agenzia comunicazione napoli» viene cercata su Google in media 480 volte al mese, con il picco a gennaio. Delle 95 agenzie napoletane analizzate da AgenziaGiusta.it, 65 offrono comunicazione: circa il 70%.
+A Napoli la keyword «agenzia comunicazione napoli» viene cercata su Google in media 480 volte al mese, con il picco a gennaio. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 65 delle 95 agenzie napoletane analizzate offrono comunicazione: circa il 70%.
 
-Il mercato è nato soprattutto con il web: circa il 50% delle agenzie di comunicazione napoletane è stato fondato tra il 2000 e il 2010, solo circa il 15% esisteva prima.
+Il mercato è nato soprattutto con il web: circa il 50% delle agenzie di comunicazione napoletane analizzate è stato fondato tra il 2000 e il 2010, solo circa il 15% esisteva prima.
 
 ### La nostra lettura
 
@@ -2540,9 +2540,9 @@ Napoli forma con Bari e Palermo il gruppo delle città dove le agenzie di comuni
 
 ### La pubblicità a Napoli
 
-Per la keyword «agenzia pubblicitaria napoli» Google indica in media 140 ricerche al mese. La pubblicità è nell'offerta di 40 agenzie napoletane su 95: circa il 40%.
+Per la keyword «agenzia pubblicitaria napoli» Google indica in media 140 ricerche al mese. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), la pubblicità è nell'offerta di 40 delle 95 agenzie napoletane analizzate: circa il 40%.
 
-Circa il 65% di queste agenzie conta soprattutto, tra i clienti, le piccole e medie imprese, un primato tra le dieci città, e circa la metà è stata fondata nel primo decennio degli anni 2000.
+Circa il 65% delle agenzie pubblicitarie analizzate conta soprattutto, tra i clienti, le piccole e medie imprese, un primato tra le dieci città, e circa la metà è stata fondata nel primo decennio degli anni 2000.
 
 ### La nostra lettura
 
@@ -2572,7 +2572,7 @@ Le agenzie pubblicitarie napoletane sono le più legate al sito: circa il 90% re
 
 ### Il marketing a Napoli
 
-Google stima per la keyword «agenzia marketing napoli» una media di 210 ricerche al mese. Delle 95 agenzie napoletane che abbiamo esaminato, 32 si occupano di marketing: circa il 35%.
+Google stima per la keyword «agenzia marketing napoli» una media di 210 ricerche al mese. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 32 delle 95 agenzie napoletane analizzate si occupano di marketing: circa il 35%.
 
 Circa il 75% lavora in prevalenza per aziende piccole e medie, la quota più alta delle dieci città, e circa il 50% è nato tra il 2011 e il 2020.
 
@@ -2602,7 +2602,7 @@ Rispetto a Roma, Napoli ha più agenzie di marketing che servono in prevalenza P
 
 ### I centri media a Napoli
 
-La keyword «centro media napoli» non arriva a un volume misurabile su Google. Delle 95 agenzie napoletane della rilevazione, 10 dichiarano di acquistare spazi pubblicitari per i clienti; ne conosciamo i clienti solo per sette, un numero che non permette percentuali.
+La keyword «centro media napoli» non arriva a un volume misurabile su Google. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 10 delle 95 agenzie napoletane analizzate dichiarano di acquistare spazi pubblicitari per i clienti; ne conosciamo i clienti solo per sette, un numero che non permette percentuali.
 
 ### La nostra lettura
 
@@ -2628,7 +2628,7 @@ Rispetto a Roma, a Napoli la pianificazione è più digitale e meno legata ai gr
 
 ### Le web agency a Napoli
 
-La keyword «web agency napoli» ha su Google in media 390 ricerche al mese. Delle 95 agenzie napoletane della rilevazione, 88 realizzano siti: circa il 95%, un primato tra le dieci città.
+La keyword «web agency napoli» ha su Google in media 390 ricerche al mese. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 88 delle 95 agenzie napoletane analizzate realizzano siti: circa il 95%, un primato tra le dieci città.
 
 Circa il 70% ha una clientela fatta soprattutto di PMI e nessuna soprattutto con grandi marchi. Circa il 55% ha aperto nel decennio 2000-2010.
 
@@ -2658,7 +2658,7 @@ Napoli ha la percentuale più alta di web agency delle dieci città e il costo p
 
 ### Il web marketing a Napoli
 
-La keyword «agenzia web marketing napoli» si ferma su Google a circa 20 ricerche al mese. Delle 95 agenzie napoletane della rilevazione, 77 offrono web marketing: circa l'80%.
+La keyword «agenzia web marketing napoli» si ferma su Google a circa 20 ricerche al mese. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 77 delle 95 agenzie napoletane analizzate offrono web marketing: circa l'80%.
 
 Circa il 75% lavora soprattutto con piccole e medie imprese e nessuna soprattutto con grandi marchi. Solo circa il 10% esisteva prima del 2000.
 
@@ -2688,7 +2688,7 @@ Napoli e Bari hanno la quota più alta di agenzie di web marketing con una clien
 
 ### Grafica e branding a Napoli
 
-La keyword «agenzia grafica napoli» ha su Google circa 20 ricerche al mese. Delle 95 agenzie napoletane della rilevazione, 77 offrono grafica e branding: circa l'80%, il valore più alto tra le dieci città insieme a Bari.
+La keyword «agenzia grafica napoli» ha su Google circa 20 ricerche al mese. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 77 delle 95 agenzie napoletane analizzate offrono grafica e branding: circa l'80%, il valore più alto tra le dieci città insieme a Bari.
 
 Circa il 65% ha come clienti principali le piccole e medie imprese.
 
@@ -2716,7 +2716,7 @@ Napoli e Bari hanno la stessa quota di agenzie che offrono grafica, circa l'80%,
 
 ### Le agenzie creative a Napoli
 
-A Napoli la keyword «agenzia creativa napoli» non ha un volume di ricerca misurabile su Google. Delle 95 agenzie napoletane della rilevazione, 33 si presentano come creative: circa il 35%.
+A Napoli la keyword «agenzia creativa napoli» non ha un volume di ricerca misurabile su Google. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 33 delle 95 agenzie napoletane analizzate si presentano come creative: circa il 35%.
 
 Circa il 60% lavora in prevalenza per aziende piccole e medie, circa il 5% con grandi marchi.
 
@@ -2744,7 +2744,7 @@ Rispetto a Roma, Napoli ha più agenzie creative orientate alle PMI (circa il 60
 
 ### I social a Napoli
 
-A Napoli la keyword «agenzia social media napoli» ha su Google circa 10 ricerche al mese, troppo poche per leggerci una tendenza. Eppure 79 delle 95 agenzie napoletane della rilevazione gestiscono i social, circa l'85%: è uno dei servizi più diffusi in città.
+A Napoli la keyword «agenzia social media napoli» ha su Google circa 10 ricerche al mese, troppo poche per leggerci una tendenza. Eppure, secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 79 delle 95 agenzie napoletane analizzate gestiscono i social, circa l'85%: è uno dei servizi più diffusi in città.
 
 Le agenzie che lo offrono lavorano quasi solo con piccole e medie imprese: circa il 70% le indica come clientela principale e nessuna dichiara di lavorare soprattutto con grandi marchi. Più della metà, circa il 55%, è nata tra il 2000 e il 2010.
 
@@ -2758,7 +2758,7 @@ C'è poi un limite del dato. Molti negozi e piccole imprese affidano i social a 
 
 ### I confronti
 
-Napoli ha, con Bari e Palermo, il maggior numero, in proporzione, di agenzie social che hanno come clienti principali le piccole e medie imprese, circa il 70%, contro circa il 30% di Milano. Il mercato napoletano è anche tra i più giovani: circa il 10% delle agenzie social esisteva prima del 2000, contro circa il 40% di Bari e di Verona.
+Napoli ha, con Bari e Palermo, il maggior numero, in proporzione, di agenzie social che hanno come clienti principali le piccole e medie imprese, circa il 70%, contro circa il 30% di Milano. Il mercato napoletano è anche tra i più giovani: circa il 10% delle agenzie social analizzate esisteva prima del 2000, contro circa il 40% di Bari e di Verona.
 
 Il legame con il sito è il più stretto delle dieci città: quasi tutte le agenzie social napoletane realizzano anche siti, contro circa l'80% di Milano, dove i social sono più spesso un servizio specialistico.
 
@@ -2776,7 +2776,7 @@ Il legame con il sito è il più stretto delle dieci città: quasi tutte le agen
 
 ### Ufficio stampa e PR a Napoli
 
-A Napoli la keyword «ufficio stampa napoli» ha su Google circa 30 ricerche al mese. L'ufficio stampa è nell'offerta di 14 agenzie napoletane su 95: circa il 15%.
+A Napoli la keyword «ufficio stampa napoli» ha su Google circa 30 ricerche al mese. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), l'ufficio stampa è nell'offerta di 14 delle 95 agenzie napoletane analizzate: circa il 15%.
 
 Solo sei di queste indicano con che clienti lavorano: non bastano per una percentuale.
 
@@ -2804,7 +2804,7 @@ A Roma l'ufficio stampa è legato ai media nazionali; a Napoli resta soprattutto
 
 ### La SEO a Napoli
 
-A Napoli la keyword «agenzia seo napoli» viene cercata su Google in media 90 volte al mese. Delle 95 agenzie napoletane della rilevazione, 66 offrono SEO: circa il 70%.
+A Napoli la keyword «agenzia seo napoli» viene cercata su Google in media 90 volte al mese. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 66 delle 95 agenzie napoletane analizzate offrono SEO: circa il 70%.
 
 Circa l'80% lavora soprattutto con piccole e medie imprese, un primato tra le dieci città. Quasi nessuna esisteva prima del 2000: circa il 60% ha aperto nel decennio 2000-2010.
 
@@ -2834,7 +2834,7 @@ Napoli ha la clientela più orientata alle PMI tra le agenzie SEO delle dieci ci
 
 ### Video e foto a Napoli
 
-Le ricerche «casa di produzione video napoli» e «fotografo aziendale napoli» restano sotto la soglia che Google misura. Circa il 50% delle agenzie napoletane analizzate, 47 su 95, offre però riprese e servizi fotografici, e per circa il 60% di queste i clienti principali sono piccole e medie imprese.
+Le ricerche «casa di produzione video napoli» e «fotografo aziendale napoli» restano sotto la soglia che Google misura. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), però, circa il 50% delle agenzie napoletane analizzate, 47 su 95, offre riprese e servizi fotografici, e per circa il 60% di queste i clienti principali sono piccole e medie imprese.
 
 ### La nostra lettura
 
@@ -2862,7 +2862,7 @@ Sulla clientela Napoli sta a metà strada: più piccole imprese che a Roma, dove
 
 ### La comunicazione a Bari
 
-A Bari la keyword «agenzia comunicazione bari» viene cercata su Google in media 390 volte al mese, con il picco a marzo. Delle 80 agenzie baresi analizzate da AgenziaGiusta.it, 61 offrono comunicazione: circa il 75%.
+A Bari la keyword «agenzia comunicazione bari» viene cercata su Google in media 390 volte al mese, con il picco a marzo. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 61 delle 80 agenzie baresi analizzate offrono comunicazione: circa il 75%.
 
 È la città dove le agenzie di comunicazione lavorano di più con piccole e medie imprese, circa il 65%. Sorprende invece l'età: circa il 35% esisteva già prima del 2000, più che a Napoli e Palermo.
 
@@ -2870,13 +2870,13 @@ A Bari la keyword «agenzia comunicazione bari» viene cercata su Google in medi
 
 A Bari la ricerca di un'agenzia passa quasi tutta da questa keyword: vale circa il 50% delle ricerche di agenzie in città, il valore più alto tra le dieci città. Le altre ricerche sono poche: «agenzia marketing bari» si ferma a 170 al mese, «web agency bari» a 90.
 
-Concentrandosi la domanda su una sola ricerca, è probabile che a Bari «agenzia di comunicazione» sia il nome con cui si cerca qualunque tipo di agenzia, dal sito ai social. Lo suggerisce anche l'offerta, molto ampia: circa il 90% delle agenzie baresi che offrono comunicazione fa anche grafica e circa l'85% gestisce i social. È un'ipotesi, non un dato.
+Concentrandosi la domanda su una sola ricerca, è probabile che a Bari «agenzia di comunicazione» sia il nome con cui si cerca qualunque tipo di agenzia, dal sito ai social. Lo suggerisce anche l'offerta, molto ampia: circa il 90% delle agenzie baresi analizzate che offrono comunicazione fa anche grafica e circa l'85% gestisce i social. È un'ipotesi, non un dato.
 
 Lo conferma il costo per clic: 2,88 euro stimati, alto per un volume di 390 ricerche. Molte agenzie si contendono la stessa ricerca, perché è quella da cui passano quasi tutti i clienti.
 
 ### I confronti
 
-Rispetto a Napoli, Bari ha una quota simile di agenzie orientate alle PMI (circa il 65% contro circa il 60%), ma un mercato più anziano: circa il 35% delle agenzie esisteva prima del 2000, contro circa il 15% a Napoli.
+Rispetto a Napoli, Bari ha una quota simile di agenzie orientate alle PMI (circa il 65% contro circa il 60%), ma un mercato più anziano: circa il 35% delle agenzie di comunicazione analizzate esisteva prima del 2000, contro circa il 15% a Napoli.
 
 Rispetto a Palermo, che ha meno ricerche, Bari ha un costo per clic molto più alto: 2,88 euro contro 1,63. A Bari la concorrenza online tra agenzie è più forte.
 
@@ -2894,7 +2894,7 @@ Rispetto a Palermo, che ha meno ricerche, Bari ha un costo per clic molto più a
 
 ### La pubblicità a Bari
 
-Per la keyword «agenzia pubblicitaria bari» Google indica in media 90 ricerche al mese, con il picco ad aprile. La pubblicità è nell'offerta di 27 agenzie baresi su 80: circa il 35%.
+Per la keyword «agenzia pubblicitaria bari» Google indica in media 90 ricerche al mese, con il picco ad aprile. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), la pubblicità è nell'offerta di 27 delle 80 agenzie baresi analizzate: circa il 35%.
 
 Le agenzie che dichiarano con chi lavorano sono poche, quindici: circa il 55% si rivolge soprattutto a imprese di piccola e media dimensione.
 
@@ -2926,7 +2926,7 @@ Sulla clientela Bari è vicina a Palermo, con circa il 55% di agenzie con una cl
 
 ### Il marketing a Bari
 
-La keyword «agenzia marketing bari» registra su Google in media 170 ricerche al mese, quasi il doppio di «web agency bari». Delle 80 agenzie baresi che abbiamo esaminato, 28 si occupano di marketing: circa il 35%.
+La keyword «agenzia marketing bari» registra su Google in media 170 ricerche al mese, quasi il doppio di «web agency bari». Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 28 delle 80 agenzie baresi analizzate si occupano di marketing: circa il 35%.
 
 Sul tipo di clienti abbiamo dati per diciannove agenzie: circa il 65% ha una clientela fatta soprattutto di PMI.
 
@@ -2956,7 +2956,7 @@ Bari e Napoli hanno una clientela simile, con molte agenzie che servono in preva
 
 ### I centri media a Bari
 
-Su Google, a Bari, la keyword «centro media bari» non viene cercata in modo misurabile. Delle 80 agenzie baresi analizzate, 9 si occupano anche di acquisto degli spazi; solo quattro indicano i clienti, e sulla clientela non si può dire niente di solido.
+Su Google, a Bari, la keyword «centro media bari» non viene cercata in modo misurabile. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 9 delle 80 agenzie baresi analizzate si occupano anche di acquisto degli spazi; solo quattro indicano i clienti, e sulla clientela non si può dire niente di solido.
 
 ### La nostra lettura
 
@@ -2982,7 +2982,7 @@ Come a Napoli, anche a Bari la pianificazione è un servizio di poche agenzie in
 
 ### Le web agency a Bari
 
-La keyword «web agency bari» ha su Google in media 90 ricerche al mese, il valore più basso delle dieci città, con un picco insolito a luglio. Delle 80 agenzie baresi della rilevazione, 66 realizzano siti: circa l'80%.
+La keyword «web agency bari» ha su Google in media 90 ricerche al mese, il valore più basso delle dieci città, con un picco insolito a luglio. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 66 delle 80 agenzie baresi analizzate realizzano siti: circa l'80%.
 
 Circa il 75% conta soprattutto, tra i clienti, le piccole e medie imprese, un primato tra le dieci città. Circa il 40% esisteva già prima del 2000.
 
@@ -3012,7 +3012,7 @@ Rispetto a Napoli, Bari ha un quarto delle ricerche e un costo per clic che è c
 
 ### Il web marketing a Bari
 
-Per la keyword «agenzia web marketing bari» Google stima una decina di ricerche al mese. Eppure 56 delle 80 agenzie baresi analizzate fanno campagne online, circa il 70%.
+Per la keyword «agenzia web marketing bari» Google stima una decina di ricerche al mese. Eppure, secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 56 delle 80 agenzie baresi analizzate fanno campagne online, circa il 70%.
 
 Circa il 75% lavora in prevalenza per aziende piccole e medie, e circa il 35% esisteva già prima del 2000.
 
@@ -3040,9 +3040,9 @@ Bari ha, con Napoli, la percentuale più alta di agenzie di web marketing orient
 
 ### Grafica e branding a Bari
 
-A Bari quasi nessuno cerca su Google «agenzia grafica bari»: una decina di ricerche al mese. Ma 64 delle 80 agenzie baresi analizzate lavorano anche sulla grafica, circa l'80%, come a Napoli: nessuna città ha una quota più alta.
+A Bari quasi nessuno cerca su Google «agenzia grafica bari»: una decina di ricerche al mese. Ma secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 64 delle 80 agenzie baresi analizzate lavorano anche sulla grafica, circa l'80%, come a Napoli: nessuna città ha una quota più alta.
 
-Circa il 65% si rivolge soprattutto a imprese di piccola e media dimensione. Il mercato è giovane: circa il 45% delle agenzie è stato fondato tra il 2011 e il 2020.
+Circa il 65% si rivolge soprattutto a imprese di piccola e media dimensione. Il mercato è giovane: circa il 45% delle agenzie di grafica analizzate è stato fondato tra il 2011 e il 2020.
 
 ### La nostra lettura
 
@@ -3068,13 +3068,13 @@ Rispetto a Napoli, Bari ha agenzie di grafica più giovani nel decennio recente 
 
 ### Le agenzie creative a Bari
 
-A Bari la keyword «agenzia creativa bari» viene cercata su Google circa 10 volte al mese. Delle 80 agenzie baresi della rilevazione, 35 si presentano come creative: circa il 45%, una delle quote più alte delle dieci città.
+A Bari la keyword «agenzia creativa bari» viene cercata su Google circa 10 volte al mese. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 35 delle 80 agenzie baresi analizzate si presentano come creative: circa il 45%, una delle quote più alte delle dieci città.
 
 Circa il 65% ha una clientela fatta soprattutto di PMI, e nessuna soprattutto con grandi marchi.
 
 ### La nostra lettura
 
-A Bari circa il 45% delle agenzie si definisce creativa, ma la ricerca con questo nome è quasi nulla: chi ha bisogno di un'idea per una campagna scrive «agenzia comunicazione bari».
+A Bari circa il 45% delle agenzie analizzate si definisce creativa, ma la ricerca con questo nome è quasi nulla: chi ha bisogno di un'idea per una campagna scrive «agenzia comunicazione bari».
 
 Lavorando quasi solo con piccole imprese, le agenzie baresi useranno la creatività soprattutto nei contenuti di tutti i giorni, post, video, volantini, più che in grandi campagne. È un'ipotesi: la clientela la suggerisce, così come un'offerta in cui grafica e siti sono presenti in circa il 90% dei casi.
 
@@ -3096,9 +3096,9 @@ Bari ha la quota più alta di agenzie creative orientate alle PMI, circa il 65%,
 
 ### I social a Bari
 
-A Bari la keyword «agenzia social media bari» non ha un volume di ricerca misurabile su Google. Delle 80 agenzie baresi della rilevazione, 64 gestiscono i social: circa l'80%.
+A Bari la keyword «agenzia social media bari» non ha un volume di ricerca misurabile su Google. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 64 delle 80 agenzie baresi analizzate gestiscono i social: circa l'80%.
 
-Circa il 70% lavora soprattutto con piccole e medie imprese. Circa il 40% delle agenzie esisteva già prima del 2000.
+Circa il 70% lavora soprattutto con piccole e medie imprese. Circa il 40% delle agenzie social analizzate esisteva già prima del 2000.
 
 ### La nostra lettura
 
@@ -3124,7 +3124,7 @@ Bari ha, con Verona, il maggior numero, in proporzione, di agenzie social nate p
 
 ### Ufficio stampa e PR a Bari
 
-A Bari la keyword «ufficio stampa bari» si ferma su Google a una decina di ricerche al mese. L'ufficio stampa è nell'offerta di 11 agenzie baresi su 80: circa il 15%.
+A Bari la keyword «ufficio stampa bari» si ferma su Google a una decina di ricerche al mese. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), l'ufficio stampa è nell'offerta di 11 delle 80 agenzie baresi analizzate: circa il 15%.
 
 Sette indicano i clienti: un campione troppo piccolo per dire con chi lavorano.
 
@@ -3152,9 +3152,9 @@ Rispetto a Napoli, dove le agenzie con ufficio stampa fanno tutte anche siti, a 
 
 ### La SEO a Bari
 
-A Bari la keyword «agenzia seo bari» viene cercata su Google circa 30 volte al mese. Delle 80 agenzie baresi della rilevazione, 49 offrono SEO: circa il 60%.
+A Bari la keyword «agenzia seo bari» viene cercata su Google circa 30 volte al mese. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 49 delle 80 agenzie baresi analizzate offrono SEO: circa il 60%.
 
-Circa il 70% lavora in prevalenza per aziende piccole e medie. Circa il 40% delle agenzie SEO baresi esisteva già prima del 2000.
+Circa il 70% lavora in prevalenza per aziende piccole e medie. Circa il 40% delle agenzie SEO baresi analizzate esisteva già prima del 2000.
 
 ### La nostra lettura
 
@@ -3180,7 +3180,7 @@ Bari e Verona hanno le agenzie SEO più anziane, circa il 40% nate prima del 200
 
 ### Video e foto a Bari
 
-Per Bari le due ricerche che seguiamo, «casa di produzione video bari» e «fotografo aziendale bari», sono sotto la soglia di Google. Ma più della metà delle agenzie baresi analizzate, 43 su 80, produce video e foto: circa il 55%.
+Per Bari le due ricerche che seguiamo, «casa di produzione video bari» e «fotografo aziendale bari», sono sotto la soglia di Google. Ma secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/) più della metà delle agenzie baresi analizzate, 43 su 80, produce video e foto: circa il 55%.
 
 Circa il 70% si rivolge soprattutto a imprese di piccola e media dimensione, la quota più alta delle dieci città per questo servizio.
 
@@ -3210,9 +3210,9 @@ Bari ha la stessa quota di agenzie video di Bologna e Padova, circa il 55%, e la
 
 ### La comunicazione a Palermo
 
-A Palermo la keyword «agenzia comunicazione palermo» viene cercata su Google in media 260 volte al mese, il valore più basso delle dieci città. Delle 66 agenzie palermitane analizzate da AgenziaGiusta.it, 51 offrono comunicazione: circa il 75%.
+A Palermo la keyword «agenzia comunicazione palermo» viene cercata su Google in media 260 volte al mese, il valore più basso delle dieci città. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 51 delle 66 agenzie palermitane analizzate offrono comunicazione: circa il 75%.
 
-Circa il 60% di queste agenzie ha una clientela fatta soprattutto di PMI e meno del 5% soprattutto con grandi marchi. Circa il 25% esisteva già prima del 2000.
+Circa il 60% delle agenzie di comunicazione analizzate ha una clientela fatta soprattutto di PMI e meno del 5% soprattutto con grandi marchi. Circa il 25% esisteva già prima del 2000.
 
 ### La nostra lettura
 
@@ -3226,7 +3226,7 @@ Per un'agenzia palermitana vuol dire che anche una presenza curata nei risultati
 
 Palermo ha, con Bari e Napoli, la percentuale più alta di agenzie di comunicazione orientate alle PMI, circa il 60%. Rispetto a Bari ha agenzie un po' più giovani (circa il 25% esisteva prima del 2000, contro circa il 35%) e un costo per clic molto più basso.
 
-L'offerta è centrata sul sito: circa l'85% delle agenzie di comunicazione palermitane realizza siti e circa l'80% gestisce i social.
+L'offerta è centrata sul sito: circa l'85% delle agenzie di comunicazione palermitane analizzate realizza siti e circa l'80% gestisce i social.
 
 ### La comunicazione e le imprese palermitane
 
@@ -3242,15 +3242,15 @@ L'offerta è centrata sul sito: circa l'85% delle agenzie di comunicazione paler
 
 ### La pubblicità a Palermo
 
-Per la keyword «agenzia pubblicitaria palermo» Google indica in media 90 ricerche al mese. La pubblicità è nell'offerta di 30 agenzie palermitane su 66: circa il 45%, un primato tra le dieci città insieme a Milano.
+Per la keyword «agenzia pubblicitaria palermo» Google indica in media 90 ricerche al mese. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), la pubblicità è nell'offerta di 30 delle 66 agenzie palermitane analizzate: circa il 45%, un primato tra le dieci città insieme a Milano.
 
-Circa il 55% di queste agenzie lavora soprattutto con piccole e medie imprese.
+Circa il 55% delle agenzie pubblicitarie analizzate lavora soprattutto con piccole e medie imprese.
 
 ### La nostra lettura
 
 A Palermo la pubblicità è molto diffusa tra le agenzie e poco cercata, e il costo per clic è il più basso delle dieci città: 0,80 euro stimati. Quasi nessuna agenzia paga per comparire su questa ricerca.
 
-Offrendola circa il 45% delle agenzie, è probabile che a Palermo sia rimasta un servizio di base del mestiere, legato a affissioni, stampa locale e materiali promozionali, più che una specializzazione. È un'ipotesi, che va d'accordo con un mercato di piccole imprese che comprano soprattutto pubblicità locale.
+Offrendola circa il 45% delle agenzie analizzate, è probabile che a Palermo sia rimasta un servizio di base del mestiere, legato a affissioni, stampa locale e materiali promozionali, più che una specializzazione. È un'ipotesi, che va d'accordo con un mercato di piccole imprese che comprano soprattutto pubblicità locale.
 
 Per un'agenzia palermitana, con un costo per clic così basso, anche un piccolo investimento su Google basterebbe a comparire in cima. Per un'azienda vuol dire che gli annunci mostrano pochissimo del mercato.
 
@@ -3274,7 +3274,7 @@ Le agenzie pubblicitarie palermitane offrono anche grafica e siti, entrambi into
 
 ### Il marketing a Palermo
 
-La keyword «agenzia marketing palermo» registra su Google in media 70 ricerche al mese, il valore più basso delle dieci città. Delle 66 agenzie palermitane che abbiamo esaminato, 22 si occupano di marketing: circa il 35%.
+La keyword «agenzia marketing palermo» registra su Google in media 70 ricerche al mese, il valore più basso delle dieci città. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 22 delle 66 agenzie palermitane analizzate si occupano di marketing: circa il 35%.
 
 Le agenzie con clienti indicati sono diciannove: circa il 55% ha come clienti principali le piccole e medie imprese.
 
@@ -3302,7 +3302,7 @@ Rispetto a Bari, Palermo ha meno della metà delle ricerche (70 contro 170) e un
 
 ### I centri media a Palermo
 
-A Palermo la keyword «centro media palermo» non ha un volume rilevabile su Google. Tra le 66 agenzie della città che abbiamo analizzato, 7 comprano spazi per i propri clienti; tre soltanto indicano chi sono i clienti.
+A Palermo la keyword «centro media palermo» non ha un volume rilevabile su Google. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 7 delle 66 agenzie palermitane analizzate comprano spazi per i propri clienti; tre soltanto indicano chi sono i clienti.
 
 ### La nostra lettura
 
@@ -3328,7 +3328,7 @@ Rispetto a Napoli, a Palermo la pianificazione è più tradizionale: le agenzie 
 
 ### Le web agency a Palermo
 
-La keyword «web agency palermo» ha su Google in media 170 ricerche al mese. Delle 66 agenzie palermitane della rilevazione, 58 realizzano siti: circa il 90%.
+La keyword «web agency palermo» ha su Google in media 170 ricerche al mese. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 58 delle 66 agenzie palermitane analizzate realizzano siti: circa il 90%.
 
 Circa il 70% si rivolge soprattutto a imprese di piccola e media dimensione; quasi nessuna con grandi marchi.
 
@@ -3358,7 +3358,7 @@ Palermo e Napoli hanno quasi la stessa quota di agenzie che fanno siti (circa il
 
 ### Il web marketing a Palermo
 
-La keyword «agenzia web marketing palermo» raccoglie su Google una decina di ricerche al mese. Delle 66 agenzie palermitane della rilevazione, 47 offrono web marketing: circa il 70%.
+La keyword «agenzia web marketing palermo» raccoglie su Google una decina di ricerche al mese. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 47 delle 66 agenzie palermitane analizzate offrono web marketing: circa il 70%.
 
 Circa il 65% ha una clientela fatta soprattutto di PMI, e il sito fa parte dell'offerta di tutte.
 
@@ -3386,11 +3386,11 @@ Palermo ha una clientela simile a Napoli e Bari, con circa il 65% di agenzie con
 
 ### Grafica e branding a Palermo
 
-Su Google la ricerca «agenzia grafica palermo» è quasi assente, una decina di volte al mese. Tra le agenzie palermitane analizzate la grafica è invece un servizio comune: la offrono 47 agenzie su 66, circa il 70%, e circa il 65% di queste lavorano in prevalenza per piccole e medie imprese.
+Su Google la ricerca «agenzia grafica palermo» è quasi assente, una decina di volte al mese. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), invece, la grafica è un servizio comune: la offrono 47 delle 66 agenzie palermitane analizzate, circa il 70%, e circa il 65% di queste lavorano in prevalenza per piccole e medie imprese.
 
 ### La nostra lettura
 
-A Palermo la grafica è offerta quasi sempre insieme al sito: circa il 95% delle agenzie che la fanno realizza anche siti. È la combinazione più stretta delle dieci città, insieme a Napoli.
+A Palermo la grafica è offerta quasi sempre insieme al sito: circa il 95% delle agenzie analizzate che la fanno realizza anche siti. È la combinazione più stretta delle dieci città, insieme a Napoli.
 
 Lavorando con imprese piccole e locali, è probabile che a Palermo il lavoro di grafica riguardi soprattutto materiali concreti, come insegne, menu, volantini, grafica per i social, più che progetti di identità complessi. Non è un dato ma un'ipotesi, che si sposa con la clientela.
 
@@ -3412,7 +3412,7 @@ Palermo ha meno agenzie che offrono grafica di Napoli e Bari (circa il 70% contr
 
 ### Le agenzie creative a Palermo
 
-A Palermo la keyword «agenzia creativa palermo» non ha un volume di ricerca misurabile su Google. Delle 66 agenzie palermitane della rilevazione, 19 si presentano come creative: circa il 30%, la quota più bassa delle dieci città.
+A Palermo la keyword «agenzia creativa palermo» non ha un volume di ricerca misurabile su Google. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 19 delle 66 agenzie palermitane analizzate si presentano come creative: circa il 30%, la quota più bassa delle dieci città.
 
 Quelle che indicano i propri clienti sono sedici: circa il 45% conta soprattutto, tra i clienti, le piccole e medie imprese.
 
@@ -3440,7 +3440,7 @@ Palermo ha meno agenzie creative di Bari (circa il 30% contro circa il 45%) e un
 
 ### I social a Palermo
 
-Nessuno, o quasi, cerca su Google la keyword «agenzia social media palermo». Ma 51 agenzie palermitane su 66 gestiscono profili social per i clienti, circa il 75%.
+Nessuno, o quasi, cerca su Google la keyword «agenzia social media palermo». Ma secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 51 delle 66 agenzie palermitane analizzate gestiscono profili social per i clienti, circa il 75%.
 
 Circa il 70% lavora in prevalenza per aziende piccole e medie. È il mercato social più giovane delle dieci città: età media di circa 12 anni.
 
@@ -3468,7 +3468,7 @@ Palermo ha agenzie social molto più giovani di Bari (circa 12 anni contro circa
 
 ### Ufficio stampa e PR a Palermo
 
-A Palermo la keyword «ufficio stampa palermo» conta su Google una decina di ricerche mensili. L'ufficio stampa è nell'offerta di 8 agenzie palermitane su 66: circa il 10%.
+A Palermo la keyword «ufficio stampa palermo» conta su Google una decina di ricerche mensili. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), l'ufficio stampa è nell'offerta di 8 delle 66 agenzie palermitane analizzate: circa il 10%.
 
 Cinque soltanto dichiarano i clienti, e i numeri si fermano qui.
 
@@ -3496,7 +3496,7 @@ Rispetto a Napoli e Bari, dove l'ufficio stampa viaggia insieme a siti e social,
 
 ### La SEO a Palermo
 
-A Palermo la keyword «agenzia seo palermo» viene cercata su Google circa 30 volte al mese. Delle 66 agenzie palermitane della rilevazione, 39 offrono SEO: circa il 60%.
+A Palermo la keyword «agenzia seo palermo» viene cercata su Google circa 30 volte al mese. Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 39 delle 66 agenzie palermitane analizzate offrono SEO: circa il 60%.
 
 Circa il 65% ha una clientela fatta soprattutto di PMI.
 
@@ -3524,7 +3524,7 @@ Palermo ha la stessa quota di agenzie che offrono SEO di Bari e Firenze, circa i
 
 ### Video e foto a Palermo
 
-A Palermo Google non registra ricerche apprezzabili per «casa di produzione video palermo» né per «fotografo aziendale palermo». Tra le agenzie della città che abbiamo analizzato, 29 su 66 fanno anche video e foto, circa il 45%.
+A Palermo Google non registra ricerche apprezzabili per «casa di produzione video palermo» né per «fotografo aziendale palermo». Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/), 29 delle 66 agenzie palermitane analizzate fanno anche video e foto, circa il 45%.
 
 Circa il 50% lavora soprattutto con piccole e medie imprese.
 

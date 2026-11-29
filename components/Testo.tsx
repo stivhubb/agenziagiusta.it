@@ -4,6 +4,25 @@ import { percorsi } from "@/content/sito";
 import type { Blocco, Fonte, Sezione, Titolo } from "@/content/tipi";
 import { Freccia } from "./Icone";
 
+// Testo con link in linea: "[parole](/percorso/)" diventa un link.
+export function ConLink({ testo }: { testo: string }) {
+  const parti = testo.split(/(\[[^\]]+\]\([^)]+\))/);
+  return (
+    <>
+      {parti.map((parte, i) => {
+        const m = parte.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+        return m ? (
+          <Link key={i} href={m[2]}>
+            {m[1]}
+          </Link>
+        ) : (
+          <Fragment key={i}>{parte}</Fragment>
+        );
+      })}
+    </>
+  );
+}
+
 export function Segnaposto({ children, alto }: { children: React.ReactNode; alto?: boolean }) {
   return <div className={alto ? "segnaposto segnaposto--alto" : "segnaposto"}>{children}</div>;
 }
@@ -62,7 +81,7 @@ export function Intro({
       {intro ? (
         intro.map((paragrafo, i) => (
           <p key={i} className={i === 0 ? "apertura" : "paragrafo"}>
-            {paragrafo}
+            <ConLink testo={paragrafo} />
           </p>
         ))
       ) : (
@@ -92,7 +111,11 @@ export function Fonti({ fonti }: { fonti: Fonte[] }) {
 
 export function BloccoTesto({ blocco }: { blocco: Blocco }) {
   if (typeof blocco === "string") {
-    return <p className="paragrafo">{blocco}</p>;
+    return (
+      <p className="paragrafo">
+        <ConLink testo={blocco} />
+      </p>
+    );
   }
   if ("segnaposto" in blocco) {
     return <Segnaposto alto={blocco.alto}>{blocco.segnaposto}</Segnaposto>;
@@ -109,7 +132,9 @@ export function BloccoTesto({ blocco }: { blocco: Blocco }) {
         {blocco.domande.map((voce) => (
           <div key={voce.domanda} className="domande__voce">
             <h3 className="titolo-scheda">{voce.domanda}</h3>
-            <p className="paragrafo">{voce.risposta}</p>
+            <p className="paragrafo">
+              <ConLink testo={voce.risposta} />
+            </p>
           </div>
         ))}
       </div>
@@ -127,7 +152,7 @@ export function BloccoTesto({ blocco }: { blocco: Blocco }) {
     <ul className="elenco">
       {blocco.elenco.map((voce) => (
         <li key={voce.termine}>
-          <strong>{voce.termine}</strong> {voce.testo}
+          <strong>{voce.termine}</strong> <ConLink testo={voce.testo} />
         </li>
       ))}
     </ul>

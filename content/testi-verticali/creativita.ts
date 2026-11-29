@@ -21,7 +21,7 @@ export const creativita: Testi = {
     testo: [
       "Nelle stime di UNA per il 2026, il branded content, cioè i contenuti prodotti dalle marche al di fuori degli spazi pubblicitari classici, è la voce principale della comunicazione non pubblicitaria: il 47,8% della spesa, in crescita dell'8%.",
       "Il formato che pesa di più è il video: secondo l'Osservatorio Internet Media del Politecnico di Milano, tra televisione, online e schermi in esterna raccoglie il 55% degli investimenti pubblicitari.",
-      "Tra le circa 930 agenzie trovate da AgenziaGiusta.it su Google con le ricerche più comuni in dieci città (ottobre 2026), circa il 45% si presenta come agenzia creativa o offre ideazione di campagne; circa l'85% di queste segue anche grafica e social media. Sono tra le agenzie più orientate ai grandi clienti: dove i clienti sono indicati, circa il 30% ha come committenti principali grandi marchi, la quota più alta insieme ai servizi media.",
+      "Secondo [l'analisi di AgenziaGiusta.it](/fonti-e-metodo/) sulle circa 930 agenzie trovate su Google con le ricerche più comuni in dieci città (ottobre 2026), circa il 45% delle agenzie analizzate si presenta come agenzia creativa o offre ideazione di campagne; circa l'85% di queste segue anche grafica e social media. Sono tra le agenzie più orientate ai grandi clienti: dove i clienti sono indicati, circa il 30% ha come committenti principali grandi marchi, la quota più alta insieme ai servizi media.",
     ],
     fonti: [
       { nome: "UNA, Media Hub: stime sul mercato della comunicazione, giugno 2026", url: "https://www.primaonline.it/wp-content/uploads/2026/06/Una-chart.pdf" },
