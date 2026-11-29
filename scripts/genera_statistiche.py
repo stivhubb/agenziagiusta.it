@@ -1,8 +1,12 @@
 # Genera content/statistiche.ts: i dati delle pagine città (/agenzie/[citta]/) e delle pagine
 # servizio + città, dalla classificazione delle agenzie (rilevazione di ottobre 2026).
-# Uso: python3 scripts/genera_statistiche.py <classificazione.csv> <istat.csv> > content/statistiche.ts
+# Uso: python3 scripts/genera_statistiche.py <classificazione.csv> <istat.csv> <volumi.xlsx> > content/statistiche.ts
 # I CSV sono claude/agenziagiusta_classificazione_agenzie.csv e claude/agenziagiusta_istat_asia_2024.csv
-# del progetto.
+# del progetto; volumi.xlsx è agenziagiusta_keyword_volumi.xlsx (foglio "Pagine sito").
+#
+# Medie delle dieci città (decisione del 29 novembre 2026): ogni città pesa con le ricerche mensili
+# del servizio in quella città; per media, social e video, che hanno poche ricerche, e per i dati
+# generali delle pagine città, con il totale delle ricerche di agenzie della città.
 #
 # Regola delle pagine (decisa il 25 novembre 2026): ogni dato sta in una sola pagina.
 # - Cambia solo con la città -> pagina città.
@@ -42,6 +46,36 @@ def stima(p):
     if p >= 0.975: return "quasi tutte"
     if p < 0.05: return "meno del 5%"
     return f"circa {round(p * 20) * 5}%"
+
+
+import openpyxl
+VOLUMI_NOME = {"comunicazione": "Comunicazione", "pubblicita": "Pubblicità", "marketing": "Marketing", "media": "Media",
+               "web-agency": "Web agency", "web-marketing": "Web marketing", "branding": "Grafica e branding",
+               "creativita": "Creatività", "social-media": "Social media", "pr-ufficio-stampa": "PR",
+               "seo-sem": "SEO e SEM", "societa-produzione-video-foto": "Video e foto"}
+PESO_TOTALE = {"media", "social-media", "societa-produzione-video-foto"}
+vol_serv, vol_tot = Counter(), Counter()
+for rr in openpyxl.load_workbook(sys.argv[3], read_only=True)["Pagine sito"].iter_rows(min_row=2, values_only=True):
+    if not rr[2] or not rr[3] or "di pubblicità" in rr[3]:  # le due keyword della pubblicità hanno gli stessi volumi
+        continue
+    vol_serv[(rr[0], rr[2])] += rr[4] or 0
+    vol_tot[rr[2]] += rr[4] or 0
+
+
+def peso(s, nome):
+    return vol_tot[nome] if s is None or s in PESO_TOTALE else vol_serv[(VOLUMI_NOME[s], nome)]
+
+
+def media_pesata(valori):
+    # valori: [(peso, valore)]
+    w = sum(p for p, _ in valori)
+    return sum(p * v for p, v in valori) / w if w else 0
+
+
+def clienti_medi(s, gruppi):
+    # gruppi: {nome città: dati clienti}; solo le città con almeno un'agenzia che mostra i clienti
+    v = [(peso(s, n), c) for n, c in gruppi.items() if c["n"]]
+    return {"n": sum(c["n"] for _, c in v), **{k: round(media_pesata([(p, c[k]) for p, c in v]), 3) for k in ("pmi", "misto", "grandi")}}
 
 
 def variante(*chiavi, n=3):
@@ -84,7 +118,8 @@ for s, (voce, _, _) in SERVIZI.items():
             "clienti": clienti(g),
             "abbinati": [[SERVIZI[VOCE_A_SLUG[t]][2], k / len(g)] for t, k in abb.most_common(2)] if g else [],
         }
-    medie[s] = {"quota": round(len(tutti_offerenti) / tutti_righe, 3), "clienti": clienti(tutti_offerenti)}
+    medie[s] = {"quota": round(media_pesata([(peso(s, n), servizi[s][c]["quota"]) for c, n in CITTA]), 3),
+                "clienti": clienti_medi(s, {n: servizi[s][c]["clienti"] for c, n in CITTA})}
 
 # --- schema delle pagine servizio + città: solo stime (niente numeri assoluti), dati che cambiano
 # con servizio e città. Il testo è una frase di apertura; il resto è uno schema di voci.
@@ -133,7 +168,7 @@ def iv(code, terr, ind="unita_locali"):
 pagine_citta = {}
 pmi_citta = {slug: clienti(base[slug])["pmi"] for slug, _ in CITTA}
 ordine_pmi = sorted(pmi_citta, key=lambda c: -pmi_citta[c])
-media_clienti = clienti([x for slug, _ in CITTA for x in base[slug]])
+media_clienti = clienti_medi(None, {nome: clienti(base[slug]) for slug, nome in CITTA})
 for slug, nome in CITTA:
     b = base[slug]
     inc = sum(1 for x in b if x["in_citta"][slug])
@@ -192,17 +227,15 @@ print(f"export const medie: Record<string, {{ quota: number; clienti: Clienti }}
 print(f"export const datiCittaPagina: Record<string, DatoCitta> = {j(pagine_citta)};\n")
 print("// Stime: percentuale arrotondata al 5 (\"circa 65%\"), \"quasi tutte\" sopra il 97,5%.")
 print("""export function stima(p: number): string {
-  if (p >= 0.95) return "quasi tutte";
-  if (p >= 0.85) return "circa 9 su 10";
-  if (p >= 0.15) return `circa ${Math.round(p * 10)} su 10`;
-  if (p >= 0.075) return "circa una su dieci";
-  return "meno di una su dieci";
+  if (p >= 0.975) return "quasi tutte";
+  if (p < 0.05) return "meno del 5%";
+  return `circa ${Math.round(p * 20) * 5}%`;
 }""")
 print("""
 // Numeri Istat come nei testi: arrotondati alle decine sotto mille, alle centinaia sopra.
 export function circa(n: number): string {
   const r = n < 1000 ? Math.round(n / 10) * 10 : Math.round(n / 100) * 100;
-  return `circa ${r.toLocaleString("it-IT")}`;
+  return `circa ${String(r).replace(/\\B(?=(\\d{3})+(?!\\d))/g, ".")}`;
 }
 
 export function percento(p: number): string {
