@@ -19,12 +19,16 @@ export const seoSem: Testi = {
   ],
   mercato: {
     testo: [
-      "La ricerca a pagamento vale il 24% della pubblicità online nel nostro paese, secondo i dati dell'Osservatorio Internet Media del Politecnico di Milano, ed è prevista in crescita del 9% nel 2026. La crescita avviene in controtendenza rispetto al traffico organico: gli investimenti si spostano verso nuove forme di visibilità, comprese le prime sperimentazioni sui motori di ricerca generativi.",
-      "Per un'azienda vuol dire che la visibilità nelle ricerche si gioca sempre di più su due fronti: la SEO, che oggi deve tenere conto anche delle risposte degli assistenti AI, e gli annunci a pagamento.",
+      "La ricerca a pagamento vale il 24% della pubblicità online in Italia ed è prevista in crescita del 9% nel 2026, secondo l'Osservatorio Internet Media del Politecnico di Milano.",
+      "Nello stesso tempo cambia il modo in cui si cerca. Da marzo 2025 Google mostra anche in Italia gli AI Overviews, le risposte generate dall'intelligenza artificiale in cima ai risultati, e da ottobre 2025 l'AI Mode, la ricerca in forma di conversazione. Una parte delle domande trova risposta direttamente nella pagina di Google: in un'analisi del Pew Research Center sulle ricerche di 900 utenti statunitensi, chi vedeva una risposta generata cliccava su un risultato nell'8% delle visite, contro il 15% di chi non la vedeva. Anche gli assistenti come ChatGPT, Gemini o Perplexity rispondono a domande su prodotti e fornitori citando fonti dal web.",
+      "Per questo accanto alla SEO si parla di AEO (answer engine optimization) e GEO (generative engine optimization): il lavoro per fare in modo che un'azienda compaia e venga citata nelle risposte generate dall'intelligenza artificiale. Le basi restano quelle della SEO, perché le risposte di Google attingono dalle pagine indicizzate, ma cambiano le priorità: contenuti che rispondono in modo diretto e completo a domande precise, dati strutturati che descrivono azienda, prodotti e recensioni, informazioni coerenti su tutti i siti in cui l'azienda è citata, autorevolezza riconosciuta da fonti esterne. I risultati si misurano anche nelle citazioni e nelle menzioni dentro le risposte, non solo in posizioni e clic.",
+      "Per un'azienda la visibilità nelle ricerche si gioca quindi su tre fronti: i risultati organici, le risposte generate dall'intelligenza artificiale e gli annunci a pagamento.",
       "Tra le circa 930 agenzie trovate da AgenziaGiusta.it su Google con le ricerche più comuni in dieci città (ottobre 2026), circa il 65% offre SEO o pubblicità sui motori di ricerca, e circa il 95% di queste realizza anche siti. È uno dei servizi più orientati alle piccole imprese: guardando i clienti dichiarati sui siti, circa il 55% delle agenzie SEO serve in prevalenza PMI.",
     ],
     fonti: [
       { nome: "Osservatorio Internet Media del Politecnico di Milano, luglio 2026", url: "https://www.osservatori.net/blog/internet-media-advertising/15-statistiche-sul-digital-advertising-in-italia-nel-2026-tutto-quello-che-devi-sapere/" },
+      { nome: "Pew Research Center, Google users are less likely to click on links when an AI summary appears in the results, luglio 2025", url: "https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/" },
+      { nome: "Google, AI Mode arriva anche in Italia, ottobre 2025", url: "https://blog.google/intl/it-it/ai-mode-arriva-anche-in-italia/" },
     ],
   },
   costi: {
@@ -74,7 +78,7 @@ export const seoSem: Testi = {
         ["Piano editoriale SEO", "Programmazione dei contenuti da produrre."],
         ["SEO copywriting", "Redazione di testi ottimizzati per utenti e motori di ricerca."],
         ["SEO per e-commerce", "Ottimizzazione di categorie e schede prodotto."],
-        ["Visibilità nelle risposte AI", "Ottimizzazione dei contenuti per le risposte generate dall'intelligenza artificiale."],
+        ["Visibilità nelle risposte AI (AEO e GEO)", "Contenuti, dati strutturati e citazioni esterne per comparire nelle risposte di AI Overviews, AI Mode e degli assistenti come ChatGPT."],
       ]),
       gruppo("Autorevolezza", [
         ["Link building", "Acquisizione di collegamenti da siti pertinenti e autorevoli."],
@@ -96,6 +100,7 @@ export const seoSem: Testi = {
       gruppo("Misurazione", [
         ["Tracciamento delle conversioni", "Configurazione degli strumenti di analisi."],
         ["Monitoraggio dei posizionamenti", "Andamento delle parole chiave nel tempo."],
+        ["Citazioni nelle risposte AI", "Verifica periodica di quando e come l'azienda viene citata nelle risposte generate dall'intelligenza artificiale."],
         ["Report periodici", "Andamento delle posizioni, del traffico organico, delle conversioni e della spesa in annunci, con il confronto rispetto al mese precedente."],
       ]),
     ],

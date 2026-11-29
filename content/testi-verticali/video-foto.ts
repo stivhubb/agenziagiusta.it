@@ -32,8 +32,9 @@ export const videoFoto: Testi = {
   },
   costi: {
     testo: [
-      "La produzione di video e fotografie è remunerata a progetto. Per un video aziendale il costo si colloca in genere tra 1.000 e 4.000 euro; per produzioni più articolate, come uno spot, si parte in genere da 3.000 euro e si sale con le giornate di ripresa, la troupe e la post-produzione.",
-      "I servizi fotografici sono quotati di norma a giornata o a numero di immagini consegnate. In entrambi i casi il preventivo dovrebbe indicare che cosa è compreso: riprese, montaggio, musiche, revisioni e diritti d'uso.",
+      "La produzione di video e fotografie è remunerata a progetto, e il costo cambia soprattutto con il tipo di video. Un video aziendale, per presentare l'azienda, i prodotti o un evento, costa in genere tra 1.000 e 4.000 euro. Uno spot per il web e i social, breve e pensato per le campagne online, si colloca in genere tra 2.000 e 10.000 euro. Uno spot televisivo, con regista, troupe completa, attori e post-produzione professionale, parte in genere da 30.000 euro e sale con le giornate di ripresa, le location e gli effetti.",
+      "I primi due tipi sono spesso realizzati anche dalle agenzie di comunicazione e dalle web agency, che hanno al loro interno operatori, montatori e motion designer. Per uno spot televisivo l'agenzia mantiene l'ideazione e la strategia e sceglie il regista insieme al cliente, ma affida la realizzazione a una casa di produzione, che prepara il preventivo con il regista e segue riprese e post-produzione.",
+      "I servizi fotografici sono quotati di norma a giornata o a numero di immagini consegnate. In ogni caso il preventivo dovrebbe indicare che cosa è compreso: riprese, montaggio, musiche, revisioni e diritti d'uso.",
     ],
     nota: "Fasce per i video elaborate da AgenziaGiusta.it, ottobre 2026: sono solo indicative e possono variare a seconda delle specifiche del servizio richiesto e della società di produzione coinvolta.",
   },
