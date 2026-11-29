@@ -186,7 +186,7 @@ export default async function Pagina({ params }: PageProps<"/agenzie/[citta]">) 
         <section className="contenitore dati-locali">
           <h2 className="titolo-blocco">I settori che distinguono la provincia di {c.nome}</h2>
           <table className="dati-tabella">
-            <caption className="dati-tabella__titolo">Istat, addetti delle unità locali delle imprese, 2024</caption>
+            <caption className="dati-tabella__titolo">Tra i venti settori con più addetti in provincia, quelli che pesano più che in Italia. Istat, unità locali delle imprese, 2024</caption>
             <thead>
               <tr>
                 <th scope="col">Settore (codice Ateco)</th>
