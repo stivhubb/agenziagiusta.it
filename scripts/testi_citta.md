@@ -72,35 +72,33 @@ Milano ha la quota più alta di agenzie pubblicitarie che lavorano soprattutto c
 
 ## Milano · Agenzia di marketing
 
-### Chi cerca un'agenzia di marketing a Milano
+### Il marketing a Milano
 
-Le ricerche di un'agenzia di marketing a Milano sono circa 590 al mese, la cifra più alta in Italia, con il massimo a marzo. Per ogni agenzia della rilevazione che offre il servizio se ne contano quasi 12 al mese: la domanda supera nettamente l'offerta.
+La keyword «agenzia marketing milano» registra su Google in media 590 ricerche al mese. Delle 133 agenzie milanesi della rilevazione di AgenziaGiusta.it, 50 dichiarano servizi di marketing: circa il 40%.
 
-Le agenzie di marketing milanesi sono relativamente giovani: età mediana intorno ai sedici anni, e quasi la metà di quelle che dichiarano la nascita è nata nell'ultimo decennio.
-
+Sono agenzie giovani: circa il 50% di quelle che indicano l'anno di fondazione è nato tra il 2011 e il 2020. E sono quasi tutte digitali: circa il 95% realizza siti, circa il 90% fa web marketing.
 
 ### La nostra lettura
 
-Quasi dodici ricerche al mese per ogni agenzia che offre marketing, ma solo il 5% di queste agenzie dichiara di lavorare soprattutto per grandi marchi. Le due cose si tengono: chi cerca "agenzia di marketing" su Google è con buona probabilità una piccola o media impresa, che non ha un ufficio marketing interno e cerca qualcuno che lo sostituisca. Le grandi aziende hanno strutture proprie e comprano servizi più specializzati.
+A Milano il marketing è il servizio delle agenzie di nuova generazione. Mentre circa il 45% delle agenzie di comunicazione milanesi esisteva prima del 2000, tra quelle di marketing la quota scende a circa il 30%, e la metà ha meno di quindici anni.
 
-L'età mediana bassa, circa sedici anni, e il legame quasi totale con siti e web marketing suggeriscono che a Milano il marketing offerto dalle agenzie sia soprattutto digitale. La consulenza strategica classica, fatta di ricerche di mercato e piani di posizionamento, resta probabilmente nelle mani delle società di consulenza, che nella rilevazione non compaiono.
+Essendo nate in pieno digitale, è probabile che per queste agenzie «marketing» voglia dire soprattutto acquisizione di clienti online: campagne, siti, contenuti, automazioni. È un'ipotesi coerente con l'offerta e con la clientela: solo circa il 5% lavora soprattutto con grandi marchi, contro circa il 30% delle agenzie di comunicazione.
 
+Il costo per clic, 3,99 euro stimati, è più alto di quello della comunicazione (2,92): chi cerca un'agenzia di marketing di solito vuole risultati commerciali misurabili, e le agenzie sono disposte a pagare di più per intercettarlo.
 
 ### I confronti
 
-Milano ha la quota più bassa d'Italia di agenzie di marketing che lavorano soprattutto con aziende piccole e medie, circa una su tre, e la domanda per agenzia più alta: quasi dodici ricerche al mese, contro le otto di Torino. È anche il secondo servizio della città per domanda, dopo la pubblicità, e uno dei meno offerti: meno di quattro agenzie su dieci.
+Rispetto a Roma, Milano ha meno agenzie di marketing che lavorano soprattutto con PMI (circa il 30% contro circa il 60%), ma la maggior parte dichiara clienti di ogni dimensione.
 
-Il confronto con il web marketing è interessante. Le ricerche di web marketing sono un quinto, e le agenzie che lo offrono quasi il doppio. Le aziende milanesi cercano "marketing", le agenzie offrono "web marketing": il servizio che serve è probabilmente a metà strada.
-
-Per il software il marketing è centrale, perché definisce prodotto e prezzi. Per la finanza è soprattutto segmentazione dei clienti. Per il design e i servizi professionali basta spesso un piano semplice. Tre esigenze molto diverse, che spiegano perché non esiste un'agenzia di marketing adatta a tutti.
+Il costo per clic milanese è il terzo più alto delle dieci città, dopo Napoli (5,77) e Roma (4,13).
 
 ### Il marketing e le imprese milanesi
 
-**Finanza e assicurazioni.** Il marketing in questo settore lavora sulla segmentazione: giovani al primo conto, famiglie, imprenditori, pensionati. Ogni gruppo ha bisogni e canali diversi, e l'analisi dei dati dei clienti permette di proporre il prodotto giusto al momento giusto, nel rispetto delle norme sulla privacy.
+**Finanza e assicurazioni.** Il marketing di banche e assicurazioni lavora su segmentazione e ciclo di vita del cliente: quali prodotti proporre a chi, in che momento, con quali canali. L'agenzia aiuta a progettare percorsi di acquisizione e fidelizzazione, dal primo contatto online alla consulenza in filiale.
 
-**Software e servizi digitali.** Il marketing di prodotto definisce a chi vendere, a che prezzo e con quali argomenti. Si lavora su ricerche di mercato, interviste ai clienti, analisi dei concorrenti, e sul lancio di nuove funzioni.
+**Software e servizi digitali.** Per una software house il marketing è la macchina che produce opportunità commerciali: definizione del cliente ideale, contenuti per ogni fase dell'acquisto, automazioni che seguono i contatti fino alla demo. L'agenzia lavora a stretto contatto con il reparto vendite.
 
-**Design e servizi professionali.** Per uno studio professionale il marketing significa scegliere: quali clienti cercare, quali servizi mettere in evidenza, quali eventi frequentare. Un piano semplice e coerente vale più di molte iniziative isolate.
+**Design, fotografia e altri servizi professionali.** Per piccoli studi il marketing è soprattutto scelta del posizionamento e del prezzo: a quale cliente rivolgersi, con quale offerta, come distinguersi da centinaia di concorrenti in città.
 
 ---
 
@@ -480,33 +478,31 @@ Rispetto a Bologna, dove la pubblicità è un mestiere più anziano (circa il 40
 
 ### Il marketing a Torino
 
-Torino condivide con Padova il terzo posto per ricerche di un'agenzia di marketing, circa 320 ogni mese, e gennaio è il mese più intenso. Poche agenzie, rispetto alle richieste: oltre otto ricerche per ciascuna di quelle censite.
+La keyword «agenzia marketing torino» registra su Google in media 320 ricerche al mese. Delle 114 agenzie torinesi della rilevazione di AgenziaGiusta.it, 39 dichiarano servizi di marketing: circa il 35%.
 
-Nessuna città ha agenzie di marketing più giovani: l'agenzia tipo ha circa quattordici anni, e più della metà di quelle con una data di fondazione sul sito ha aperto tra il 2011 e il 2020.
-
+È il mercato del marketing più giovane delle dieci città: l'età media delle agenzie è di circa 14 anni e circa il 55% è nato tra il 2011 e il 2020.
 
 ### La nostra lettura
 
-Le agenzie di marketing torinesi sono le più giovani d'Italia, e le ricerche sono alte: più di otto per agenzia. Una possibile spiegazione è la domanda delle piccole imprese della filiera industriale, che negli ultimi anni hanno dovuto cercare nuovi clienti fuori dall'auto e hanno scoperto di non avere competenze commerciali e di marketing proprie.
+A Torino «marketing» è l'etichetta delle agenzie nate nell'ultimo decennio. Quasi tutte offrono anche web marketing (circa il 90%) e siti (circa l'85%).
 
-L'abbinamento quasi costante con web marketing e siti suggerisce che anche qui il marketing offerto sia soprattutto digitale. Per un fornitore industriale che deve diversificare questo è un limite: servono analisi di mercato e strategie per nuovi settori prima delle campagne online, e conviene verificare che l'agenzia sappia fare entrambe le cose.
+Essendo così giovani, è probabile che queste agenzie si siano presentate come «di marketing» per distinguersi dalle agenzie di comunicazione più tradizionali della città: un modo per dire «portiamo risultati commerciali», non solo immagine. È un'ipotesi coerente con l'età e con l'offerta molto digitale.
 
+Con meno ricerche della comunicazione, il marketing costa di più agli inserzionisti: 2,84 euro a clic contro 2,57. Su questa ricerca le agenzie si fanno più concorrenza.
 
 ### I confronti
 
-Il marketing è il secondo servizio torinese per domanda per agenzia, con più di otto ricerche al mese, ed è quarto tra le dieci città. Le agenzie che lo offrono sono poco più di un terzo, e lavorano con piccole imprese meno spesso che nella media italiana.
+Torino ha una quota di agenzie di marketing che lavorano soprattutto con grandi marchi più alta della media, circa il 15%, come Bologna. A Milano sono circa il 5%.
 
-Il confronto con il web marketing è netto: le ricerche di marketing sono otto volte quelle di web marketing, mentre le agenzie che offrono web marketing sono il doppio. Le aziende torinesi cercano un supporto di marketing complessivo, le agenzie offrono soprattutto quello digitale.
-
-Per i fornitori dell'automotive che cercano nuovi mercati il marketing è il servizio più utile della città, più ancora della comunicazione. L'aerospazio ne ha bisogno per analizzare gare e programmi, l'edilizia per scegliere il proprio posizionamento. Tre esigenze strategiche, poco legate alle campagne online.
+Rispetto a Milano, il mercato torinese del marketing è ancora più recente: circa il 20% delle agenzie esisteva prima del 2000, contro circa il 30%.
 
 ### Il marketing e le imprese torinesi
 
-**Automotive.** La filiera sta cambiando con l'elettrico, e molti fornitori devono trovare nuovi clienti e nuovi mercati. Il marketing aiuta a capire dove andare: analisi dei settori vicini, come le macchine agricole o l'energia, e posizionamento delle competenze dell'azienda su nuovi pubblici.
+**Automotive.** Per i fornitori della filiera il marketing è soprattutto diversificazione: individuare nuovi settori a cui offrire le proprie competenze, dall'aerospazio alle macchine agricole, e costruire un'offerta comprensibile per clienti che non li conoscono.
 
-**Aerospazio e ferroviario.** Il marketing qui è soprattutto analisi delle gare: quali programmi stanno partendo, quali committenti, quali requisiti. Si preparano presentazioni, materiali per le fiere e strategie di alleanza con altre aziende.
+**Prodotti in metallo.** Il marketing aiuta le imprese di subfornitura a smettere di dipendere da pochi clienti: analisi dei settori in cui crescere, definizione di un'offerta per ciascuno, contatto mirato con i responsabili acquisti attraverso liste, eventi e campagne.
 
-**Imprese edili specializzate.** Per un'impresa locale il marketing significa scegliere il proprio spazio: un tipo di lavoro, una zona, una fascia di clienti. Prezzi chiari, tempi rispettati e recensioni raccolte con metodo valgono più di qualunque campagna.
+**Software e servizi informatici.** Per le software house il lavoro dell'agenzia di marketing è costruire un flusso costante di contatti qualificati: contenuti che rispondono ai problemi dei clienti, campagne per ruolo e settore, automazioni che li accompagnano fino alla richiesta di un incontro.
 
 ---
 
@@ -880,33 +876,29 @@ Rispetto a Roma, il cui mercato pubblicitario si è formato quasi tutto nel prim
 
 ### Il marketing a Bologna
 
-A Bologna un'agenzia di marketing si cerca circa 170 volte al mese, quanto a Bari, con il massimo a gennaio. Per ogni agenzia della rilevazione si contano più di cinque ricerche mensili.
+La keyword «agenzia marketing bologna» registra su Google in media 170 ricerche al mese. Delle 85 agenzie bolognesi della rilevazione di AgenziaGiusta.it, 32 dichiarano servizi di marketing: circa il 40%.
 
-Le agenzie di marketing bolognesi hanno l'età mediana più alta d'Italia per questo servizio, quasi venticinque anni. Circa una su cinque, tra quelle che indicano la nascita, era attiva prima del 2000.
-
+Circa il 45% lavora soprattutto con piccole e medie imprese e circa il 15% soprattutto con grandi marchi.
 
 ### La nostra lettura
 
-Bologna ha le agenzie di marketing più esperte d'Italia, quasi venticinque anni di età mediana, mentre a Milano e Torino lo stesso servizio è offerto da agenzie molto più giovani. Una spiegazione possibile è che qui il marketing sia rimasto legato alle agenzie di comunicazione tradizionali, che lo hanno integrato nel tempo, invece di diventare il mestiere di nuovi studi digitali.
+Bologna va contro la tendenza delle altre città: le sue agenzie di marketing non sono giovani. L'età media è di circa 25 anni, contro circa 14 a Torino e circa 16 a Milano.
 
-Le ricerche sono discrete, più di cinque per agenzia, e il servizio è offerto da meno di quattro agenzie su dieci. Per un costruttore di macchine o un'azienda farmaceutica, abituati a ragionare su mercati internazionali, conviene cercare agenzie con esperienza nel B2B e non solo nel marketing per il consumatore.
+Essendo agenzie con una lunga storia, è probabile che a Bologna «marketing» indichi anche un mestiere più vecchio di quello digitale: consulenza strategica, ricerche di mercato, marketing per la grande distribuzione e per i distretti industriali. È un'ipotesi; l'offerta di oggi resta comunque digitale, con circa il 95% che realizza siti e circa il 90% che fa web marketing.
 
+Il costo per clic, 2,28 euro stimati, è basso, come per tutte le ricerche di agenzie in città.
 
 ### I confronti
 
-Il marketing bolognese ha una delle domande per agenzia più basse d'Italia tra le città, nono su dieci, ma è il secondo servizio della città per questo indicatore. Bologna ha quindi un mercato del marketing equilibrato, senza la pressione della domanda che si vede a Milano o Padova.
-
-Il confronto con la comunicazione spiega il dato: a Bologna molte imprese cercano "agenzia di comunicazione", più di tre volte le ricerche di marketing, e trovano nelle agenzie di comunicazione anche il supporto di marketing. Il servizio esiste, ma viene chiamato in un altro modo.
-
-Per la farmaceutica il marketing è scientifico e regolato, per i macchinari è analisi dei mercati internazionali, per l'elettronica gestione dei cicli di prodotto. Tre esigenze tecniche che richiedono competenze di settore: le agenzie generaliste servono meno di quelle con esperienza nel B2B industriale.
+Con Torino, Bologna ha la quota più alta di agenzie di marketing che lavorano soprattutto con grandi marchi, circa il 15%. Rispetto a Napoli, dove circa il 75% lavora soprattutto con PMI, la clientela bolognese è molto più varia.
 
 ### Il marketing e le imprese bolognesi
 
-**Macchinari e packaging.** Il marketing di un costruttore lavora sui mercati: quali paesi stanno investendo in nuove linee produttive, quali settori clienti crescono, come si muovono i concorrenti tedeschi e asiatici. Ne derivano piani per le fiere, per i distributori e per la rete commerciale.
+**Macchinari e packaging.** Per un costruttore di macchine il marketing parte dai mercati: in quali paesi e settori crescere, chi sono i concorrenti locali, come adattare l'offerta. L'agenzia aiuta a trasformare queste analisi in un piano per la rete commerciale e i distributori.
 
-**Elettronica e apparecchiature elettriche.** Prodotti con cicli di vita brevi: il marketing gestisce lanci, uscite di gamma, posizionamento di prezzo, e lavora con i distributori che rivendono i componenti.
+**Software e servizi informatici.** Il marketing serve a uscire dal mercato locale: definire per chi è il prodotto, come venderlo fuori dall'Emilia-Romagna, quali contenuti e campagne usare per arrivare a clienti che non conoscono l'azienda.
 
-**Chimica e farmaceutica.** Marketing scientifico: rapporti con gli specialisti, materiali per gli informatori, analisi delle prescrizioni e del mercato. Per la chimica industriale contano invece la sostenibilità dei prodotti e le certificazioni richieste dai clienti.
+**Logistica.** Per un operatore logistico il marketing è soprattutto segmentazione: quali settori servire, con quali servizi, a quale prezzo. L'agenzia aiuta a costruire offerte per settori precisi, come alimentare o farmaceutico, e a presentarle ai responsabili della catena di fornitura.
 
 ---
 
@@ -1280,35 +1272,33 @@ Le agenzie padovane che fanno pubblicità offrono quasi tutte anche social (circ
 
 ## Padova · Agenzia di marketing
 
-### Chi cerca un'agenzia di marketing a Padova
+### Il marketing a Padova
 
-A Padova le ricerche di un'agenzia di marketing sono circa 320 al mese, quante a Torino, città con il doppio degli abitanti. Il picco è a gennaio. In proporzione alle agenzie della rilevazione è uno dei rapporti più alti in assoluto, quasi 9 ricerche al mese per agenzia: la domanda supera l'offerta più che altrove.
+La keyword «agenzia marketing padova» registra su Google in media 320 ricerche al mese. Delle 84 agenzie padovane della rilevazione di AgenziaGiusta.it, 37 dichiarano servizi di marketing: circa il 45%, la quota più alta insieme a Roma.
 
-Le agenzie padovane di marketing sono tra le più esperte d'Italia per età mediana, seconda tra le dieci città, anche se solo circa il 15% di quelle che dichiarano la data di nascita esisteva prima del 2000.
-
+Circa il 40% di queste agenzie lavora soprattutto con piccole e medie imprese; nessuna dichiara di lavorare soprattutto con grandi marchi.
 
 ### La nostra lettura
 
-Il rapporto tra ricerche e offerta, tra i più alti d'Italia, si legge insieme all'assenza di grandi marchi tra i clienti delle agenzie: la domanda viene da piccole e medie imprese, che probabilmente cercano qualcuno che faccia da ufficio marketing esterno. In un tessuto di aziende che vendono ad altre aziende, il marketing serve spesso a costruire per la prima volta un metodo commerciale.
+A Padova le agenzie di marketing sono anche le più complete sul piano operativo: circa il 95% realizza siti e circa il 95% gestisce i social. Il marketing qui non è consulenza separata dall'esecuzione, ma un servizio che comprende tutto quello che serve per farlo.
 
-Le agenzie offrono quasi sempre anche siti e social, e hanno un'età mediana di circa diciotto anni, seconde in Italia. L'ipotesi è che il marketing padovano sia nato dentro le agenzie di comunicazione e web, come estensione naturale del servizio ai clienti. Per un terzista che vuole sviluppare un prodotto proprio servono però anche competenze di analisi di mercato e di prezzo, da verificare prima di scegliere.
+Lavorando con imprese medie e piccole, che raramente hanno un ufficio marketing, è probabile che l'agenzia faccia insieme da stratega e da esecutore: decide il piano e lo realizza. È un'ipotesi coerente con l'assenza di grandi clienti, che di solito hanno strutture interne e cercano fornitori più specializzati.
 
+Anche qui il marketing costa più della comunicazione: 2,92 euro a clic contro 2,24.
 
 ### I confronti
 
-Padova è terza in Italia per domanda di marketing per agenzia e seconda per diffusione del servizio tra le agenzie. È uno dei pochi casi in cui domanda e offerta sono entrambe alte. Nessuna agenzia lavora soprattutto per grandi marchi.
+Padova e Torino hanno lo stesso volume di ricerche, 320 al mese, e un costo per clic simile (2,92 e 2,84 euro). Ma a Torino circa il 15% delle agenzie di marketing lavora con grandi marchi, a Padova nessuna.
 
-Il confronto con Torino, che ha le stesse ricerche, è interessante: a Padova ci sono più agenzie che offrono marketing, ma la domanda per agenzia resta simile. Il territorio padovano, con meno della metà degli abitanti, ha una richiesta di marketing proporzionalmente molto più alta.
-
-Per i terzisti della meccanica il marketing è il passaggio verso un prodotto proprio, per la plastica una questione di sostenibilità, per l'ingrosso analisi dei dati di vendita. Il marketing padovano ha quindi un lavoro concreto da fare in tutti e tre i settori, più che in molte altre città.
+Rispetto a Verona, Padova ha agenzie di marketing più legate ai social e ai siti, Verona più alla grafica.
 
 ### Il marketing e le imprese padovane
 
-**Prodotti in metallo.** Molte aziende sono nate come terzisti e oggi vogliono vendere un prodotto proprio. Il marketing aiuta a fare il passaggio: capire a quali clienti rivolgersi, come differenziarsi dai concorrenti esteri più economici, come presentare la qualità di una lavorazione con argomenti misurabili.
+**Prodotti in metallo.** Il marketing per un'impresa di subfornitura comincia dalla domanda più semplice: chi sono i clienti migliori e dove trovarne altri simili. L'agenzia aiuta a costruire liste di aziende da contattare, offerte per settore e strumenti per i commerciali.
 
-**Gomma e plastica.** Il marketing qui affronta un tema preciso: la sostenibilità. Clienti e normative chiedono materiali riciclati e dati sull'impatto ambientale, e un'azienda che li sa raccontare con serietà ha un vantaggio commerciale concreto.
+**Gomma e plastica.** Molte imprese vendono a pochi grandi clienti. Il marketing lavora sulla diversificazione: nuovi settori di applicazione, nuovi materiali da proporre, presenza mirata nelle fiere dei settori clienti, non solo in quelle della plastica.
 
-**Commercio all'ingrosso.** Il marketing di un grossista lavora su assortimento, prezzi e servizio. L'analisi dei dati di vendita indica quali clienti stanno riducendo gli ordini, quali prodotti spingere, quali aree geografiche sono scoperte dalla rete commerciale.
+**Commercio all'ingrosso.** Per un grossista il marketing è soprattutto gestione dei clienti: chi compra cosa, chi ha smesso di ordinare, quali promozioni proporre e a chi. L'agenzia lavora su dati di vendita, programmi di fidelizzazione e campagne per la rete.
 
 ---
 
@@ -1686,31 +1676,31 @@ La clientela è simile a quella delle altre città del Nord-Est, con molte agenz
 
 ### Il marketing a Verona
 
-Le richieste di un'agenzia di marketing a Verona arrivano a circa 210 al mese, alla pari con Napoli; gennaio è il mese più intenso, luglio il più tranquillo. Ogni agenzia veronese che offre il servizio intercetta in media più di sei ricerche.
+La keyword «agenzia marketing verona» registra su Google in media 210 ricerche al mese, più di «web agency verona» (170). Delle 86 agenzie veronesi della rilevazione di AgenziaGiusta.it, 34 dichiarano servizi di marketing: circa il 40%.
 
+Circa il 35% lavora soprattutto con piccole e medie imprese, circa il 5% soprattutto con grandi marchi.
 
 ### La nostra lettura
 
-Più di sei ricerche al mese per ogni agenzia che offre marketing: a Verona la domanda è forte. Le agenzie abbinano quasi sempre web marketing e grafica, e lavorano raramente per grandi marchi. L'ipotesi è che la domanda venga da imprese medie che esportano, soprattutto nell'alimentare e nella pietra, e che hanno bisogno di qualcuno che le aiuti ad affrontare mercati esteri.
+A Verona il marketing si cerca più del sito: è uno dei pochi casi tra le dieci città, insieme a Padova e Bari, in cui «agenzia marketing» supera «web agency».
 
-Per queste imprese il marketing utile è quello che parte dall'analisi dei paesi e dei canali di vendita, prima della promozione. Conviene chiedere alle agenzie esperienze concrete di ingresso in nuovi mercati.
+Cercando un'agenzia di marketing più che una web agency, è probabile che molte imprese veronesi abbiano già un sito e cerchino qualcuno che lo faccia rendere: più contatti, più vendite. È un'ipotesi coerente con un tessuto di imprese medie, spesso già presenti online.
 
+Le agenzie di marketing veronesi sono legate soprattutto al web marketing (circa il 95%) e alla grafica (circa il 90%). Il costo per clic, 2,95 euro stimati, è simile a quello di Padova.
 
 ### I confronti
 
-Verona è settima per domanda di marketing per agenzia, ma terza per diffusione del servizio tra le agenzie. Il marketing è il secondo servizio della città per domanda. Un terzo delle agenzie si rivolge per lo più alle PMI, una quota bassa.
+Verona ha meno agenzie di marketing che lavorano soprattutto con PMI rispetto a Padova (circa il 35% contro circa il 40%), e la maggior parte dichiara clienti di ogni dimensione.
 
-Rispetto a Padova, Verona ha meno ricerche e meno domanda per agenzia, ma una clientela simile, orientata alle imprese medie. Le due città venete condividono un modello di agenzie che servono imprese strutturate.
-
-Per l'alimentare il marketing è ricerca sui consumatori e piani per l'export, per la logistica scelta della specializzazione, per il marmo costruzione della rete di distributori. L'alimentare è l'ambito dove il marketing veronese ha il ruolo più completo, dalla definizione del prodotto alla presenza sugli scaffali esteri.
+Rispetto a Napoli, che ha lo stesso volume di ricerche, il costo per clic è la metà: 2,95 euro contro 5,77.
 
 ### Il marketing e le imprese veronesi
 
-**Logistica.** Il marketing aiuta un operatore logistico a scegliere i settori su cui specializzarsi, come alimentare, farmaceutico o e-commerce, e a costruire offerte su misura. In un mercato competitivo sul prezzo, la specializzazione è il modo per uscire dalla gara al ribasso.
+**Logistica.** Per un operatore logistico il marketing serve a scegliere i mercati: quali settori e quali tratte presidiare, come confezionare servizi per tipi di clienti diversi, come presentarsi alle aziende che rivedono la propria catena di fornitura.
 
-**Industria alimentare.** Ricerche sui consumatori, analisi delle vendite per canale, piani per entrare in nuovi paesi. Il marketing decide formati, prezzi e promozioni, e lavora con la distribuzione per ottenere visibilità sugli scaffali.
+**Industria alimentare e delle bevande.** Qui il marketing lavora su canali e prezzi: quanto vendere nella grande distribuzione e quanto nei negozi specializzati, come posizionarsi all'estero, quali prodotti spingere nelle stagioni di vendita. Nel vino conta molto la scelta degli importatori e dei mercati.
 
-**Marmo e pietra.** Il marketing di un'azienda della pietra individua i mercati in cui l'edilizia di qualità cresce e costruisce la rete di distributori e progettisti. Le fiere restano il momento centrale dell'anno.
+**Macchinari.** Per i costruttori di macchine il marketing è soprattutto analisi dei mercati esteri e supporto ai distributori: materiali di vendita, formazione della rete, campagne congiunte con i rivenditori nei paesi più importanti.
 
 ---
 
@@ -2084,33 +2074,29 @@ Rispetto a Napoli, che ha un mercato nato nello stesso periodo, Roma ha più gra
 
 ### Il marketing a Roma
 
-Le ricerche online di un'agenzia di marketing a Roma sono circa 480 al mese, seconde dopo Milano, con il massimo a gennaio. La domanda supera ampiamente l'offerta: quasi nove ricerche al mese per ogni agenzia della rilevazione.
+La keyword «agenzia marketing roma» registra su Google in media 480 ricerche al mese. Delle 117 agenzie romane della rilevazione di AgenziaGiusta.it, 54 dichiarano servizi di marketing: circa il 45%, la quota più alta insieme a Padova.
 
-Tra tutti i servizi della città, il marketing ha le agenzie più giovani. La metà ha meno di diciotto anni.
-
+Circa il 60% di queste agenzie lavora soprattutto con piccole e medie imprese. Circa la metà delle agenzie è stata fondata nel primo decennio degli anni 2000.
 
 ### La nostra lettura
 
-Il marketing è il servizio romano con le agenzie più giovani, e le ricerche sono quasi nove per agenzia. Quasi sei agenzie su dieci lavorano con aziende piccole e medie. La domanda viene probabilmente da attività che non hanno strutture interne e cercano un supporto completo.
+Il costo per clic di «agenzia marketing roma», 4,13 euro stimati, è tra i più alti delle dieci città. A Roma le agenzie pagano molto per tutte le ricerche legate al digitale: anche «web agency roma» supera i 4,90 euro.
 
-Le agenzie abbinano quasi sempre social e web marketing: anche a Roma il marketing offerto dalle agenzie è soprattutto digitale. Per gli studi professionali e le imprese di servizi, molto presenti in città, questo può bastare; per le aziende che lavorano con la pubblica amministrazione servono invece competenze diverse, legate a gare e relazioni istituzionali.
+Pagando così tanto per farsi trovare, è probabile che le agenzie romane di marketing contino su Google come canale principale per i nuovi clienti, dove le agenzie sono tante e si somigliano. È un'ipotesi coerente con l'offerta: circa il 95% gestisce i social e circa il 95% fa web marketing, cioè vende proprio i servizi che usa per trovare clienti.
 
+Per un'azienda romana conviene chiedere a queste agenzie risultati misurabili già nel preventivo: costo per contatto, contatti attesi, tempi.
 
 ### I confronti
 
-Roma ha più di ogni altra città, in proporzione, agenzie che offrono marketing, quasi una su due, ed è seconda per domanda per agenzia. Il marketing è il terzo servizio della città per domanda. Quasi sei agenzie su dieci si rivolgono per lo più alle PMI.
-
-Rispetto a Milano, Roma ha più agenzie di marketing in proporzione e una clientela più orientata alle piccole imprese. Le ricerche per agenzia sono simili, ma il pubblico è diverso: a Milano imprese medie e grandi, a Roma attività di servizi e professionisti.
-
-Per il cinema il marketing parte prima delle riprese, per le telecomunicazioni è analisi di enormi quantità di dati, per gli studi professionali scelta delle specializzazioni. Gli studi professionali sono probabilmente il cliente più frequente del marketing romano, data la loro grande diffusione nella capitale.
+Le piccole imprese contano molto per il marketing romano: sono la clientela principale di circa il 60% delle agenzie, il doppio di Milano (circa 30%). I grandi marchi restano pochi, circa il 10%, ma a Napoli mancano del tutto.
 
 ### Il marketing e le imprese romane
 
-**Cinema e audiovisivo.** Il marketing di un prodotto audiovisivo inizia prima delle riprese: analisi del pubblico, scelta della data di uscita, strategia per i festival, accordi con le piattaforme. Dopo l'uscita, i dati di visione guidano le decisioni sulla distribuzione.
+**Software e servizi informatici.** Per chi vende alla pubblica amministrazione il marketing lavora su gare e accreditamenti: conoscere i bandi, preparare referenze, partecipare agli eventi dove si incontrano gli enti. Per chi vende alle imprese, su campagne e contenuti per generare contatti.
 
-**Telecomunicazioni.** Segmentazione dei clienti, analisi degli abbandoni, offerte per trattenere chi sta per passare alla concorrenza. Il marketing di un operatore lavora su enormi quantità di dati e su margini sottili.
+**Servizi di supporto alle imprese.** Il marketing di un call center o di un organizzatore di eventi serve a trovare committenti: definizione dei servizi, prezzi, casi di successo, contatto diretto con le aziende che esternalizzano queste attività.
 
-**Studi legali e commercialisti.** Il marketing di uno studio parte dalla scelta delle specializzazioni e dei clienti ideali: imprese, privati, settori precisi. Poi costruisce le relazioni, con eventi, pubblicazioni e collaborazioni con altri professionisti.
+**Studi legali e commercialisti.** Il marketing di uno studio è soprattutto scelta delle materie su cui specializzarsi e dei clienti da cercare, organizzazione di eventi e seminari per le imprese, cura dei rapporti con chi porta nuovi clienti.
 
 ---
 
@@ -2484,31 +2470,29 @@ L'offerta è centrata su grafica (circa l'80%) e siti (circa il 75%), meno integ
 
 ### Il marketing a Firenze
 
-Le ricerche di un'agenzia di marketing a Firenze sono circa 140 al mese, con il picco in ottobre. In rapporto alle agenzie censite che offrono il servizio la domanda è sostenuta, più di sei ricerche al mese ciascuna: a Firenze solo un'agenzia su quattro si propone per il marketing, una delle quote più basse d'Italia.
+La keyword «agenzia marketing firenze» registra su Google in media 140 ricerche al mese. Delle 86 agenzie fiorentine della rilevazione di AgenziaGiusta.it, solo 22 dichiarano servizi di marketing: circa il 25%, la quota più bassa delle dieci città.
 
+Le agenzie con clienti indicati sono diciannove: circa il 70% lavora soprattutto con piccole e medie imprese, nessuna soprattutto con grandi marchi.
 
 ### La nostra lettura
 
-Molta domanda per poche agenzie, quasi tutte rivolte a piccole imprese: il marketing a Firenze è un servizio scarso rispetto alle richieste. È probabile che chi cerca sia soprattutto una piccola attività, un albergo o un negozio, che vuole un supporto pratico per vendere di più.
+A Firenze poche agenzie usano l'etichetta «marketing», e quelle che la usano lavorano quasi solo con piccole imprese. È un dato che si basa su numeri piccoli, ma è netto.
 
-Un'ipotesi è che le agenzie fiorentine si definiscano più spesso come comunicazione, design o branding, coerentemente con la vocazione estetica della città, e meno come marketing. Per le imprese che cercano un supporto commerciale e analitico, come gli alberghi che devono gestire prezzi e canali, l'offerta locale specializzata può essere limitata.
+Presentandosi come «di marketing» soprattutto agenzie piccole e digitali, è probabile che a Firenze la parola indichi un servizio molto operativo, per negozi, artigiani e strutture turistiche che vogliono più clienti: è un'ipotesi coerente con l'offerta, con circa il 95% delle agenzie che realizza siti.
 
+Un clic sulla ricerca del marketing costa in media 3,08 euro, quasi un euro più della comunicazione in città (2,21).
 
 ### I confronti
 
-Primo servizio della città per richieste in rapporto alle agenzie, il marketing è anche quello che meno agenzie fiorentine propongono: la quota più bassa d'Italia, una su quattro. Le agenzie che lo fanno hanno quasi sempre clienti piccoli, seconde in Italia per peso delle PMI.
-
-Rispetto a Bologna, che ha più agenzie di marketing e meno domanda per agenzia, Firenze ha un mercato in cui l'offerta è scarsa rispetto alle richieste. È uno dei casi più chiari di spazio non coperto dalle agenzie locali.
-
-Per la pelletteria il marketing accompagna il passaggio a un marchio proprio, per gli alberghi gestisce prezzi e canali, per gli studi tecnici definisce le specializzazioni. Gli alberghi sono il settore che ha più bisogno di marketing analitico, perché la gestione dei ricavi è decisiva per la redditività.
+Firenze ha una quota di agenzie di marketing che lavorano soprattutto con PMI vicina a quella del Sud, circa il 70%, e lontana da Bologna e Milano (circa il 45% e il 30%).
 
 ### Il marketing e le imprese fiorentine
 
-**Pelletteria.** Il marketing accompagna il passaggio da terzista a marchio: analisi dei mercati, posizionamento di prezzo, scelta dei canali di vendita tra negozi multimarca, e-commerce e grandi magazzini esteri. È un percorso di anni, che richiede scelte coerenti.
+**Pelletteria.** Per le imprese che passano da terziste a marchio proprio il marketing è la parte più difficile: scegliere a quale cliente vendere, a quale prezzo, attraverso quali negozi o canali online. L'agenzia aiuta a costruire un'offerta che non entri in conflitto con i committenti.
 
-**Alberghi e strutture ricettive.** Il marketing alberghiero lavora sulla gestione dei ricavi: prezzi che cambiano con la domanda, distribuzione tra canali, pacchetti per eventi e fiere. I dati di occupazione guidano tutte le decisioni.
+**Alberghi.** Il marketing alberghiero lavora su prezzi e canali: quante camere vendere sui portali e quante con prenotazione diretta, come cambiare i prezzi nelle stagioni, quali mercati di turisti cercare.
 
-**Studi di architettura e ingegneria.** Il marketing di uno studio definisce i settori su cui puntare, come residenziale, ospitalità o restauro, e costruisce relazioni con committenti, imprese e altri studi. Le gare e i concorsi richiedono materiali di presentazione dedicati.
+**Studi di architettura e ingegneria.** Per uno studio il marketing è scelta dei settori e dei clienti: residenziale, uffici, alberghi, enti pubblici. L'agenzia aiuta a costruire un'offerta riconoscibile per ciascuno.
 
 ---
 
@@ -2882,33 +2866,29 @@ Le agenzie pubblicitarie napoletane sono le più legate al sito: circa il 90% re
 
 ### Il marketing a Napoli
 
-Circa 210 ricerche al mese, come a Verona: a Napoli la domanda di un'agenzia di marketing è robusta, con il massimo a gennaio. Il rapporto con l'offerta supera le sei ricerche al mese per agenzia.
+La keyword «agenzia marketing napoli» registra su Google in media 210 ricerche al mese. Delle 95 agenzie napoletane della rilevazione di AgenziaGiusta.it, 32 dichiarano servizi di marketing: circa il 35%.
 
-Il marketing è il servizio napoletano con le agenzie più giovani: metà è nata dopo il 2010.
-
+Circa il 75% lavora soprattutto con piccole e medie imprese, la quota più alta delle dieci città, e circa il 50% è nato tra il 2011 e il 2020.
 
 ### La nostra lettura
 
-Agenzie giovani e clienti piccoli: il marketing napoletano è nato con una nuova generazione di professionisti, spesso formati nel digitale, che ha trovato a Napoli una domanda da parte di imprese che prima non facevano marketing. Il servizio è quindi pratico, legato a strumenti concreti più che a grandi strategie.
+Il costo per clic di «agenzia marketing napoli» è il più alto delle dieci città: 5,77 euro stimati, più di Roma (4,13) e Milano (3,99), con un volume di ricerche molto più basso.
 
-Un'ipotesi è che una nuova generazione di professionisti, spesso formati nel digitale, abbia trovato a Napoli una domanda di marketing da parte di imprese piccole che prima non ne facevano. Per il commercio e la formazione, i settori più presenti, il marketing utile è quello pratico, fatto di dati sui clienti e iniziative misurabili.
+Pagando così tanto, è probabile che le agenzie napoletane di marketing considerino Google il loro canale principale per trovare clienti, in un mercato di agenzie giovani che non possono contare su relazioni costruite negli anni. È un'ipotesi coerente con l'età del mercato e con la clientela fatta quasi solo di piccole imprese.
 
+Per un'azienda napoletana vuol dire che gli annunci in cima ai risultati mostrano le agenzie più aggressive nel cercare clienti. Conviene confrontarle con quelle che compaiono nei risultati normali.
 
 ### I confronti
 
-Il marketing napoletano ha la clientela più piccola d'Italia, quasi tre agenzie su quattro lavorano per PMI, ed è quinto per domanda in rapporto all'offerta. In città è il secondo servizio più richiesto.
-
-Rispetto a Verona, che ha le stesse ricerche, Napoli ha una clientela molto più piccola: un terzo di piccole imprese a Verona, tre quarti a Napoli. Lo stesso servizio serve imprese di dimensioni molto diverse.
-
-Per il commercio il marketing è fidelizzazione e assortimento, per la sartoria scelta dei canali di vendita, per la formazione analisi della domanda di lavoro. La sartoria è il comparto in cui il marketing napoletano può aprire le opportunità più grandi, portando laboratori artigiani verso mercati esteri disposti a pagare prezzi alti.
+Rispetto a Roma, Napoli ha più agenzie di marketing che lavorano soprattutto con PMI (circa il 75% contro circa il 60%) e nessuna orientata ai grandi marchi. Rispetto a Verona, con lo stesso volume di ricerche, il costo per clic è doppio.
 
 ### Il marketing e le imprese napoletane
 
-**Commercio al dettaglio.** Il marketing di un negozio lavora su assortimento, prezzi, fidelizzazione: tessere, promozioni per i clienti abituali, eventi in negozio. Conoscere i propri clienti, anche con strumenti semplici, permette di competere con le grandi catene.
+**Commercio al dettaglio.** Il marketing di un negozio lavora su clienti abituali e nuovi: programmi fedeltà, raccolta dei contatti in negozio, promozioni mirate, misura di quanto rende ogni iniziativa in vendite.
 
-**Abbigliamento e sartoria.** Il marketing aiuta un laboratorio a scegliere: vendere al dettaglio, ai negozi multimarca, all'estero, online. Ogni canale richiede prezzi, servizi e comunicazione diversi.
+**Abbigliamento e sartoria.** Per un marchio di sartoria il marketing è scelta del mercato: vendere a Napoli, in Italia o all'estero, nei negozi o online, a quale prezzo. L'agenzia aiuta a costruire un'offerta coerente con il posizionamento artigianale.
 
-**Scuole e formazione.** Analisi della domanda di lavoro per proporre corsi utili, accordi con aziende per gli stage, strategie per gli enti che partecipano a bandi pubblici di formazione.
+**Scuole e formazione.** Il marketing di una scuola lavora sul percorso delle famiglie: da quando cercano informazioni a quando si iscrivono, con contatti seguiti nel tempo, incontri, materiali chiari su costi e risultati.
 
 ---
 
@@ -3280,33 +3260,31 @@ Sulla clientela Bari è vicina a Palermo, con circa il 55% di agenzie che lavora
 
 ## Bari · Agenzia di marketing
 
-### Chi cerca un'agenzia di marketing a Bari
+### Il marketing a Bari
 
-Le ricerche di un'agenzia di marketing a Bari sono circa 170 al mese, quante a Bologna. Il picco è a gennaio, il minimo a giugno. In rapporto alle agenzie della rilevazione la domanda è alta, circa 6 ricerche al mese per agenzia: poche agenzie per molte richieste.
+La keyword «agenzia marketing bari» registra su Google in media 170 ricerche al mese, quasi il doppio di «web agency bari». Delle 80 agenzie baresi della rilevazione di AgenziaGiusta.it, 28 dichiarano servizi di marketing: circa il 35%.
 
+Le agenzie con clienti indicati sono diciannove: circa il 65% lavora soprattutto con piccole e medie imprese.
 
 ### La nostra lettura
 
-Le ricerche di marketing a Bari sono più di sei per agenzia, e le agenzie lavorano per quasi due terzi con piccole e medie imprese. Il servizio è offerto da circa un'agenzia su tre. La domanda supera l'offerta.
+A Bari il marketing è la seconda ricerca di agenzie dopo la comunicazione, e supera nettamente il sito. Le agenzie che lo offrono realizzano quasi tutte siti (circa il 95%) e gestiscono i social (circa il 90%).
 
-Un'ipotesi è che il distretto del mobile e l'industria alimentare, entrambi impegnati nell'export, abbiano bisogno di competenze di marketing internazionale che il mercato locale fatica a offrire, perché le agenzie abbinano il marketing soprattutto a siti e social. Per queste imprese conviene cercare esperienze specifiche di ingresso nei mercati esteri.
+Cercando marketing più che web agency, è probabile che anche a Bari, come a Verona, molte imprese abbiano già un sito e cerchino chi le aiuti a trovare clienti. È un'ipotesi; con questi volumi bastano poche decine di ricerche per cambiare l'ordine.
 
+Il costo per clic, 2,86 euro stimati, è molto più basso di Napoli (5,77): a Bari la concorrenza online tra agenzie di marketing è meno intensa.
 
 ### I confronti
 
-Bari è ottava in Italia per domanda di marketing per agenzia, ma il marketing è il secondo servizio della città su questo indicatore. È terza per quota di agenzie di marketing orientate alle imprese di piccola taglia.
-
-Rispetto a Bologna, che ha le stesse ricerche, Bari ha una clientela più piccola e meno agenzie che offrono marketing. Il marketing barese serve imprese di dimensioni minori, con esigenze più pratiche.
-
-Per il mobile il marketing gestisce rivenditori e consumatori, per l'alimentare l'ingresso nei mercati esteri, per la ristorazione i dati dei clienti. L'alimentare è il comparto in cui il marketing barese ha le sfide più complesse, perché portare olio e pasta in un nuovo paese richiede analisi di prezzi, canali e gusti locali.
+Bari e Napoli hanno una clientela simile, con molte agenzie che lavorano soprattutto con PMI (circa il 65% e circa il 75%), ma un costo per clic molto diverso. Bari ha poche agenzie con grandi clienti, circa il 5%.
 
 ### Il marketing e le imprese baresi
 
-**Mobili e arredo.** Il marketing di un'azienda del mobile deve gestire due clienti: il rivenditore, che sceglie cosa mettere in negozio, e il consumatore finale. Si lavora su prezzi e posizionamento, sul supporto ai punti vendita, sulle campagne che portano clienti nei negozi che espongono il marchio.
+**Mobili e arredo.** Il marketing per un produttore di imbottiti lavora sulla rete di vendita: quali rivenditori scegliere, con quali condizioni, come sostenerli con promozioni e materiali. Per chi vende anche al pubblico, su prezzi e canali online.
 
-**Industria alimentare.** Entrare in un nuovo mercato estero richiede analisi: gusti locali, prezzi dei concorrenti, canali di vendita. Il marketing prepara il piano di ingresso, sceglie i formati e le confezioni, organizza le degustazioni e le prime promozioni.
+**Industria alimentare e delle bevande.** Il marketing serve a scegliere i mercati e i canali: grande distribuzione, negozi specializzati, ristorazione, estero. L'agenzia aiuta a costruire un'offerta per ciascuno, con prezzi e confezioni adatti.
 
-**Ristorazione.** Il marketing di un ristorante lavora sui dati: quali giorni sono vuoti, quali piatti rendono di più, quanti clienti tornano. Programmi fedeltà, menu stagionali, offerte per i giorni feriali trasformano queste informazioni in incassi.
+**Software e servizi informatici.** Per le imprese informatiche baresi il marketing serve a uscire dal mercato regionale: definire a chi vendere in Italia, con quali argomenti, attraverso quali campagne ed eventi.
 
 ---
 
@@ -3678,31 +3656,27 @@ Le agenzie pubblicitarie palermitane offrono anche grafica e siti, entrambi into
 
 ### Il marketing a Palermo
 
-Palermo è ultima tra le dieci città per ricerche di un'agenzia di marketing, circa 70 al mese, con il massimo a marzo. In rapporto alle agenzie censite che offrono il servizio la domanda è comunque di circa tre ricerche al mese ciascuna.
+La keyword «agenzia marketing palermo» registra su Google in media 70 ricerche al mese, il valore più basso delle dieci città. Delle 66 agenzie palermitane della rilevazione di AgenziaGiusta.it, 22 dichiarano servizi di marketing: circa il 35%.
 
+Le agenzie con clienti indicati sono diciannove: circa il 55% lavora soprattutto con piccole e medie imprese.
 
 ### La nostra lettura
 
-Il rapporto tra ricerche e agenzie non è basso come il volume assoluto farebbe pensare: chi cerca un'agenzia di marketing a Palermo trova poche risposte. Le agenzie che offrono il servizio lavorano per più della metà con imprese piccole.
+A Palermo il marketing si cerca poco, ma costa più della comunicazione: 2,63 euro per clic stimati, contro 1,63 per «agenzia comunicazione palermo».
 
-Un'ipotesi è che il marketing sia percepito dalle imprese palermitane come un servizio per aziende grandi, mentre le piccole si concentrano su strumenti più immediati come i social. Per la sanità privata e il trasporto marittimo, settori importanti della città, il marketing ha invece un ruolo concreto nella gestione dei prezzi, delle convenzioni e della capacità.
-
+Pagando di più per il marketing che per la comunicazione, è probabile che a Palermo a comprare annunci siano soprattutto le agenzie più digitali, che vendono campagne e risultati misurabili e sono abituate a usare Google per sé. È un'ipotesi coerente con l'offerta: circa il 90% realizza siti e circa il 90% gestisce i social.
 
 ### I confronti
 
-Nel confronto nazionale sul rapporto tra richieste e agenzie Palermo occupa l'ultimo posto, e ha anche poche agenzie che si propongono per questo lavoro, circa una su tre. Eppure il marketing è il secondo servizio cittadino per domanda.
-
-Rispetto a Bari, Palermo ha meno della metà delle ricerche e una clientela un po' meno orientata alle piccole imprese. Il marketing palermitano ha un mercato ridotto, ma con margini di crescita.
-
-Per la sanità privata il marketing analizza la domanda del territorio, per il trasporto marittimo gestisce prezzi e capacità, per il commercio conosce i clienti. La sanità privata è il campo in cui il marketing palermitano può dare i risultati più concreti, individuando i servizi richiesti e le convenzioni utili.
+Rispetto a Bari, Palermo ha meno della metà delle ricerche (70 contro 170) e un costo per clic un po' più basso. La clientela è simile, con poco più della metà delle agenzie che lavora soprattutto con PMI.
 
 ### Il marketing e le imprese palermitane
 
-**Studi medici e sanità privata.** Il marketing di un centro sanitario analizza la domanda del territorio: quali esami hanno lunghe attese nel servizio pubblico, quali specialità mancano, quali convenzioni con assicurazioni e aziende possono portare pazienti. Ne derivano offerte di servizi e accordi.
+**Studi medici e sanità privata.** Il marketing di un poliambulatorio lavora su quali prestazioni sviluppare, a quali prezzi, come far tornare i pazienti per controlli e visite periodiche, come gestire le prenotazioni per ridurre gli appuntamenti persi.
 
-**Trasporto marittimo.** Prezzi variabili, gestione della capacità, accordi con agenzie di viaggio e tour operator. Il marketing di una compagnia di navigazione è vicino a quello di una compagnia aerea, con dati di prenotazione analizzati ogni giorno.
+**Commercio al dettaglio.** Per un negozio il marketing è conoscenza dei clienti: chi compra, quando, cosa. Con questi dati si costruiscono promozioni, programmi fedeltà e offerte per i turisti nei mesi di maggiore afflusso.
 
-**Commercio al dettaglio.** Per un negozio il marketing significa conoscere i propri clienti, scegliere l'assortimento giusto, decidere quando fare promozioni. Anche i turisti sono un pubblico da considerare, soprattutto in centro.
+**Costruzione di edifici.** Per chi costruisce e vende, il marketing parte prima del progetto: analisi della domanda nella zona, tipologia di appartamenti da costruire, prezzi. L'agenzia aiuta a progettare l'offerta prima di pubblicizzarla.
 
 ---
 
