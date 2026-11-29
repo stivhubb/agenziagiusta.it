@@ -98,9 +98,9 @@ export function ElencoAgenzie({
             </ul>
           </details>
           <p className="agenzie__nota">
-            Elenco illustrativo, con le agenzie in evidenza scelte a caso ogni settimana. Dati presi
-            dai siti delle agenzie; essere in elenco non implica collaborazione con AgenziaGiusta.it
-            {partner.length > 0 ? ", tranne per le agenzie partner ★, che possono ricevere le richieste inviate dal sito." : "."}
+            Agenzie in evidenza scelte a caso ogni settimana. Essere in elenco non implica collaborazione
+            con AgenziaGiusta.it
+            {partner.length > 0 ? ", tranne per le partner ★, che ricevono le richieste dal sito." : "."}
           </p>
         </>
       ) : (

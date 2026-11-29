@@ -15,6 +15,16 @@ export const metadata: Metadata = metadati({
 export default function Brief() {
   return (
     <>
+      <section className="contenitore passi-brief">
+        <ol className="passi-compatti">
+          {quiz.passiBrief.map((passo, i) => (
+            <li key={passo}>
+              <span className="passi-compatti__numero">{i + 1}</span>
+              {passo}
+            </li>
+          ))}
+        </ol>
+      </section>
       <Quiz />
       <StrisciaAgenzie />
     </>

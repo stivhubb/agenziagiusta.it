@@ -78,20 +78,20 @@ export default async function Pagina({ params }: PageProps<"/[slug]/[citta]">) {
   const plurale = verticale.locale.plurale;
   const conClienti = dati && dati.clienti.n >= 15;
   // Testi della pagina (content/testi-citta.ts): domanda, lettura, confronti e settori della città.
-  const testi = testiCitta[`${verticale.slug}/${c.slug}`] ?? [];
+  const tutti = testiCitta[`${verticale.slug}/${c.slug}`] ?? [];
+  // Il primo paragrafo (domanda e mercato in quella città) fa da introduzione: così l'apertura è
+  // diversa in ogni pagina. La sezione da cui viene, se resta vuota, non si mostra.
+  const apertura = tutti[0]?.paragrafi[0];
+  const testi = tutti
+    .map((s, i) => (i === 0 ? { ...s, paragrafi: s.paragrafi.slice(1) } : s))
+    .filter((s) => s.paragrafi.length > 0 || (s.voci?.length ?? 0) > 0);
   return (
     <>
       <DatiPercorso voci={[genitore, { nome: c.nome, percorso: percorsoLocale(verticale, c) }]} />
       <Intro
         percorso={[{ nome: genitore.nome, href: genitore.percorso }, { nome: c.nome }]}
         titolo={titoloLocale(verticale, c)}
-        intro={
-          dati
-            ? [
-                `I dati di questa pagina sono stime di AgenziaGiusta.it sulle ${plurale.toLowerCase()} con sede ${a(c.nome)} e provincia, ricavate dall'analisi dei loro siti (rilevazione di ottobre 2026).`,
-              ]
-            : undefined
-        }
+        intro={apertura ? [apertura] : undefined}
         segnaposto="[DATI DELLA RILEVAZIONE: DA GENERARE]"
       >
         <p className="paragrafo">

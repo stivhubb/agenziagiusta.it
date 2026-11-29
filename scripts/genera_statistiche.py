@@ -105,7 +105,6 @@ for s, (voce, fanno, breve) in SERVIZI.items():
         schema = [["Agenzie che " + fanno, f"{stima(d['quota'])}, {confronto} ({stima(m['quota'])})"]]
         if d["agenzie"] >= 15:
             ic = d["inCitta"]
-            schema.append([f"Sede nel comune di {nome}", "quasi tutte" if ic >= 0.95 else f"{stima(ic)}, le altre in provincia"])
             cl, cm = d["clienti"], m["clienti"]
             if cl["n"] >= MIN_CLIENTI:
                 schema.append(["Clienti soprattutto piccole e medie imprese", f"{stima(cl['pmi'])} (media delle dieci città: {stima(cm['pmi'])})"])

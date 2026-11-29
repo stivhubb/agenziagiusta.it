@@ -341,6 +341,12 @@ export const passi: Passo[] = [
 ];
 
 export const quiz = {
+  // Passi mostrati in cima alla pagina del brief (le pagine servizio + città hanno solo il pulsante).
+  passiBrief: [
+    "Rispondi alle domande sul tuo progetto",
+    "Ricevi il brief via email, in PDF",
+    "Ti contatta un'agenzia adatta al tuo progetto",
+  ],
   seo: {
     title: "Crea il brief per la tua agenzia",
     description:
