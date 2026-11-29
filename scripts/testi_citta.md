@@ -8,33 +8,33 @@ Fonti: volumi di ricerca Google (media ottobre 2025 – settembre 2026); rilevaz
 
 ### La comunicazione a Milano
 
-A Milano un'agenzia di comunicazione si cerca circa 720 volte al mese, terza città dopo Roma e Torino. La domanda è più forte a gennaio. Le agenzie di comunicazione sono le più esperte tra tutti i servizi della città: circa il 45% di quelle che indicano l'anno di nascita esisteva già prima del 2000, e l'età mediana è di circa vent'anni.
+A Milano la keyword «agenzia comunicazione milano» viene cercata su Google in media 720 volte al mese, meno di «agenzia comunicazione roma» e «agenzia comunicazione torino», entrambe a 880. Tra le 133 agenzie milanesi analizzate da AgenziaGiusta.it, 93 indicano la comunicazione tra i propri servizi: circa il 70%.
 
-È anche il servizio in cui la clientela dei grandi marchi pesa di più: circa il 30% delle agenzie lavora soprattutto con loro.
-
+È il mercato più anziano delle dieci città: circa il 45% delle agenzie di comunicazione che indicano l'anno di fondazione esisteva già prima del 2000, contro circa il 15% a Napoli.
 
 ### La nostra lettura
 
-Il dato che colpisce è l'età: le agenzie di comunicazione sono le più anziane di Milano, ma le ricerche a loro rivolte sono meno di quelle di Roma e Torino. Una spiegazione possibile è che a Milano le aziende arrivino a un'agenzia di comunicazione soprattutto per conoscenza diretta, attraverso reti professionali, gare e passaparola, e meno attraverso una ricerca su Google. Le agenzie storiche lavorano spesso con gli stessi clienti da anni, e quasi un terzo dichiara di servire soprattutto grandi marchi: un tipo di rapporto che raramente nasce da una ricerca online.
+Il volume della keyword, da solo, dice poco sulla domanda milanese. Conta di più quanto pesa sul totale. Tra le 17 keyword di agenzie che seguiamo per ogni città, «agenzia comunicazione milano» raccoglie circa il 15% delle ricerche: 720 su circa 4.260 al mese. A Torino la stessa keyword pesa circa il 40%, a Bologna circa il 45%. A Milano le ricerche si dividono tra servizi più precisi: «agenzia pubblicitaria milano» e «web agency milano» valgono quanto la comunicazione, «agenzia marketing milano» 590, «agenzia seo milano» 390.
 
-Gli abbinamenti più frequenti, social e grafica, suggeriscono che anche le agenzie nate prima del web abbiano trasformato la propria offerta, portando i servizi tradizionali sui canali digitali invece di affidarli a specialisti esterni.
+Dividendosi le ricerche tra servizi specifici, è probabile che a Milano chi cerca un'agenzia sappia già di quale servizio ha bisogno: è un'ipotesi, coerente con un mercato di aziende abituate a comprare comunicazione. Per i grandi clienti la keyword misura poco in ogni caso. Circa il 30% di queste agenzie lavora soprattutto con grandi marchi, che di solito scelgono l'agenzia con una gara, spesso con l'aiuto di un consulente, più che partendo da Google.
 
+Il costo per clic stimato di «agenzia comunicazione milano» è di 2,92 euro, vicino a Roma (2,95) e sopra Torino (2,57) e Bologna (1,76). Il costo per clic lo fanno le agenzie che comprano annunci su quella ricerca: un valore alto indica che anche a Milano, accanto alle agenzie che lavorano su gara, molte cercano clienti online.
+
+Per un'azienda che cerca un'agenzia a Milano la conseguenza pratica è definire prima il perimetro del lavoro. Sotto l'etichetta «comunicazione» si trovano gruppi che seguono grandi clienti su tutti i mezzi e studi più piccoli che lavorano soprattutto su social e grafica: circa l'80% e circa il 75% di queste agenzie offrono anche questi due servizi.
 
 ### I confronti
 
-Rispetto alle altre città, Milano ha la quota più bassa di agenzie di comunicazione che lavorano soprattutto con aziende piccole e medie: meno di una su quattro, contro più di sei su dieci a Napoli. Il rapporto tra ricerche e agenzie è invece nella media, quinto tra le dieci città. Milano non è quindi il mercato con più domanda per agenzia, ma quello con la clientela più grande.
+Milano ha la quota più bassa di agenzie di comunicazione che lavorano soprattutto con piccole e medie imprese, circa il 25%, contro circa il 60% di Napoli e circa il 65% di Bari. Ha invece la quota più alta di agenzie che lavorano soprattutto con grandi marchi, circa il 30%, davanti a Torino (circa 25%) e Roma (circa 15%).
 
-Dentro la città, la comunicazione è terza per ricerche per agenzia, dopo pubblicità e marketing. Chi cerca "agenzia di comunicazione" a Milano trova più concorrenza di chi cerca "agenzia pubblicitaria", anche se spesso si tratta delle stesse agenzie.
-
-Incrociando con i settori, la comunicazione è il servizio più adatto alla finanza: un gruppo bancario ha bisogno di coordinare molti pubblici, cosa che un'agenzia di pubblicità o di web marketing da sola non copre. Per uno studio di design, invece, la comunicazione conta meno delle relazioni dirette e delle pubblicazioni.
+Sull'anzianità la distanza da Napoli è netta: lì circa la metà delle agenzie di comunicazione è nata tra il 2000 e il 2010. Essendosi formati in epoche diverse, i due mercati hanno probabilmente origini diverse, Milano attorno alla pubblicità tradizionale e Napoli con l'arrivo del web. È un'ipotesi, ma spiega perché a Napoli circa il 90% delle agenzie di comunicazione realizza anche siti.
 
 ### La comunicazione e le imprese milanesi
 
-**Finanza e assicurazioni.** La comunicazione di un gruppo finanziario tiene insieme molti pubblici: clienti, investitori, dipendenti, istituzioni. Il lavoro riguarda il bilancio di sostenibilità, la comunicazione interna, gli eventi istituzionali, e una linea coerente su tutti i canali.
+**Finanza e assicurazioni.** Per un gruppo finanziario l'agenzia di comunicazione lavora soprattutto sulla comunicazione istituzionale: rapporti con gli investitori e con la stampa economica, comunicazione interna nelle riorganizzazioni e nelle fusioni, bilancio di sostenibilità, che molti gruppi pubblicano ogni anno e che è diventato una parte stabile del lavoro.
 
-**Software e servizi digitali.** Aziende che crescono in fretta e cambiano spesso. La comunicazione aiuta a raccontare in modo chiaro cosa fa l'azienda, a gestire i lanci e a costruire una reputazione presso clienti, investitori e possibili dipendenti.
+**Software e servizi digitali.** Le software house chiedono all'agenzia di comunicazione soprattutto un racconto chiaro di prodotti difficili da spiegare: posizionamento, lanci, casi di studio scritti insieme ai clienti, presenza agli eventi di settore. È un settore che misura molto: conviene un'agenzia capace di collegare la comunicazione ai contatti commerciali che produce.
 
-**Design e servizi professionali.** Qui la comunicazione è soprattutto reputazione nel proprio ambiente: presenza agli eventi giusti, pubblicazioni, relazioni con altri professionisti. Un'agenzia esperta conosce il calendario della città e i suoi appuntamenti.
+**Design, fotografia e altri servizi professionali.** Per gli studi di design la comunicazione è posizionamento: selezione dei progetti, premi, pubblicazioni di settore, presenza agli appuntamenti della città, a partire dalla Design Week di aprile. Il budget è di solito ridotto e l'agenzia lavora più sui contenuti e sui rapporti con la stampa di settore che sulla pubblicità.
 
 ---
 
@@ -418,33 +418,31 @@ La finanza commissiona soprattutto video esplicativi, con lunghe revisioni legal
 
 ### La comunicazione a Torino
 
-Torino e Roma sono le città in cui si cerca di più un'agenzia di comunicazione, circa 880 volte al mese. A Torino il picco arriva in ottobre. Le ricerche per agenzia superano le dieci al mese, uno dei rapporti più alti in Italia.
+A Torino la keyword «agenzia comunicazione torino» viene cercata su Google in media 880 volte al mese. Delle 114 agenzie torinesi analizzate da AgenziaGiusta.it, 83 offrono comunicazione: circa il 75%.
 
-Insieme alla pubblicità è il servizio con le agenzie più esperte della città: circa un quarto di quelle che indicano l'anno di nascita era attivo prima del 2000, e l'età mediana è intorno ai diciotto anni.
-
+È un mercato giovane: circa il 40% delle agenzie di comunicazione che indicano l'anno di fondazione è nato tra il 2011 e il 2020, la quota più alta insieme a Firenze, e solo circa il 25% esisteva prima del 2000.
 
 ### La nostra lettura
 
-Torino ha lo stesso volume di ricerche di Roma per un'agenzia di comunicazione, con una popolazione molto più piccola: più di dieci ricerche al mese per ogni agenzia. Il picco cade in ottobre, non a inizio anno come nella maggior parte delle città. Un'ipotesi è il calendario industriale: molte imprese manifatturiere chiudono i budget in autunno e preparano in quel momento le fiere internazionali di inizio anno.
+A Torino la keyword ha lo stesso volume di Roma e più di Milano, ma costa meno a chi compra annunci: 2,57 euro per clic stimati, contro 2,95 a Roma e 2,92 a Milano. A parità di ricerche, un prezzo più basso vuol dire che meno agenzie si contendono quella ricerca con la pubblicità.
 
-Le agenzie torinesi di comunicazione restano comunque tra le più giovani d'Italia. Il territorio ha vissuto negli ultimi quindici anni una trasformazione profonda, con la riduzione dell'industria dell'auto e la crescita dei servizi: è plausibile che molte agenzie siano nate proprio in questa fase, fondate da professionisti usciti dagli uffici comunicazione delle grandi aziende.
+Cercando così spesso «comunicazione» e così poco servizi precisi («agenzia pubblicitaria torino» si ferma a 260 ricerche al mese), è probabile che a Torino molte aziende usino la parola come etichetta generale, per un fornitore che segua un po' tutto. È un'ipotesi, coerente con l'offerta: circa l'80% di queste agenzie fa anche grafica e circa il 75% gestisce i social.
 
+C'è però una seconda Torino. Circa il 25% delle agenzie di comunicazione lavora soprattutto con grandi marchi, una quota seconda solo a Milano. Sono le agenzie legate all'industria e ai suoi fornitori, che arrivano ai clienti più per gare e relazioni che dagli annunci.
 
 ### I confronti
 
-La comunicazione è il servizio con la domanda per agenzia più alta di Torino, più di dieci ricerche al mese, e la città è seconda in Italia su questo indicatore, dietro Roma. Quattro agenzie su dieci lavorano soprattutto con le PMI, una quota più bassa di Roma o Napoli ma molto più alta di Milano.
+Rispetto a Milano, con cui condivide una quota alta di grandi clienti, Torino ha più agenzie che lavorano soprattutto con piccole e medie imprese: circa il 40% contro circa il 25%. Rispetto a Roma, che ha lo stesso volume di ricerche, ha meno agenzie che lavorano soprattutto con PMI: a Roma sono circa il 55%.
 
-Il confronto con la pubblicità dice molto: le ricerche di comunicazione sono più di tre volte quelle di pubblicità, e anche le agenzie che offrono comunicazione sono più del doppio. A Torino "comunicazione" è la parola con cui aziende e agenzie si incontrano, mentre a Milano la pubblicità ha ancora più domanda.
-
-Tra i settori torinesi la comunicazione serve soprattutto all'automotive in trasformazione, che deve spiegare cambiamenti industriali a dipendenti, clienti e territorio. L'aerospazio ne fa un uso istituzionale e selettivo, l'edilizia la usa per uscire dalla gara sul prezzo. Tre motivazioni diverse per lo stesso servizio.
+Sull'età Torino sta in fondo alla classifica delle dieci città, insieme a Roma: un'agenzia di comunicazione torinese ha in media circa 18 anni, contro circa 25 a Bologna.
 
 ### La comunicazione e le imprese torinesi
 
-**Automotive.** La comunicazione di un'azienda della filiera deve tenere insieme clienti internazionali, dipendenti e territorio. In una fase di trasformazione industriale conta la trasparenza: spiegare investimenti, cambiamenti produttivi, nuove competenze, prima che lo facciano altri.
+**Automotive.** In una filiera che sta cambiando, l'agenzia di comunicazione lavora soprattutto sul racconto della trasformazione: nuovi prodotti per l'elettrico, riconversione di stabilimenti, rapporti con sindacati e territorio. Sono momenti in cui servono comunicazione interna, rapporti con la stampa economica e una voce coerente verso clienti internazionali.
 
-**Aerospazio e ferroviario.** Aziende che lavorano su progetti lunghi e spesso riservati. La comunicazione costruisce una presenza istituzionale credibile, cura i rapporti con gli enti e racconta l'innovazione senza rivelare dettagli coperti da accordi.
+**Prodotti in metallo.** Per un'impresa di subfornitura il compito dell'agenzia è costruire un'identità che finora non c'era: un nome riconoscibile, una presentazione aziendale chiara, un modo coerente di raccontare competenze e clienti serviti. È la base su cui poi lavorano sito, cataloghi e fiere.
 
-**Imprese edili specializzate.** Per un'impresa edile comunicare significa mostrare il lavoro fatto: foto dei cantieri, testimonianze dei clienti, certificazioni. Una comunicazione ordinata aiuta a uscire dalla competizione sul solo prezzo.
+**Software e servizi informatici.** Le software house torinesi chiedono all'agenzia di comunicazione di spiegare in modo semplice cosa fanno, a clienti che spesso non sono tecnici: posizionamento, linguaggio, casi di studio con aziende note del territorio.
 
 ---
 
@@ -822,33 +820,31 @@ Per l'automotive e l'aerospazio servono produzioni tecniche, con attrezzature e 
 
 ### La comunicazione a Bologna
 
-Bologna e Padova sono appaiate, con circa 590 ricerche mensili di un'agenzia di comunicazione; in autunno, a ottobre, si tocca il massimo. Il rapporto con l'offerta è tra i più alti, vicino alle nove ricerche per ogni agenzia censita.
+A Bologna la keyword «agenzia comunicazione bologna» viene cercata su Google in media 590 volte al mese. Delle 85 agenzie bolognesi analizzate da AgenziaGiusta.it, 66 offrono comunicazione: circa l'80%, la quota più alta delle dieci città.
 
-Nessuna città ha agenzie di comunicazione con più anni alle spalle: a metà della classifica per età si trova un'agenzia nata intorno al 2001, e una su tre era già in attività nel secolo scorso.
-
+È anche il mercato più maturo: le agenzie di comunicazione bolognesi hanno in media circa 25 anni, il valore più alto delle dieci città, e circa il 35% esisteva già prima del 2000.
 
 ### La nostra lettura
 
-Bologna ha le agenzie di comunicazione più anziane d'Italia e un rapporto tra ricerche e offerta molto alto, quasi nove per agenzia. Le due cose possono sembrare in contrasto, ma si spiegano con il tessuto economico: molte medie imprese manifatturiere, spesso familiari, che arrivano a una fase di crescita o di passaggio generazionale e cercano per la prima volta un partner esterno per la comunicazione.
+Il dato più netto è il costo per clic: 1,76 euro stimati, il più basso del Centro-Nord. A Milano la stessa ricerca costa 2,92 euro, a Padova, con lo stesso volume di Bologna, 2,24. Su una ricerca così frequente, un prezzo così basso significa che poche agenzie bolognesi comprano annunci per farsi trovare.
 
-Il picco autunnale, in ottobre, rafforza questa lettura. È il momento in cui le aziende industriali pianificano l'anno successivo e le fiere internazionali, che per il packaging e la meccanica si concentrano in primavera. Gli abbinamenti con grafica e siti mostrano agenzie complete, capaci di seguire tutta l'immagine di un'impresa.
+Essendo agenzie mediamente più anziane e radicate, è probabile che a Bologna i clienti arrivino soprattutto da relazioni costruite negli anni, da associazioni di categoria e dal passaparola dentro i distretti industriali. È un'ipotesi, ma spiega insieme i due dati: tanta domanda online e poca concorrenza pagata per intercettarla.
 
+Per chi cerca un'agenzia vuol dire che i risultati degli annunci mostrano solo una piccola parte del mercato. Conviene guardare anche i risultati organici e chiedere referenze alle imprese della stessa filiera.
 
 ### I confronti
 
-Bologna ha più di ogni altra città, in proporzione, agenzie che offrono comunicazione, quasi otto su dieci, e la comunicazione è il servizio della città con la domanda per agenzia più alta. Tra le dieci città è quarta su questo indicatore, dopo Roma, Torino e Padova. Quattro agenzie su dieci lavorano con le PMI, una quota nella media.
+Rispetto a Padova, che ha lo stesso volume di ricerche, Bologna ha agenzie più anziane (circa 35% nate prima del 2000 contro circa 30%) e una quota un po' più alta di grandi clienti, circa il 15% contro circa il 10%. Le piccole e medie imprese pesano quanto a Torino e Firenze, circa il 40%.
 
-Rispetto a Padova, che ha lo stesso numero di ricerche, Bologna ha agenzie più anziane e una clientela un po' più orientata alle imprese medie. Le due città rappresentano lo stesso tipo di mercato, quello della manifattura del centro-nord, con agenzie che seguono imprese industriali a conduzione familiare.
-
-Dei settori bolognesi, la comunicazione serve soprattutto alla chimica e farmaceutica, che deve gestire rapporti con territorio, istituzioni e opinione pubblica. Per i macchinari conta il racconto della storia e del passaggio generazionale, per l'elettronica l'immagine di datore di lavoro verso i giovani ingegneri.
+Qui la comunicazione è anche il servizio più integrato: circa l'85% delle agenzie che la offrono fa anche grafica e circa l'85% realizza siti. A Bologna l'agenzia di comunicazione è quasi sempre anche studio grafico e web agency.
 
 ### La comunicazione e le imprese bolognesi
 
-**Macchinari e packaging.** Molte aziende sono familiari e hanno una storia lunga. La comunicazione aiuta a raccontarla senza nostalgia, legando la tradizione all'innovazione, e accompagna momenti delicati come il passaggio generazionale o l'ingresso di un fondo.
+**Macchinari e packaging.** Per le imprese del distretto l'agenzia di comunicazione lavora sul marchio aziendale più che sul singolo prodotto: identità coerente in tutti i paesi in cui l'azienda vende, comunicazione dei passaggi generazionali e delle acquisizioni, rapporti con la stampa economica quando l'impresa cresce o entra in un gruppo internazionale.
 
-**Elettronica e apparecchiature elettriche.** La comunicazione lavora sull'immagine di datore di lavoro: università, scuole tecniche, eventi per studenti. In un territorio in cui le aziende competono per gli stessi ingegneri, farsi conoscere dai giovani è una priorità.
+**Software e servizi informatici.** Qui la comunicazione serve a dare un volto a imprese giovani e poco conosciute fuori dal settore: un nome chiaro, una presentazione semplice dei servizi, relazioni con l'università e con le imprese clienti. Un'agenzia di comunicazione aiuta anche a partecipare in modo visibile agli eventi dell'ecosistema bolognese dell'innovazione.
 
-**Chimica e farmaceutica.** Sicurezza, ambiente, rapporti con le comunità locali: la comunicazione di un'azienda chimica è fatta anche di trasparenza verso chi vive vicino agli stabilimenti, con bilanci di sostenibilità e porte aperte.
+**Logistica.** Le imprese logistiche hanno spesso un'immagine debole, legata ai camion e ai capannoni. L'agenzia di comunicazione lavora soprattutto all'interno: comunicazione verso autisti e personale di magazzino, campagne sulla sicurezza, racconto dell'impresa ai propri dipendenti, che sono spesso molti e sparsi su più sedi.
 
 ---
 
@@ -1228,33 +1224,31 @@ Per i macchinari il video è uno strumento di vendita a distanza, per l'elettron
 
 ### La comunicazione a Padova
 
-Circa 590 ricerche al mese, quante a Bologna: Padova è quarta in Italia per un'agenzia di comunicazione, davanti a città molto più grandi come Napoli. Marzo è il mese di punta. Il rapporto con l'offerta supera le nove ricerche per agenzia, uno dei più alti in assoluto.
+A Padova la keyword «agenzia comunicazione padova» viene cercata su Google in media 590 volte al mese, con il picco a marzo. Delle 84 agenzie padovane analizzate da AgenziaGiusta.it, 64 offrono comunicazione: circa il 75%.
 
-Le agenzie di comunicazione padovane sono le seconde più esperte d'Italia, con un'età mediana di circa ventun anni. Più di una su quattro era già attiva negli anni Novanta.
-
+Circa il 40% di queste agenzie è nato tra il 2000 e il 2010, circa il 30% esisteva già prima. Lavorano con clienti di ogni dimensione: circa il 40% soprattutto con piccole e medie imprese, circa il 10% soprattutto con grandi marchi.
 
 ### La nostra lettura
 
-Una città media con una domanda da grande città: è il tratto più evidente di Padova. L'ipotesi più convincente è la struttura del Nord-Est, fatta di moltissime piccole e medie imprese manifatturiere cresciute senza un ufficio comunicazione interno, che oggi cercano un partner esterno. È anche un territorio di passaggi generazionali, in cui i figli dei fondatori tendono a investire di più nell'immagine dell'impresa.
+A Padova colpisce il peso del marketing. «agenzia marketing padova» viene cercata in media 320 volte al mese, più di «web agency padova» (210) e quasi tre volte «agenzia pubblicitaria padova» (110).
 
-Il fatto che solo l'8% delle agenzie lavori soprattutto per grandi marchi conferma che la domanda viene da imprese medie. Le agenzie, tra le più longeve del paese, abbinano quasi sempre social e grafica: un'offerta completa, adatta a chi parte da zero.
+Cercando un'agenzia di marketing più che di pubblicità, è probabile che le imprese padovane pensino alla comunicazione soprattutto come strumento per vendere: è un'ipotesi coerente con un tessuto di imprese manifatturiere e commerciali, abituate a valutare ogni spesa sul ritorno. Per un'agenzia di comunicazione vuol dire dover dimostrare i risultati in contatti e vendite, non solo in immagine.
 
+Il costo per clic, 2,24 euro stimati, è più alto di Bologna (1,76) a parità di volume: a Padova più agenzie pagano per farsi trovare. È coerente con un mercato con molte agenzie in provincia, vicino ai distretti, che hanno bisogno di Google per arrivare anche ai clienti del capoluogo.
 
 ### I confronti
 
-Padova è terza in Italia per domanda di comunicazione per agenzia, dopo Roma e Torino, e la comunicazione è il primo servizio della città su questo indicatore. Tre agenzie su quattro offrono il servizio. La clientela è orientata alle piccole e medie imprese o mista, con pochissimi grandi marchi.
+Padova e Verona hanno mercati simili per età e clienti, ma a Padova le agenzie di comunicazione sono più integrate con i social: circa il 90% li gestisce, contro circa il 75% a Verona. La grafica è offerta da circa l'85% delle agenzie padovane.
 
-Rispetto a Bologna, che ha le stesse ricerche, Padova ha una domanda per agenzia leggermente più alta e agenzie un po' più giovani. È un mercato in crescita, in un territorio di imprese medie che stanno scoprendo la comunicazione come leva commerciale.
-
-Dei settori padovani, la comunicazione serve soprattutto ai terzisti della meccanica che vogliono farsi conoscere con un'identità propria. La gomma e plastica la usa per i temi ambientali, l'ingrosso per tenere insieme fornitori e clienti. Tre punti di partenza diversi, ma una stessa esigenza: passare da imprese conosciute dai clienti a imprese conosciute dal mercato.
+Rispetto alle città del Sud la distanza sulla clientela è netta: circa il 40% di agenzie che lavorano soprattutto con PMI, contro circa il 65% di Bari e circa il 60% di Napoli e Palermo.
 
 ### La comunicazione e le imprese padovane
 
-**Prodotti in metallo.** Molte aziende sono cresciute in silenzio, lavorando per altri. La comunicazione le aiuta a presentarsi con un volto riconoscibile: chi sono, cosa sanno fare meglio, quali clienti servono. Il primo passo è spesso mettere in ordine ciò che esiste già.
+**Prodotti in metallo.** Molte imprese hanno nomi simili e presentazioni uguali a quelle dei concorrenti. L'agenzia di comunicazione le aiuta a distinguersi: cosa sanno fare meglio degli altri, con quali clienti hanno lavorato, quali valori raccontare quando l'impresa passa alla seconda o terza generazione.
 
-**Gomma e plastica.** Comunicazione ambientale e di prodotto: dati sulla sostenibilità, certificazioni, investimenti nel riciclo. Un'agenzia esperta aiuta a comunicare i progressi reali senza esagerare, un rischio anche legale.
+**Gomma e plastica.** È un settore esposto alle critiche sulla plastica, e la reputazione si gioca nei momenti difficili. L'agenzia di comunicazione prepara l'impresa a rispondere a clienti, comunità locali e stampa: chi parla, con quali messaggi, come spiegare cosa produce e a cosa serve.
 
-**Commercio all'ingrosso.** La comunicazione di un grossista tiene insieme fornitori, clienti e dipendenti: newsletter, eventi, materiali per la rete vendita. Conta la continuità più della singola campagna.
+**Commercio all'ingrosso.** Per un distributore la comunicazione è soprattutto relazione con la rete: agenti, rivenditori, fornitori. L'agenzia lavora su eventi per i clienti, materiali per la forza vendita, comunicazione dei marchi rappresentati, e su un'identità che faccia riconoscere il distributore oltre i prodotti che vende.
 
 ---
 
@@ -1634,35 +1628,33 @@ Per la meccanica servono foto di pezzi e video dei reparti, per la plastica ripr
 
 ## Verona · Agenzia di comunicazione
 
-### La comunicazione a Verona: domanda ed esperienza
+### La comunicazione a Verona
 
-Le ricerche online di un'agenzia di comunicazione a Verona sono circa 390 al mese, con il picco a gennaio e il minimo ad agosto. Rapportate alle agenzie della rilevazione sono quasi 7 al mese per agenzia, uno dei valori più alti tra le dieci città.
+A Verona la keyword «agenzia comunicazione verona» viene cercata su Google in media 390 volte al mese, con il picco a gennaio. Delle 86 agenzie veronesi analizzate da AgenziaGiusta.it, 58 offrono comunicazione: circa il 65%, la quota più bassa delle dieci città.
 
-È anche un mercato di agenzie storiche. Circa il 40% di quelle che indicano l'anno di fondazione è nata prima del 2000, e l'età mediana supera i vent'anni, seconda in Italia dopo Bologna per questo servizio, alla pari con Padova.
-
+È però un mercato di lunga tradizione: circa il 40% delle agenzie di comunicazione esisteva già prima del 2000, la quota più alta dopo Milano.
 
 ### La nostra lettura
 
-Verona ha agenzie di comunicazione molto esperte, quasi quattro su dieci nate prima del 2000, e una domanda forte, quasi sette ricerche per agenzia. Solo il 5% lavora soprattutto per grandi marchi. Il quadro è quello di agenzie storiche al servizio di imprese medie, in un territorio dove agroalimentare, logistica e lavorazione della pietra hanno molte aziende familiari.
+Con un volume di ricerche medio, Verona ha un costo per clic alto: 2,82 euro stimati, quasi quanto Milano (2,92) e più di Padova (2,24), che ha più ricerche. Sono molte, quindi, le agenzie che pagano per comparire su questa ricerca.
 
-Il picco di gennaio indica un'attività legata al nuovo budget. Un'ipotesi sul perché le agenzie siano così longeve: la presenza di grandi fiere in città, che da decenni generano lavoro continuo di allestimenti, cataloghi e materiali per gli espositori, ha permesso a molte agenzie di sopravvivere ai cambiamenti del mercato.
+Avendo il picco di ricerche a gennaio, è probabile che una parte della domanda sia legata alla preparazione delle fiere dell'anno, che a Verona sono un appuntamento centrale per molte imprese: è un'ipotesi, da verificare con le richieste che arriveranno dal sito. Spiegherebbe anche perché le agenzie investono negli annunci proprio su questa ricerca.
 
+La quota più bassa di agenzie che offrono comunicazione ha un'altra lettura: a Verona una parte delle agenzie si presenta con servizi più precisi, come grafica, siti o marketing, e non con l'etichetta generale. Per chi cerca, conviene usare anche le ricerche per servizio.
 
 ### I confronti
 
-Verona ha la quota più bassa d'Italia di agenzie che offrono comunicazione, due su tre, ma la comunicazione resta il primo servizio della città per domanda per agenzia. Tra le città Verona è settima su questo indicatore, e solo un terzo delle agenzie lavora con imprese di dimensione contenuta.
+Verona ha poche agenzie che lavorano soprattutto con piccole e medie imprese, circa il 35%, e pochissime soprattutto con grandi marchi, circa il 5%: la maggior parte dichiara clienti di ogni dimensione. Nessun'altra città ha un equilibrio così spostato verso la clientela mista.
 
-Il confronto con Bari, che ha le stesse ricerche, è interessante: Bari ha più agenzie che offrono comunicazione e molte più piccole imprese tra i clienti. Verona ha un mercato più orientato alle imprese medie, coerente con un tessuto industriale più strutturato.
-
-Dei settori veronesi, la comunicazione serve soprattutto alla logistica, che deve farsi scegliere come partner affidabile in un mercato di grandi clienti. Per l'alimentare la comunicazione lavora su due pubblici, distribuzione e consumatori, per il marmo su progettisti internazionali. La logistica rappresenta il caso in cui la comunicazione è meno sviluppata e ha più margine di crescita.
+Sull'età è vicina a Milano, con circa il 40% di agenzie nate prima del 2000, ma lontana sulla clientela: a Milano circa il 30% lavora soprattutto con grandi marchi.
 
 ### La comunicazione e le imprese veronesi
 
-**Logistica.** Verona è uno dei nodi logistici più importanti d'Europa, all'incrocio dei corridoi tra nord e sud e tra est e ovest. Per un'azienda di trasporti o di magazzinaggio la comunicazione serve a farsi scegliere come partner affidabile: casi di clienti, dati di puntualità, certificazioni, una presenza ordinata sui canali professionali come LinkedIn.
+**Logistica.** Per un'impresa logistica l'agenzia di comunicazione costruisce una reputazione verso clienti, enti e comunità locali: presentazione istituzionale, comunicazione degli investimenti in sostenibilità e sicurezza, gestione dei rapporti con la stampa quando si apre un nuovo polo o si discute dell'impatto sul territorio.
 
-**Industria alimentare.** Prodotti che finiscono sugli scaffali di tutto il mondo. La comunicazione lavora su due fronti: verso la grande distribuzione, con materiali per le fiere e presentazioni ai buyer, e verso il consumatore, con il racconto dell'origine, della filiera, delle persone.
+**Industria alimentare e delle bevande.** Qui l'agenzia di comunicazione lavora sull'identità del marchio e sul suo racconto: storia della famiglia e del territorio, scelta dei valori da comunicare, coerenza tra confezione, sito e presenza in fiera. Nel vino in particolare conta la capacità di parlare a importatori e buyer stranieri con un linguaggio diverso da quello per il pubblico italiano.
 
-**Marmo e pietra.** La pietra veronese si vende ad architetti e progettisti. La comunicazione è fatta di immagini di grande qualità, cataloghi dei materiali, progetti realizzati nel mondo, e di una presenza curata alle fiere internazionali di settore, che proprio a Verona hanno una delle loro sedi principali.
+**Macchinari.** Per un costruttore di macchine la comunicazione è soprattutto istituzionale: presentazione dell'azienda ai clienti esteri, comunicazione dell'innovazione e dei brevetti, preparazione delle fiere come momento in cui l'impresa si mostra al mercato. L'agenzia coordina messaggi che altrimenti resterebbero affidati a commerciali e uffici tecnici.
 
 ---
 
@@ -2038,33 +2030,31 @@ Per l'alimentare servono food styling e foto di prodotto, per la logistica ripre
 
 ### La comunicazione a Roma
 
-Roma e Torino guidano la classifica con circa 880 ricerche al mese di un'agenzia di comunicazione. A Roma il picco è in ottobre, e il rapporto con l'offerta supera le dieci ricerche per agenzia.
+A Roma la keyword «agenzia comunicazione roma» viene cercata su Google in media 880 volte al mese, quanto a Torino. Delle 117 agenzie romane analizzate da AgenziaGiusta.it, 81 offrono comunicazione: circa il 70%.
 
-Le agenzie romane di comunicazione sono tra le più giovani d'Italia, penultime per età mediana. Meno di una su sei lavorava già nel secolo scorso.
-
+Le agenzie di comunicazione romane lavorano soprattutto con piccole e medie imprese (circa il 55%), ma circa il 15% ha come clienti principali i grandi marchi. Il mercato si è formato soprattutto tra il 2000 e il 2010, quando è nato circa il 45% delle agenzie.
 
 ### La nostra lettura
 
-Roma è prima in Italia per ricerche di un'agenzia di comunicazione, ma le sue agenzie sono tra le più giovani, penultime per età mediana. Una spiegazione possibile è la natura dell'economia romana, fatta di servizi, piccole imprese, professionisti e attività che nascono e chiudono con più frequenza che al nord. Un mercato così genera una domanda continua di nuovi fornitori e lascia spazio a nuove agenzie.
+A Roma la comunicazione non è la porta d'ingresso principale: «web agency roma» viene cercata quasi tre volte di più. La keyword della comunicazione pesa circa il 15% delle ricerche di agenzie in città, come a Milano, ma per un motivo diverso: a Milano la domanda si divide tra molti servizi, a Roma si concentra sul sito.
 
-Il picco di ottobre è condiviso con Torino, ma per ragioni diverse: a Roma potrebbe essere legato alla ripresa dopo l'estate e alla preparazione di eventi istituzionali e culturali. Più della metà delle agenzie lavora con imprese di dimensione contenuta, coerente con questo quadro.
+Partendo così spesso dal sito, è probabile che molte imprese romane arrivino alla comunicazione dopo, quando il sito è fatto e serve qualcuno che lo faccia vivere. È un'ipotesi che trova riscontro nell'offerta: a Roma circa il 90% delle agenzie che offrono comunicazione gestisce anche i social e circa l'85% realizza siti.
 
+Il costo per clic, 2,95 euro stimati, è il più alto delle dieci città per questa ricerca. Su una keyword che non è la principale, è un segnale di quante agenzie cercano clienti online in un mercato molto affollato.
 
 ### I confronti
 
-Roma ha la domanda di comunicazione per agenzia più alta d'Italia, quasi undici ricerche al mese, ma la comunicazione è solo il secondo servizio della città su questo indicatore, dopo la web agency. La percentuale di agenzie che propongono comunicazione è sotto la media, e più della metà serve in prevalenza aziende piccole.
+Rispetto a Milano, Roma ha il doppio delle agenzie di comunicazione che lavorano soprattutto con PMI, circa il 55% contro circa il 25%, e la metà di quelle che lavorano soprattutto con grandi marchi. Rispetto a Napoli ha più grandi clienti: circa il 15% contro meno del 5%.
 
-Il confronto con Torino, che ha lo stesso volume di ricerche, mostra due mercati diversi: a Torino la domanda viene dall'industria, a Roma dai servizi, dalle istituzioni e dalle piccole imprese. Le agenzie romane sono più giovani e lavorano più spesso con piccole attività.
-
-Dei settori romani, la comunicazione serve soprattutto alle telecomunicazioni, che devono gestire temi delicati come dati e disservizi. Il cinema la usa per costruire la reputazione delle case di produzione, gli studi professionali per l'autorevolezza. Le telecomunicazioni sono il settore che ha bisogno di più comunicazione, ma che più spesso si affida a grandi agenzie nazionali.
+È anche uno dei mercati più giovani: solo circa il 15% delle agenzie di comunicazione romane esisteva prima del 2000, contro circa il 45% di Milano.
 
 ### La comunicazione e le imprese romane
 
-**Cinema e audiovisivo.** La comunicazione di una casa di produzione costruisce la sua reputazione nel tempo: progetti, premi, talenti scoperti, rapporti con le istituzioni culturali che finanziano il settore. Conta la coerenza tra i singoli titoli e l'identità dell'azienda.
+**Software e servizi informatici.** Molte imprese lavorano per la pubblica amministrazione e i grandi gruppi. L'agenzia di comunicazione le aiuta a costruire autorevolezza: partecipazione a convegni e tavoli di settore, rapporti con la stampa specializzata, presentazione dei progetti realizzati per enti e aziende, nei limiti di quello che i contratti permettono di raccontare.
 
-**Telecomunicazioni.** Comunicazione istituzionale, interna e verso i clienti, con temi delicati come la sicurezza dei dati, la qualità della rete e le tariffe. Un'agenzia esperta prepara messaggi chiari per i momenti di disservizio.
+**Servizi di supporto alle imprese.** Per un call center o una società di servizi amministrativi la reputazione è delicata: il settore è spesso associato a lavoro precario e chiamate indesiderate. L'agenzia di comunicazione lavora sull'immagine come datore di lavoro, sulla comunicazione verso i committenti e sulla gestione delle crisi quando un caso arriva sui giornali.
 
-**Studi legali e commercialisti.** La comunicazione di uno studio professionale punta sull'autorevolezza: newsletter con aggiornamenti normativi, eventi formativi per i clienti, presenza curata su LinkedIn dei singoli professionisti.
+**Studi legali e commercialisti.** Per uno studio professionale la comunicazione è posizionamento: in quali materie è riconosciuto, quali professionisti lo rappresentano, come si presenta a convegni e pubblicazioni. L'agenzia lavora più su contenuti e reputazione che su pubblicità.
 
 ---
 
@@ -2444,33 +2434,29 @@ Per il cinema le società romane lavorano nell'indotto delle produzioni, per le 
 
 ### La comunicazione a Firenze
 
-Firenze ha meno ricerche di un'agenzia di comunicazione rispetto alle città vicine per dimensioni: circa 320 al mese, nona tra le dieci, con il massimo in ottobre. Il rapporto con l'offerta è di poco superiore alle cinque ricerche per agenzia.
+A Firenze la keyword «agenzia comunicazione firenze» viene cercata su Google in media 320 volte al mese, meno che nelle altre città del Centro-Nord. Delle 86 agenzie fiorentine analizzate da AgenziaGiusta.it, 61 offrono comunicazione: circa il 70%.
 
-Le agenzie però sono esperte: seconde in Italia per età mediana, con un'agenzia su tre attiva già prima del 2000.
-
+È un mercato con una parte storica e una recente: circa il 35% delle agenzie esisteva già prima del 2000, ma circa il 40% è arrivato nel decennio successivo, tra il 2011 e il 2020: come a Torino, una nuova generazione di agenzie si è aggiunta a quelle storiche.
 
 ### La nostra lettura
 
-Un mercato con poca domanda e agenzie di lunga esperienza: è il tratto che distingue Firenze dalle città vicine. Un'ipotesi è il peso del turismo e dell'artigianato: molte attività fiorentine vivono di clienti che arrivano comunque, e per anni hanno investito poco in comunicazione strutturata. Le agenzie storiche hanno lavorato soprattutto con i marchi della moda e con le istituzioni culturali, clienti che non si trovano con una ricerca online.
+Firenze cerca agenzie di comunicazione meno di Verona e Bari, città con meno imprese. Il costo per clic è basso, 2,21 euro stimati: poche agenzie pagano per questa ricerca.
 
-Il picco di ottobre, come per marketing e creatività in città, coincide con la fine della stagione turistica, quando albergatori e commercianti hanno tempo per pianificare. Le agenzie abbinano grafica e siti, con un'offerta orientata all'immagine.
-
+Avendo un tessuto fatto di piccoli laboratori, alberghi e studi professionali, è probabile che molte imprese fiorentine cerchino direttamente servizi precisi, come il sito o le fotografie, più che un'agenzia di comunicazione. È un'ipotesi coerente con le ricerche: «web agency firenze» arriva a 210 al mese, due terzi della comunicazione.
 
 ### I confronti
 
-Firenze è nona in Italia per domanda di comunicazione per agenzia, ma la comunicazione è il secondo servizio della città su questo indicatore, dopo il marketing. La quota di agenzie che offrono comunicazione è nella media, e quattro su dieci servono in prevalenza aziende piccole.
+Sulla clientela Firenze sta nel gruppo del Centro-Nord: circa il 40% delle agenzie di comunicazione lavora soprattutto con PMI e circa il 10% soprattutto con grandi marchi, valori vicini a Bologna e Torino.
 
-Rispetto a Bologna, che ha agenzie altrettanto esperte, Firenze ha poco più della metà delle ricerche per agenzia. È probabile che il tessuto economico fiorentino, legato a turismo e artigianato, generi una domanda di comunicazione più bassa di quello industriale emiliano.
-
-Per la pelletteria la comunicazione deve conciliare riservatezza e visibilità, per gli alberghi costruire un'esperienza prima dell'arrivo, per gli studi tecnici spiegare i progetti. La pelletteria è l'ambito dove la comunicazione è più delicata, perché molte aziende non possono citare i marchi per cui lavorano.
+L'offerta è centrata su grafica (circa l'85%) e siti (circa l'80%), e meno sui social rispetto a Padova e Roma, dove circa il 90% delle agenzie di comunicazione li gestisce.
 
 ### La comunicazione e le imprese fiorentine
 
-**Pelletteria.** La comunicazione di un'azienda del distretto deve conciliare la riservatezza verso i marchi committenti con il desiderio di farsi conoscere. Si lavora su storia, competenze, persone, certificazioni sociali e ambientali, sempre più richieste dalle grandi case di moda ai loro fornitori.
+**Pelletteria.** Per le imprese del distretto che creano un marchio proprio, l'agenzia di comunicazione lavora sul passaggio più difficile: da fornitore invisibile a marchio riconoscibile. Significa scegliere cosa raccontare del lavoro artigianale senza svelare i committenti, costruire un'identità coerente e preparare il racconto per stampa di moda e buyer.
 
-**Alberghi e strutture ricettive.** La comunicazione di un albergo costruisce un'esperienza prima dell'arrivo: sito, social, email di benvenuto, materiali in camera. Tutto deve raccontare la stessa ospitalità.
+**Alberghi.** Per un albergo l'agenzia di comunicazione lavora sull'identità della struttura: cosa la distingue in una città con migliaia di posti letto, quale ospite vuole attirare, come raccontarlo in modo coerente su tutti i canali. Conta anche la gestione della reputazione, perché recensioni e casi negativi circolano velocemente.
 
-**Studi di architettura e ingegneria.** Comunicare un progetto significa spiegarne le scelte al committente, alla città, alla stampa. L'agenzia aiuta a trasformare relazioni tecniche in racconti comprensibili, con immagini e testi chiari.
+**Studi di architettura e ingegneria.** Per uno studio la comunicazione serve a far conoscere il proprio approccio oltre i singoli progetti: candidature ai premi, rapporti con le riviste di architettura, partecipazione a mostre e incontri. L'agenzia aiuta a trasformare un archivio di progetti in un racconto riconoscibile.
 
 ---
 
@@ -2844,33 +2830,31 @@ Per la pelletteria servono foto di prodotto e servizi di moda, per gli alberghi 
 
 ### La comunicazione a Napoli
 
-Le ricerche di un'agenzia di comunicazione a Napoli sono circa 480 al mese, seste in Italia, con il massimo a gennaio e il minimo a luglio. In rapporto all'offerta sono più di sette ricerche al mese per agenzia.
+A Napoli la keyword «agenzia comunicazione napoli» viene cercata su Google in media 480 volte al mese, con il picco a gennaio. Delle 95 agenzie napoletane analizzate da AgenziaGiusta.it, 65 offrono comunicazione: circa il 70%.
 
-Le agenzie napoletane di comunicazione hanno un'età mediana di circa vent'anni; quasi metà è nata tra il 2000 e il 2010.
-
+Il mercato è nato soprattutto con il web: circa il 50% delle agenzie di comunicazione napoletane è stato fondato tra il 2000 e il 2010, solo circa il 15% esisteva prima.
 
 ### La nostra lettura
 
-La clientela piccola, già vista nei confronti, racconta un mercato in cui la domanda viene da imprese spesso commerciali, mentre le grandi aziende del territorio si rivolgono probabilmente ad agenzie di Roma o Milano. Per un'agenzia napoletana, crescere significa spesso uscire dalla città per lavorare con clienti più strutturati.
+A Napoli l'agenzia di comunicazione è soprattutto un fornitore unico per le piccole imprese. Circa il 90% di quelle che offrono comunicazione realizza anche siti e circa il 90% fa grafica; circa il 60% lavora soprattutto con piccole e medie imprese e meno del 5% con grandi marchi.
 
-Il decennio di nascita di molte agenzie, visto nei dati, suggerisce che il mercato napoletano della comunicazione si sia formato con la diffusione del digitale, quando aprire un'agenzia richiedeva meno capitali rispetto al passato.
+Lavorando con clienti piccoli, che di solito non hanno un ufficio marketing interno, è probabile che l'agenzia napoletana faccia anche da consulente: decide insieme al titolare cosa fare, con quale budget e in che ordine. È un'ipotesi coerente con l'offerta molto ampia, che copre quasi tutti i servizi.
 
+Il costo per clic è alto, 2,81 euro stimati, vicino a Milano e Roma, con un volume più basso. A Napoli molte agenzie si contendono la stessa ricerca, e lo stesso accade su «web agency napoli», che costa 5,50 euro.
 
 ### I confronti
 
-Napoli è sesta in Italia per domanda di comunicazione per agenzia, e la comunicazione è il primo servizio della città su questo indicatore. È seconda in Italia per quota di agenzie orientate alle imprese di piccola taglia, più di sei su dieci.
+Napoli forma con Bari e Palermo il gruppo delle città dove le agenzie di comunicazione lavorano soprattutto con piccole e medie imprese, tra circa il 60% e circa il 65%. A Milano sono circa il 25%.
 
-Rispetto a Bari, che ha agenzie di comunicazione con una clientela simile, Napoli ha più ricerche e agenzie meno anziane. Le due città del sud hanno mercati della comunicazione orientati alle piccole imprese, a differenza delle città del nord.
-
-Per il commercio la comunicazione è spesso collettiva, per la sartoria costruzione di reputazione, per la formazione rapporti con studenti, famiglie e aziende. La formazione rappresenta il caso in cui la comunicazione napoletana ha più clienti strutturati, perché gli enti privati devono competere per gli iscritti e per i finanziamenti pubblici.
+È anche la città con meno agenzie di comunicazione nate prima del 2000, circa il 15%, contro circa il 35% a Bari, l'altra grande città del Sud.
 
 ### La comunicazione e le imprese napoletane
 
-**Commercio al dettaglio.** Per un'associazione di commercianti o un centro commerciale naturale la comunicazione è collettiva: eventi di strada, campagne per riportare i clienti nei quartieri, iniziative con le istituzioni. Per il singolo negozio conta la coerenza tra vetrina, social e servizio.
+**Commercio al dettaglio.** Per un negozio o una piccola catena l'agenzia di comunicazione serve a dare un'identità chiara: nome, logo, insegna, vetrina e tono dei messaggi che si riconoscano in tutti i punti di contatto. È spesso il primo passo, prima ancora dei social, per chi apre o rinnova un'attività.
 
-**Abbigliamento e sartoria.** La comunicazione costruisce il valore del marchio nel tempo: storia della bottega, persone, clienti illustri quando si possono citare, presenza nelle occasioni giuste. È un lavoro di reputazione più che di pubblicità.
+**Abbigliamento e sartoria.** Per i laboratori che lanciano un marchio proprio, l'agenzia lavora su posizionamento e racconto: cosa rende diversa la sartoria napoletana, a quale cliente parlare, come presentarsi a stampa e buyer. È un lavoro di identità che viene prima delle fotografie e dei social.
 
-**Scuole e formazione.** Comunicazione con studenti, famiglie, aziende partner e istituzioni: sito, social, eventi di orientamento, comunicati. Un'immagine curata è decisiva per gli enti privati.
+**Scuole e formazione.** Per una scuola paritaria o un ente di formazione la comunicazione è reputazione presso le famiglie: identità riconoscibile, comunicazione con genitori e studenti durante l'anno, gestione dei casi delicati. L'agenzia aiuta a mantenere fiducia anche fuori dal periodo delle iscrizioni.
 
 ---
 
@@ -3248,33 +3232,31 @@ Per il commercio servono video brevi e foto di prodotto, per la sartoria servizi
 
 ### La comunicazione a Bari
 
-A Bari le ricerche di un'agenzia di comunicazione sono circa 390 al mese, quante a Verona, con il picco a marzo. Rispetto alle agenzie della rilevazione sono più di 6 ricerche al mese per agenzia: una domanda alta per una città di queste dimensioni.
+A Bari la keyword «agenzia comunicazione bari» viene cercata su Google in media 390 volte al mese, con il picco a marzo. Delle 80 agenzie baresi analizzate da AgenziaGiusta.it, 61 offrono comunicazione: circa il 75%.
 
-Il mercato ha due anime. Circa il 35% delle agenzie che indicano l'anno di nascita esisteva prima del 2000, una delle quote più alte in Italia, ma l'età mediana è tra le più basse: accanto alle agenzie storiche è nata una generazione di agenzie molto recenti.
-
+È la città dove le agenzie di comunicazione lavorano di più con piccole e medie imprese, circa il 65%. Sorprende invece l'età: circa il 35% esisteva già prima del 2000, più che a Napoli e Palermo.
 
 ### La nostra lettura
 
-Il profilo doppio delle agenzie, metà storiche e metà recenti, è il dato più interessante. Il mercato ha due generazioni distinte, e la seconda è nata dopo il 2010. Un'ipotesi è il ruolo della crescita turistica e dell'economia digitale in Puglia, che negli ultimi quindici anni ha generato nuova domanda e nuove imprese, e con loro nuove agenzie.
+A Bari la ricerca di un'agenzia passa quasi tutta da questa keyword: vale circa il 50% delle ricerche di agenzie in città, la quota più alta delle dieci città. Le altre ricerche sono poche: «agenzia marketing bari» si ferma a 170 al mese, «web agency bari» a 90.
 
-Le agenzie lavorano per quasi due terzi con imprese di dimensione contenuta, e la domanda è alta, più di sei ricerche per agenzia. Il picco di marzo coincide con la preparazione della stagione estiva, centrale per ristorazione e turismo.
+Concentrandosi la domanda su una sola ricerca, è probabile che a Bari «agenzia di comunicazione» sia il nome con cui si cerca qualunque tipo di agenzia, dal sito ai social. Lo suggerisce anche l'offerta, molto ampia: circa il 90% delle agenzie baresi che offrono comunicazione fa anche grafica e circa l'85% gestisce i social. È un'ipotesi, non un dato.
 
+Lo conferma il costo per clic: 2,88 euro stimati, alto per un volume di 390 ricerche. Molte agenzie si contendono la stessa ricerca, perché è quella da cui passano quasi tutti i clienti.
 
 ### I confronti
 
-Nessun'altra città ha agenzie di comunicazione così legate alle imprese piccole: a Bari quasi due su tre hanno soprattutto clienti PMI. Il servizio è anche molto diffuso, terzo in Italia per presenza tra le agenzie, ed è il più cercato della città in rapporto all'offerta, pur restando ottavo nel confronto nazionale.
+Rispetto a Napoli, Bari ha una quota simile di agenzie che lavorano soprattutto con PMI (circa il 65% contro circa il 60%), ma un mercato più anziano: circa il 35% delle agenzie esisteva prima del 2000, contro circa il 15% a Napoli.
 
-Rispetto a Verona, che ha le stesse ricerche, Bari ha più agenzie di comunicazione e una clientela molto più piccola. Due mercati con la stessa domanda online ma imprese clienti di dimensioni diverse.
-
-Per il mobile la comunicazione lavora su cataloghi, fiere e rivenditori, per l'alimentare sul passaggio dal prodotto tipico al marchio, per la ristorazione sulla reputazione. Il mobile è il settore in cui la comunicazione barese ha i clienti più strutturati, con aziende che vendono in tutto il mondo e hanno bisogno di coordinare molti mercati.
+Rispetto a Palermo, che ha meno ricerche, Bari ha un costo per clic molto più alto: 2,88 euro contro 1,63. A Bari la concorrenza online tra agenzie è più forte.
 
 ### La comunicazione e le imprese baresi
 
-**Mobili e arredo.** Il distretto del mobile imbottito ha costruito marchi conosciuti in tutto il mondo. La comunicazione lavora su cataloghi, fiere internazionali, rapporti con i rivenditori e con la stampa di arredamento, e sempre di più sul racconto della produzione artigianale dietro ogni divano.
+**Mobili e arredo.** Per le imprese del distretto del mobile imbottito l'agenzia di comunicazione lavora sul marchio e sulla sua storia: il saper fare del territorio, il design, la qualità dei materiali. Per chi vende ai rivenditori serve anche un racconto coerente da portare in fiera e nei negozi che espongono i prodotti.
 
-**Industria alimentare.** Olio, pasta, conserve, prodotti da forno: aziende spesso familiari che oggi esportano. La comunicazione aiuta a passare dal prodotto tipico al marchio, con etichette curate, storie di territorio verificabili e materiali per la grande distribuzione estera.
+**Industria alimentare e delle bevande.** L'agenzia di comunicazione aiuta le imprese a costruire un'identità che regga sui mercati esteri: storia, territorio, metodi di produzione, certificazioni raccontati in modo credibile. È un lavoro che serve soprattutto alle imprese che passano dal vendere ad altri produttori al vendere con il proprio marchio.
 
-**Ristorazione.** Per un ristorante la comunicazione è reputazione: recensioni, foto dei piatti, presenza su guide e social, eventi. Un'agenzia esperta costruisce un'identità coerente dal menu alla pagina Instagram, e aiuta a gestire le critiche con professionalità.
+**Software e servizi informatici.** Per le imprese informatiche baresi la comunicazione serve soprattutto a presentarsi ai clienti fuori dalla Puglia come imprese solide: identità aziendale curata, racconto dei progetti realizzati, presenza agli eventi nazionali del settore, rapporti con la stampa specializzata.
 
 ---
 
@@ -3646,33 +3628,31 @@ Per il mobile servono fotografie d'ambiente e foto per cataloghi, per l'alimenta
 
 ### La comunicazione a Palermo
 
-Le ricerche online di un'agenzia di comunicazione a Palermo sono circa 260 al mese, le più basse tra le dieci città, con il massimo a ottobre. Il servizio è offerto da quasi otto agenzie su dieci tra quelle studiate.
+A Palermo la keyword «agenzia comunicazione palermo» viene cercata su Google in media 260 volte al mese, il valore più basso delle dieci città. Delle 66 agenzie palermitane analizzate da AgenziaGiusta.it, 51 offrono comunicazione: circa il 75%.
 
-È il servizio palermitano con le agenzie di più lunga esperienza: età mediana di circa vent'anni, con un quarto attivo già prima del 2000. Ma il mercato si rinnova, e circa una su venti è nata negli ultimi cinque anni.
-
+Circa il 60% di queste agenzie lavora soprattutto con piccole e medie imprese e meno del 5% soprattutto con grandi marchi. Circa il 25% esisteva già prima del 2000.
 
 ### La nostra lettura
 
-Palermo è ultima per ricerche di un'agenzia di comunicazione, ma il rapporto con l'offerta è comunque di cinque ricerche per agenzia. Il mercato è più piccolo che altrove, in proporzione alle imprese. Una spiegazione possibile è il peso del settore pubblico nell'economia palermitana: molti servizi di comunicazione passano per gare pubbliche, con logiche diverse dalla ricerca online.
+Il costo per clic di «agenzia comunicazione palermo» è il più basso delle dieci città: 1,63 euro stimati. Su «agenzia pubblicitaria palermo» si scende a 0,80 euro. Poche ricerche e pochissimi annunci: a Palermo quasi nessuna agenzia investe per farsi trovare su Google.
 
-Le agenzie lavorano per il 60% con le PMI. La comunicazione è il servizio palermitano con le agenzie più esperte, ma c'è anche un ricambio, con qualche agenzia nata negli ultimi cinque anni. Il picco di ottobre coincide con la fine della stagione turistica.
+Investendo così poco online, è probabile che le agenzie palermitane trovino i clienti soprattutto per conoscenza diretta, in un mercato piccolo dove le imprese si conoscono. È un'ipotesi coerente con le dimensioni: imprese con pochi addetti, che scelgono un fornitore anche per fiducia personale.
 
+Per un'agenzia palermitana vuol dire che anche una presenza curata nei risultati di ricerca, senza annunci, può bastare per distinguersi. Per un'azienda vuol dire che Google mostra solo una parte delle agenzie della città.
 
 ### I confronti
 
-Palermo ha la domanda di comunicazione per agenzia più bassa d'Italia, ma è seconda per presenza del servizio nell'offerta delle agenzie, quasi otto su dieci. La comunicazione resta il primo servizio della città per domanda.
+Palermo ha, con Bari e Napoli, la quota più alta di agenzie di comunicazione che lavorano soprattutto con PMI, circa il 60%. Rispetto a Bari ha agenzie un po' più giovani (circa il 25% esisteva prima del 2000, contro circa il 35%) e un costo per clic molto più basso.
 
-Rispetto a Napoli e Bari, che hanno clientele simili, Palermo ha meno ricerche per agenzia e una quota più alta di agenzie che offrono il servizio. I tre mercati del sud servono soprattutto piccole imprese, ma Palermo ha la domanda più debole.
-
-Per la sanità privata la comunicazione costruisce fiducia, per il trasporto marittimo è un servizio essenziale verso le isole minori, per il commercio è spesso collettiva. Il trasporto marittimo è il comparto in cui la comunicazione ha il ruolo più pubblico, perché i collegamenti sono un servizio che riguarda migliaia di cittadini.
+L'offerta è centrata sul sito: circa l'85% delle agenzie di comunicazione palermitane realizza siti e circa l'80% gestisce i social.
 
 ### La comunicazione e le imprese palermitane
 
-**Studi medici e sanità privata.** La comunicazione di una struttura sanitaria privata costruisce fiducia: presentazione dei medici, informazioni chiare sulle prestazioni, attenzione ai pazienti in ogni contatto. Conta anche la comunicazione interna, in strutture con molti professionisti.
+**Studi medici e sanità privata.** Per un poliambulatorio o uno studio odontoiatrico l'agenzia di comunicazione lavora su identità e fiducia: nome e immagine riconoscibili, presentazione dei medici e delle specializzazioni, linguaggio chiaro con i pazienti.
 
-**Trasporto marittimo.** Comunicazione con viaggiatori, istituzioni, territori serviti. Le compagnie che collegano le isole minori svolgono un servizio essenziale, e la loro comunicazione deve essere puntuale e trasparente.
+**Commercio al dettaglio.** Per i negozi del centro e delle zone turistiche l'agenzia di comunicazione aiuta a costruire un'immagine che parli sia ai residenti sia ai visitatori: identità, vetrine, materiali in più lingue, partecipazione a iniziative di quartiere ed eventi della città.
 
-**Commercio al dettaglio.** Per le associazioni di commercianti e i consorzi di via, la comunicazione è collettiva: eventi, campagne per il centro storico, collaborazioni con le istituzioni culturali. Per il singolo negozio, coerenza tra immagine, social e accoglienza.
+**Costruzione di edifici.** Per un'impresa edile la comunicazione è reputazione: cantieri ordinati e riconoscibili, presentazione dei lavori completati, rapporti con il quartiere durante i lavori. Per chi costruisce e vende, l'agenzia cura anche il nome e l'identità del progetto immobiliare, prima della campagna di vendita.
 
 ---
 
