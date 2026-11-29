@@ -172,42 +172,42 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
  ],
  "web-agency/milano": [
   {
-   "titolo": "Le web agency di Milano",
+   "titolo": "Le web agency a Milano",
    "paragrafi": [
-    "A Milano le ricerche di una web agency sono circa 720 al mese, seconde solo a Roma, con il massimo a febbraio. Per ogni agenzia della rilevazione si contano quasi sette ricerche mensili: la domanda è alta anche in una città con molta offerta.",
-    "Il profilo delle agenzie è misto. Circa una su tre, tra quelle che indicano l'anno di nascita, esisteva prima del 2000, ma l'età mediana è tra le più basse d'Italia, poco sopra i quindici anni: le agenzie storiche convivono con molti studi aperti dopo il 2010."
+    "La keyword «web agency milano» ha su Google in media 720 ricerche al mese, quante «agenzia comunicazione milano». Delle 133 agenzie milanesi della rilevazione, 106 realizzano siti: circa l'80%.",
+    "Circa il 20% di queste agenzie lavora soprattutto con grandi marchi, la quota più alta delle dieci città, e circa il 45% è nato tra il 2011 e il 2020."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "Le ricerche di una web agency a Milano sono un terzo di quelle di Roma, nonostante un'economia più grande. Un'ipotesi è che molte imprese milanesi abbiano già un fornitore da tempo e cambino raramente, mentre la domanda online viene soprattutto da nuove attività e piccole imprese. Il rapporto di quasi sette ricerche per agenzia indica comunque una domanda viva.",
-    "Un altro elemento: un quinto delle web agency lavora soprattutto per grandi marchi, una quota alta rispetto alle altre città. A Milano realizzare siti per un grande gruppo significa progetti complessi, integrazioni con i sistemi aziendali, team numerosi. Le agenzie si dividono probabilmente tra chi fa progetti grandi e chi lavora per le piccole imprese, con metodi e prezzi molto lontani."
+    "A parità di ricerche, il sito costa quasi il doppio della comunicazione: un clic su «web agency milano» vale in media 5,41 euro, su «agenzia comunicazione milano» 2,92. È il secondo valore più alto delle dieci città, dopo Napoli.",
+    "Pagando così tanto, è probabile che le web agency milanesi considerino un nuovo cliente del sito molto redditizio: dopo il progetto restano hosting, manutenzione, aggiornamenti e spesso campagne, cioè un rapporto che dura anni. È un'ipotesi coerente con l'offerta: circa l'85% fa anche web marketing e circa l'80% gestisce i social.",
+    "Per un'azienda milanese conviene confrontare i preventivi su tutta la durata del rapporto, non solo sul costo del sito: manutenzione e servizi successivi pesano spesso più della realizzazione."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Milano ha la quota più bassa di web agency che lavorano soprattutto con aziende piccole e medie, e una delle più alte che lavorano per grandi marchi. Il rapporto tra ricerche e agenzie è secondo solo a Roma, ma Roma ha tre volte e mezza le ricerche per agenzia. La realizzazione di siti resta il servizio più diffuso della città: otto agenzie su dieci.",
-    "Tra i servizi milanesi la web agency è quarta per domanda per agenzia, dietro pubblicità, marketing e comunicazione. In proporzione, un'azienda milanese che cerca un sito trova più offerta di una che cerca un piano di marketing.",
-    "Per il software il sito è uno strumento di vendita, per la finanza un ambiente regolato, per il design una galleria. La stessa parola, web agency, indica a Milano lavori con budget, tempi e competenze che possono differire di dieci volte. Conviene chiedere esempi di progetti dello stesso settore prima di confrontare i preventivi."
+    "Milano è l'unica città in cui circa il 20% delle web agency lavora soprattutto con grandi marchi; a Torino, Bologna e Roma sono circa il 10%, a Napoli, Bari e Palermo quasi nessuna.",
+    "Sull'età, le web agency milanesi sono più anziane di quelle torinesi (circa il 35% esisteva prima del 2000, contro circa il 10%), ma più giovani di quelle veronesi."
    ]
   },
   {
-   "titolo": "La web agency e le imprese milanesi",
+   "titolo": "Le web agency e le imprese milanesi",
    "paragrafi": [],
    "voci": [
     [
      "Finanza e assicurazioni",
-     "Un sito finanziario è un ambiente regolato: accessibilità obbligatoria, sicurezza dei dati, documenti informativi sempre aggiornati, aree clienti collegate ai sistemi interni. La web agency lavora a stretto contatto con l'ufficio legale e con l'informatica dell'azienda, e i rilasci seguono procedure di collaudo rigorose."
+     "I progetti web del settore sono complessi: aree riservate ai clienti, integrazione con i sistemi interni, sicurezza, accessibilità obbligatoria. La web agency deve saper lavorare con i requisiti delle funzioni IT e di compliance, con tempi di rilascio lunghi e molti test."
     ],
     [
      "Software e servizi digitali",
-     "Il sito di un'azienda software è uno strumento di vendita: pagine prodotto, prezzi, prove gratuite, documentazione, integrazione con il gestionale dei contatti. Conta la velocità con cui il team marketing può pubblicare una nuova pagina senza chiamare uno sviluppatore."
+     "Il sito di una software house è uno strumento di vendita: pagine per ogni soluzione, prove gratuite, richiesta di demo, documentazione. Serve una web agency capace di integrare il sito con il CRM e con gli strumenti di marketing automation."
     ],
     [
-     "Design e servizi professionali",
-     "Per uno studio il sito è una galleria. Immagini grandi e veloci da caricare, progetti raccontati con testi brevi, una sezione contatti essenziale. La web agency qui lavora soprattutto sull'equilibrio tra impatto visivo e prestazioni."
+     "Design, fotografia e altri servizi professionali",
+     "Per uno studio il sito è il portfolio: immagini grandi, caricamento veloce, gestione semplice dei progetti da parte dello studio stesso. La cura visiva conta quanto la tecnica."
     ]
    ]
   }
@@ -675,42 +675,41 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
  ],
  "web-agency/torino": [
   {
-   "titolo": "Le ricerche di una web agency a Torino",
+   "titolo": "Le web agency a Torino",
    "paragrafi": [
-    "Torino è la terza città per ricerche di una web agency, con circa 480 al mese, dopo Roma e Milano. La domanda si concentra a gennaio, quando le aziende rifanno il sito con il budget nuovo, e cala ad agosto. Rapportate alle agenzie della nostra rilevazione, sono circa 5 ricerche al mese per ognuna: un mercato vivace, in cui chi cerca trova molte proposte ma anche molta concorrenza tra chi offre.",
-    "Le web agency torinesi sono le più giovani tra le dieci città. L'età mediana è di poco superiore ai quindici anni e solo una su dieci, tra quelle che dichiarano la data di nascita, esiste da prima del 2000. Quasi la metà è nata nell'ultimo decennio."
+    "La keyword «web agency torino» ha su Google in media 480 ricerche al mese. Delle 114 agenzie torinesi della rilevazione, 91 realizzano siti: circa l'80%.",
+    "Nessuna città ha web agency più recenti: prima del 2000 ne esisteva circa il 10%, e circa la metà ha aperto negli anni Dieci."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "Una domanda forte e un'offerta nata di recente: è la combinazione che distingue Torino. Un'ipotesi è il ruolo del Politecnico. Una città con una grande università tecnica produce ogni anno sviluppatori e progettisti, e molti di loro aprono uno studio proprio invece di entrare in un'azienda. Il ridimensionamento dell'industria dell'auto potrebbe aver spinto nella stessa direzione, liberando competenze tecniche che hanno trovato nel web un nuovo mercato.",
-    "Più della metà delle web agency lavora soprattutto con imprese di dimensione contenuta, e quasi nove su dieci gestiscono anche i social. È il profilo dell'agenzia digitale completa, che segue la piccola impresa su tutti i canali. Per un'azienda della filiera industriale, che ha bisogno di cataloghi tecnici e integrazioni, conviene verificare le referenze in progetti simili."
+    "A Torino le web agency sono soprattutto agenzie recenti, nate quando fare siti era già un mestiere diffuso. Quasi tutte gestiscono anche i social (circa il 90%) e fanno web marketing (circa l'85%).",
+    "Nate in buona parte nell'ultimo decennio, molte saranno probabilmente piccole strutture aperte da sviluppatori e designer usciti da agenzie più grandi o dalle aziende informatiche della città. È un'ipotesi; la clientela la rende plausibile, perché circa il 55% lavora soprattutto con piccole e medie imprese.",
+    "Il costo per clic, 4,62 euro stimati, è alto ma sotto Milano (5,41) e Roma (4,98)."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Torino ha la terza domanda per agenzia per le web agency, cinque ricerche al mese, ma è tra le ultime città per quota di agenzie che realizzano siti. In proporzione, ci sono meno web agency rispetto alla domanda che a Bologna o Napoli. La web agency è comunque il servizio più diffuso della città.",
-    "Le web agency torinesi lavorano più della metà con aziende piccole e medie, in linea con la media nazionale, e sono le più giovani d'Italia. Il confronto con la SEO è interessante: le ricerche di web agency sono sette volte quelle di SEO, segno che a Torino la visibilità su Google viene considerata parte del progetto del sito.",
-    "Tra i settori, l'automotive ha bisogno di cataloghi tecnici multilingue, l'aerospazio di siti istituzionali sicuri, l'edilizia di siti che raccolgano preventivi. È raro trovare un'agenzia esperta in tutti e tre: conviene cercarne una che abbia già lavorato nel proprio."
+    "Torino ha più del doppio delle ricerche di Bologna e Padova, e un costo per clic vicino a quello di Bologna. Rispetto a Milano ha meno grandi clienti (circa il 10% contro circa il 20%) e più PMI (circa il 55% contro circa il 35%)."
    ]
   },
   {
-   "titolo": "La web agency e le imprese torinesi",
+   "titolo": "Le web agency e le imprese torinesi",
    "paragrafi": [],
    "voci": [
     [
      "Automotive",
-     "La filiera torinese è fatta di centinaia di fornitori che vendono ad altre aziende, spesso all'estero. Il loro sito non serve a vendere online ma a superare il primo esame di un ufficio acquisti: certificazioni, capacità produttiva, schede tecniche scaricabili, versioni in inglese e tedesco. Una web agency che conosce il settore costruisce cataloghi tecnici aggiornabili dall'azienda stessa e aree riservate per i clienti."
+     "I fornitori della filiera hanno bisogno di siti in più lingue con cataloghi tecnici, aree riservate per i clienti e documentazione scaricabile. Spesso il sito deve essere collegato al gestionale per aggiornare codici e disponibilità."
     ],
     [
-     "Aerospazio e ferroviario",
-     "Il pubblico è ancora più ristretto: pochi committenti, cicli di vendita di anni, requisiti di riservatezza. Il sito diventa un biglietto da visita istituzionale, curato nei contenuti e nella sicurezza, con sezioni per le candidature, perché in questo settore trovare tecnici qualificati è spesso più difficile che trovare clienti."
+     "Prodotti in metallo",
+     "Il sito di un'impresa di subfornitura deve mostrare cosa sa fare: parco macchine, materiali lavorati, settori serviti, modulo per inviare disegni e richieste d'offerta. Molte imprese partono da siti vecchi o assenti."
     ],
     [
-     "Imprese edili specializzate",
-     "Impiantisti, serramentisti, ditte di ristrutturazione lavorano in un raggio di pochi chilometri. Il sito serve a raccogliere richieste di preventivo: pagine per ogni lavorazione, foto prima e dopo, moduli brevi, numero di telefono sempre visibile da telefono."
+     "Software e servizi informatici",
+     "Molte software house hanno sviluppatori interni ma affidano il sito a una web agency per design, contenuti e SEO. Conta la capacità di lavorare con il team tecnico del cliente."
     ]
    ]
   }
@@ -1175,42 +1174,41 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
  ],
  "web-agency/bologna": [
   {
-   "titolo": "Le web agency bolognesi",
+   "titolo": "Le web agency a Bologna",
    "paragrafi": [
-    "Una web agency a Bologna si cerca circa 210 volte al mese, quanto a Padova e Firenze, soprattutto in ottobre. La quota di agenzie che realizzano siti è tra le più alte, quasi nove su dieci tra quelle della rilevazione.",
-    "Il mercato è maturo: età mediana superiore ai ventitré anni, seconda in Italia, con circa il 40% delle agenzie nate tra il 2000 e il 2010 e quasi il 30% già attive prima."
+    "La keyword «web agency bologna» ha su Google in media 210 ricerche al mese. Delle 85 agenzie bolognesi della rilevazione, 74 realizzano siti: circa l'85%.",
+    "Le web agency bolognesi sono tra le più anziane: età media di circa 24 anni, circa il 30% esisteva prima del 2000."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "Quasi nove agenzie bolognesi su dieci realizzano siti, e sono tra le più esperte d'Italia: più di un quarto esisteva prima del 2000. Bologna è stata una delle prime città italiane della rete, con un'università e un tessuto tecnico che hanno favorito la nascita di agenzie già negli anni Novanta. Molte di quelle agenzie esistono ancora.",
-    "Le ricerche sono nella media e il picco cade in ottobre. Il profilo dei clienti è equilibrato, con quasi metà di piccole e medie imprese. Per un'azienda industriale la presenza di agenzie con vent'anni di esperienza è un vantaggio, perché i progetti complessi, con cataloghi e integrazioni, richiedono metodo più che velocità."
+    "Bologna ha lo stesso volume di ricerche di Padova e Firenze, ma un costo per clic molto più alto: 4,95 euro stimati, contro 3,60 a Padova e 3,15 a Firenze. Per il sito, a Bologna, le agenzie si fanno concorrenza negli annunci molto più che per la comunicazione (1,76).",
+    "Pagando poco per la comunicazione e molto per il sito, è probabile che le agenzie bolognesi vedano nel sito il servizio con cui si entra in un'azienda, da cui poi nascono gli altri lavori. È un'ipotesi coerente con l'offerta: circa l'85% fa anche web marketing.",
+    "Per un'azienda bolognese significa che gli annunci per «web agency» sono molto affollati, mentre nella comunicazione quasi nessuno compra spazi."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Quasi nove agenzie bolognesi su dieci costruiscono siti: è il servizio più comune in città e il quarto per domanda in rapporto all'offerta. Nella classifica nazionale Bologna è settima, quindi chi cerca un sito qui ha molta scelta. Meno della metà delle web agency lavora soprattutto per PMI.",
-    "Il confronto con Padova è stretto: stesse ricerche, stessa domanda per agenzia, quote simili. Le due città hanno mercati quasi identici per la realizzazione di siti, con una differenza nell'esperienza: le web agency bolognesi sono le seconde più esperte d'Italia, quelle padovane sono nella media.",
-    "Per i macchinari serve un catalogo internazionale integrato con i sistemi aziendali, per l'elettronica un database di prodotti con ricerca tecnica, per la farmaceutica aree separate e conformità. Sono progetti complessi, in cui l'esperienza delle agenzie bolognesi conta più del prezzo."
+    "Tra le tre città con 210 ricerche al mese, Bologna ha il costo per clic più alto. Sulla clientela è simile a Padova: circa il 50% delle web agency lavora soprattutto con PMI, circa il 10% con grandi marchi."
    ]
   },
   {
-   "titolo": "La web agency e le imprese bolognesi",
+   "titolo": "Le web agency e le imprese bolognesi",
    "paragrafi": [],
    "voci": [
     [
      "Macchinari e packaging",
-     "Il sito di un costruttore di macchine è un catalogo internazionale: schede di ogni modello, video di funzionamento, configuratori, area riservata per ricambi e assistenza. La web agency integra il sito con i sistemi aziendali, in modo che listini e documentazione si aggiornino senza doppio lavoro."
+     "I siti dei costruttori di macchine sono cataloghi internazionali: schede di prodotto in molte lingue, video delle macchine, area clienti per manuali e ricambi. Spesso servono configuratori per scegliere modelli e opzioni."
     ],
     [
-     "Elettronica e apparecchiature elettriche",
-     "Migliaia di codici prodotto da gestire, filtri tecnici, compatibilità, schede scaricabili. Qui la web agency lavora su database e motori di ricerca interni prima che sulla grafica, perché il cliente deve trovare il pezzo giusto in pochi clic."
+     "Software e servizi informatici",
+     "Per le imprese del settore il sito deve spiegare servizi complessi e raccogliere contatti, con pagine dedicate a ogni soluzione e collegamento al CRM. Contano velocità e cura tecnica, perché i clienti la giudicano."
     ],
     [
-     "Chimica e farmaceutica",
-     "Siti con aree distinte per pubblici diversi: operatori sanitari, clienti industriali, pubblico. Accessi controllati, schede di sicurezza sempre aggiornate, versioni in più lingue e sistemi conformi alle regole sui dati sanitari."
+     "Logistica",
+     "Un sito logistico deve offrire strumenti pratici: richiesta di preventivo per tratte e volumi, tracciamento delle spedizioni, area riservata per i clienti. Spesso serve l'integrazione con il software di gestione del magazzino."
     ]
    ]
   }
@@ -1677,23 +1675,23 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "Le web agency a Padova",
    "paragrafi": [
-    "Bologna, Firenze e Padova registrano ciascuna circa 210 ricerche mensili per una web agency; a Padova il mese più intenso è aprile. Costruire siti è il mestiere di quasi nove agenzie padovane su dieci, e ognuna intercetta in media quasi tre ricerche.",
-    "Il cuore del mercato è nato tra il 2000 e il 2010, quando ha aperto più del 40% delle web agency che indicano la propria data di fondazione. Le agenzie più recenti, degli ultimi cinque anni, sono poche ma ci sono."
+    "La keyword «web agency padova» ha su Google in media 210 ricerche al mese, quante «web agency bologna» e «web agency firenze». Delle 84 agenzie padovane della rilevazione, 75 realizzano siti: circa il 90%, una delle quote più alte delle dieci città.",
+    "Il mercato si è formato soprattutto tra il 2000 e il 2010: in quel decennio è nato circa il 45% delle web agency padovane che indicano l'anno di fondazione, mentre circa il 15% esisteva già prima del 2000. Circa il 50% lavora soprattutto con piccole e medie imprese; i grandi marchi sono un'eccezione, meno del 5%."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "Il sito è il servizio base dell'offerta padovana: lo propongono quasi tutte le agenzie, e la domanda è allineata a quella delle altre città del centro-nord. Il picco primaverile è insolito, e potrebbe dipendere dalla chiusura dei bilanci, dopo la quale le imprese sanno quanto possono spendere.",
-    "Il mercato si è formato soprattutto nel primo decennio del secolo, e quasi metà delle agenzie lavora con piccole e medie imprese. Gli abbinamenti con social e web marketing indicano agenzie che seguono il cliente anche dopo la consegna del sito. Per i grossisti, che hanno bisogno di un commercio elettronico tra aziende integrato con il gestionale, conviene cercare agenzie con esperienza specifica in questo tipo di progetti."
+    "Il costo per clic stimato di «web agency padova» è di 3,60 euro, contro 4,95 a Bologna, che ha lo stesso volume di ricerche, 5,41 a Milano e 5,50 a Napoli. Il costo per clic lo fanno le agenzie che si contendono gli annunci: a parità di ricerche, un valore più basso indica meno agenzie che pagano per trovare clienti su Google.",
+    "Pagando meno per gli annunci, è probabile che le web agency padovane trovino una parte importante dei clienti per altre strade: relazioni tra imprese, associazioni di categoria, passaparola dentro i distretti. È un'ipotesi, coerente con una clientela di imprese manifatturiere e del commercio all'ingrosso, che scelgono un fornitore anche per vicinanza e referenze.",
+    "C'è anche un segnale sull'offerta. Quasi tutte le web agency padovane offrono anche la gestione dei social (circa il 90%) e il web marketing (circa l'85%): il sito di solito non è un progetto a sé, ma l'inizio di un rapporto continuativo. Conviene valutarle anche su questo, non solo sul preventivo del sito."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Padova è terza in Italia per quota di agenzie che realizzano siti, quasi nove su dieci, e la web agency è il servizio più diffuso della città. La domanda per agenzia è nella media, settima tra le città, uguale a Bologna.",
-    "Rispetto a Verona e Bologna, dove molte web agency sono nate negli anni Novanta, a Padova il grosso dell'offerta è arrivato dopo il 2000, con una clientela di piccole e medie imprese nella media. Il picco di aprile la distingue da Bologna, che ha il massimo in ottobre.",
-    "Per l'ingrosso il sito è commercio elettronico tra aziende, per la meccanica un catalogo delle lavorazioni, per la plastica documentazione tecnica multilingue. Il commercio all'ingrosso è il settore che richiede le competenze più specifiche, perché un negozio online per rivenditori deve essere integrato con listini, giacenze e ordini ricorrenti."
+    "Rispetto a Verona, dove circa il 45% delle web agency esisteva prima del 2000, e a Bologna (circa 30%), il mercato padovano è più giovane. La clientela è simile a quella di Bologna e Verona, con circa il 50% di agenzie che lavorano soprattutto con piccole e medie imprese, lontana dal 70-75% di Napoli, Palermo e Bari.",
+    "Tra le tre città con lo stesso volume di ricerche, Padova (3,60 euro) sta tra Firenze (3,15) e Bologna (4,95): a parità di domanda, a Bologna le agenzie spendono di più per comparire negli annunci."
    ]
   },
   {
@@ -1702,15 +1700,15 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
    "voci": [
     [
      "Prodotti in metallo",
-     "Il sito di un'officina deve rispondere a tre domande: cosa sa fare, con quali macchine, per quali settori. La web agency costruisce schede delle lavorazioni, un modulo per inviare un disegno tecnico e chiedere un'offerta, e una galleria di pezzi realizzati, il miglior argomento di vendita."
+     "Il sito di un'officina conto terzi deve rispondere a tre domande: quali lavorazioni, con quali macchine, per quali settori. Funzionano le schede per lavorazione con tolleranze e materiali, una galleria di pezzi realizzati e un modulo di richiesta d'offerta che accetti disegni tecnici (DXF, STEP, PDF). Le certificazioni, dalla ISO 9001 a quelle di settore, vanno in evidenza perché sono un criterio di selezione dei buyer."
     ],
     [
      "Gomma e plastica",
-     "Siti multilingue con documentazione tecnica, certificazioni scaricabili, schede dei materiali. Spesso serve un configuratore o un sistema di richiesta campioni, collegato alla gestione commerciale."
+     "Siti in più lingue con documentazione tecnica scaricabile: schede dei materiali, certificazioni, conformità per il contatto alimentare o per l'automotive. Se il catalogo è ampio serve un PIM, un sistema che gestisce i dati di prodotto in un unico punto e li distribuisce su sito, cataloghi e portali. Le versioni in lingua vanno impostate bene anche per la SEO, con hreflang e testi tradotti da professionisti."
     ],
     [
      "Commercio all'ingrosso",
-     "È il campo del commercio elettronico tra aziende: listini riservati per ogni cliente, ordini ripetuti con un clic, disponibilità di magazzino in tempo reale. La web agency integra il negozio online con il gestionale, perché un errore di prezzo o di giacenza costa clienti."
+     "È il campo dell'e-commerce B2B: listini riservati per cliente, condizioni di pagamento, ordini ripetuti, disponibilità di magazzino in tempo reale. Il punto critico è l'integrazione con il gestionale aziendale: un prezzo o una giacenza sbagliati costano clienti. Prima di scegliere l'agenzia conviene chiedere progetti B2B già realizzati e con quale gestionale li ha integrati."
     ]
    ]
   }
@@ -2177,40 +2175,39 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "Le web agency a Verona",
    "paragrafi": [
-    "Le ricerche di una web agency a Verona sono circa 170 al mese, come a Palermo, con il massimo a febbraio. Per ogni agenzia censita che realizza siti ci sono quasi due ricerche e mezza al mese.",
-    "Le web agency veronesi sono le più esperte d'Italia. Il 44% di quelle con una data di fondazione esisteva prima del 2000, e la mediana è di circa venticinque anni: un mercato in cui molte agenzie hanno attraversato tutte le fasi del web, dai primi siti vetrina all'e-commerce."
+    "La keyword «web agency verona» ha su Google in media 170 ricerche al mese. Delle 86 agenzie veronesi della rilevazione, 71 realizzano siti: circa l'85%.",
+    "Sono le web agency più anziane delle dieci città: circa il 45% esisteva prima del 2000 e l'età media è di circa 25 anni."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "Agenzie con la storia più lunga d'Italia e poche ricerche: il paradosso si spiega forse con la fedeltà dei clienti. Imprese che lavorano con la stessa agenzia da vent'anni non cercano un nuovo fornitore su Google, e il mercato si rinnova lentamente. Chi oggi apre una web agency a Verona deve quindi conquistare clienti già legati ad altri, una barriera più alta che in città dove l'offerta è giovane.",
-    "Nessuna delle web agency lavora soprattutto per grandi marchi: il mercato è fatto di piccole e medie imprese. Per un'azienda che cerca oggi un nuovo partner, la presenza di agenzie storiche è una garanzia di continuità, ma conviene verificare che abbiano aggiornato tecnologie e metodi."
+    "A Verona fare siti è un mestiere nato presto. Quasi la metà delle web agency c'era già prima del 2000, quando in molte città il servizio era appena comparso.",
+    "Avendo cominciato così presto, è probabile che molte web agency veronesi siano nate come studi di grafica o di informatica che hanno aggiunto il web tra la fine degli anni Novanta e i primi Duemila. È un'ipotesi coerente con l'età e con l'offerta di oggi, legata a web marketing (circa l'85%) e social (circa l'80%).",
+    "Il costo per clic, 4,65 euro stimati, è alto per un volume di 170 ricerche: più che a Padova (3,60), che ha più ricerche."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Nona su dieci per domanda di siti in rapporto alle agenzie, Verona ha però le web agency con più anni alle spalle. Costruire siti è il servizio più comune in città, e meno della metà delle agenzie ha clienti soprattutto piccoli.",
-    "Il confronto con Palermo, che ha le stesse ricerche, è opposto: Palermo ha le web agency più giovani, Verona le più anziane. Due mercati con la stessa domanda online, ma storie completamente diverse.",
-    "Per la logistica il sito è uno strumento di lavoro con aree clienti e tracciamento, per l'alimentare un catalogo multilingue spesso con negozio online, per il marmo un catalogo visivo per progettisti. La logistica è l'ambito dove il sito sta cambiando di più, diventando un'applicazione integrata con i sistemi di magazzino più che una vetrina."
+    "Rispetto a Padova le web agency veronesi sono molto più anziane: circa il 45% nate prima del 2000 contro circa il 15%. Nessuna dichiara di lavorare soprattutto con grandi marchi, come a Napoli."
    ]
   },
   {
-   "titolo": "La web agency e le imprese veronesi",
+   "titolo": "Le web agency e le imprese veronesi",
    "paragrafi": [],
    "voci": [
     [
      "Logistica",
-     "Il sito di un operatore logistico è sempre più uno strumento di lavoro: area clienti per seguire le spedizioni, richiesta di quotazioni online, documenti di trasporto scaricabili. La web agency integra il sito con i sistemi di gestione del magazzino e dei trasporti."
+     "Il sito di un operatore logistico serve ai clienti più che ai visitatori: tracciamento, area riservata, documenti di trasporto, richiesta di preventivo. Le integrazioni con i sistemi di magazzino sono la parte più delicata."
     ],
     [
-     "Industria alimentare",
-     "Siti multilingue con schede prodotto, certificazioni, ricette, punti vendita, spesso un negozio online. Per l'export servono versioni per paese con informazioni nutrizionali e allergeni conformi alle regole locali."
+     "Industria alimentare e delle bevande",
+     "Per cantine e produttori alimentari il sito unisce racconto e vendita: storia, prodotti, negozio online, prenotazione di visite e degustazioni. Nel vino la vendita online ha regole precise su età e spedizioni."
     ],
     [
-     "Marmo e pietra",
-     "Un catalogo visivo con filtri per colore, finitura, applicazione; galleria dei progetti realizzati; area riservata per architetti con file tecnici e texture per i software di progettazione."
+     "Macchinari",
+     "Siti in più lingue con schede tecniche, video e area riservata per i distributori. Per chi vende all'estero conta anche la versione per i mercati principali, con contenuti adattati e non solo tradotti."
     ]
    ]
   }
@@ -2674,42 +2671,41 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
  ],
  "web-agency/roma": [
   {
-   "titolo": "Le web agency di Roma",
+   "titolo": "Le web agency a Roma",
    "paragrafi": [
-    "Roma è di gran lunga la città in cui si cerca di più una web agency: circa 2.400 ricerche al mese, più del triplo di Milano. Marzo è il mese più intenso. Il rapporto con l'offerta è il più alto di tutti i servizi e di tutte le città, oltre venti ricerche al mese per ogni agenzia censita.",
-    "Il mercato si è formato soprattutto nel primo decennio del secolo, quando è nata quasi metà delle web agency che riportano la propria data di fondazione. L'età mediana è di poco inferiore ai vent'anni."
+    "La keyword «web agency roma» ha su Google in media 2.400 ricerche al mese: è di gran lunga la ricerca di agenzie più frequente delle dieci città. Delle 117 agenzie romane della rilevazione, 105 realizzano siti: circa il 90%.",
+    "Circa il 60% lavora soprattutto con piccole e medie imprese e circa il 10% con grandi marchi."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "Le ricerche di una web agency a Roma sono più di venti per ogni agenzia, il valore più alto di tutta l'analisi. Una domanda così forte ha più spiegazioni possibili. Roma ha moltissime piccole imprese di servizi, studi professionali e attività turistiche che hanno bisogno di un sito; inoltre la parola \"web agency\" è probabilmente più usata qui che altrove, al posto di \"agenzia di comunicazione\".",
-    "Quasi sei agenzie su dieci lavorano con piccole e medie imprese, e il mercato si è formato soprattutto tra il 2000 e il 2010. Con tanta domanda, chi cerca trova anche molta offerta di qualità diversa: conviene confrontare portfolio e referenze in progetti simili al proprio."
+    "A Roma la domanda di agenzie parte dal sito. Le web agency romane sono anche le più complete: circa il 95% gestisce i social e circa il 95% fa web marketing.",
+    "Con tanta domanda e tante agenzie, il costo per clic è alto: 4,98 euro stimati. Ma è più basso di Milano (5,41), che ha meno di un terzo delle ricerche. Una spiegazione possibile è che con così tante ricerche ci sia spazio per molti annunci, e che la gara per ogni singolo clic sia meno accesa: è un'ipotesi.",
+    "Partendo dal sito, è probabile che le imprese romane scelgano la web agency anche come fornitore di tutto il resto: social, campagne, contenuti. È un'ipotesi coerente con l'offerta molto ampia e con la clientela di piccole imprese, che preferiscono un solo interlocutore."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Roma è prima in Italia per domanda di web agency per agenzia, con quasi ventitré ricerche al mese, e seconda per quota di agenzie che realizzano siti. La web agency è il primo servizio della città per domanda e per diffusione: un caso unico tra le città analizzate.",
-    "Rispetto a Milano, Roma ha più del triplo delle ricerche per agenzia e una clientela più orientata alle piccole imprese. Napoli, che ha la quota più alta di web agency, ha però meno di un quinto della domanda per agenzia di Roma.",
-    "Per il cinema servono siti con contenuti video pesanti, per le telecomunicazioni progetti enormi con team numerosi, per gli studi professionali siti sicuri e chiari. Gli studi professionali sono il cliente più frequente delle web agency romane, mentre le telecomunicazioni lavorano con agenzie di grandi dimensioni, spesso internazionali."
+    "Roma ha più del triplo delle ricerche di Milano, ma meno grandi clienti: circa il 10% delle web agency contro circa il 20%. Rispetto a Napoli ha meno agenzie che lavorano soprattutto con PMI (circa il 60% contro circa il 70%)."
    ]
   },
   {
-   "titolo": "La web agency e le imprese romane",
+   "titolo": "Le web agency e le imprese romane",
    "paragrafi": [],
    "voci": [
     [
-     "Cinema e audiovisivo",
-     "Siti per le produzioni, con trailer, materiali per la stampa, date di uscita e festival; portali per i servizi tecnici, come noleggio di attrezzature, teatri di posa e post-produzione. La web agency gestisce contenuti video pesanti senza rallentare il sito e aree riservate per distributori e giornalisti."
+     "Software e servizi informatici",
+     "Per chi lavora con la pubblica amministrazione il sito deve rispettare le linee guida sull'accessibilità e sul design dei servizi pubblici, e la web agency deve conoscerle. Per chi vende alle imprese contano pagine di soluzione e raccolta contatti."
     ],
     [
-     "Telecomunicazioni",
-     "Progetti di grandi dimensioni: configuratori di offerte, verifiche di copertura per indirizzo, aree clienti con fatture e consumi. Lavorano team numerosi, con rilasci frequenti e test continui su migliaia di utenti."
+     "Servizi di supporto alle imprese",
+     "Gli organizzatori di eventi hanno bisogno di siti con iscrizioni, pagamenti, programmi aggiornabili e aree per i relatori. I call center di siti istituzionali e pagine per le candidature."
     ],
     [
      "Studi legali e commercialisti",
-     "Un sito professionale chiaro, con le aree di competenza, i profili dei professionisti, articoli di approfondimento e un sistema per prenotare una consulenza. Conta la sicurezza dei dati, perché i clienti inviano documenti riservati."
+     "Il sito di uno studio deve presentare professionisti e materie in modo chiaro, con articoli di approfondimento e modulo di contatto. Serve una gestione semplice, perché gli aggiornamenti li fa lo studio."
     ]
    ]
   }
@@ -3174,40 +3170,38 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "Le web agency a Firenze",
    "paragrafi": [
-    "Firenze, Bologna e Padova condividono lo stesso volume di ricerche per una web agency, circa 210 al mese. A Firenze il mese più intenso è gennaio, quello più calmo luglio, in piena stagione turistica. Ogni agenzia censita che realizza siti riceve in media tre ricerche al mese.",
-    "Il mercato fiorentino è tra i più maturi: terzo in Italia per età mediana delle agenzie, oltre i ventidue anni, con più di una su quattro attiva già negli anni Novanta."
+    "La keyword «web agency firenze» ha su Google in media 210 ricerche al mese, come a Bologna e Padova. Delle 86 agenzie fiorentine della rilevazione, 70 realizzano siti: circa l'80%.",
+    "Circa il 55% lavora soprattutto con piccole e medie imprese; quasi nessuna con grandi marchi."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "Le web agency fiorentine sono terze in Italia per esperienza e lavorano per più della metà con imprese di dimensione contenuta; solo il 2% serve soprattutto grandi marchi. Il picco di gennaio e il minimo di luglio seguono il calendario del turismo: chi lavora con gli ospiti sistema il sito nei mesi di bassa stagione.",
-    "L'abbinamento più frequente non è con il web marketing, come altrove, ma con la grafica e il branding. A Firenze il sito sembra pensato prima di tutto come espressione dell'immagine. Per gli alberghi, che hanno bisogno di siti capaci di vendere camere, conviene verificare anche le competenze sui motori di prenotazione e sulla misurazione delle vendite."
+    "Firenze ha il costo per clic più basso tra le tre città con 210 ricerche: 3,15 euro stimati, contro 3,60 a Padova e 4,95 a Bologna. Meno agenzie si contendono gli annunci.",
+    "Le web agency fiorentine abbinano al sito soprattutto grafica e social, circa l'80% ciascuno. Essendo in una città dove l'immagine conta molto, per la moda come per il turismo, è probabile che qui il sito venga venduto soprattutto come progetto di immagine, più che come strumento di marketing. È un'ipotesi coerente con l'offerta."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Firenze è quinta in Italia per domanda di web agency per agenzia, ma tra le ultime per quota di agenzie che realizzano siti. La web agency è comunque il servizio più diffuso della città. Più della metà delle agenzie ha clienti soprattutto tra le PMI.",
-    "Rispetto a Bologna e Padova, che hanno le stesse ricerche, Firenze ha meno web agency in proporzione e una domanda per agenzia un po' più alta. Le agenzie fiorentine abbinano il sito alla grafica, quelle emiliane e venete al web marketing.",
-    "Per la pelletteria il sito deve raccontare competenze senza mostrare i marchi, per gli alberghi è un motore di prenotazione, per gli studi tecnici un portfolio. Gli alberghi sono il settore in cui il sito ha il valore economico più diretto, perché ogni prenotazione diretta risparmia una commissione."
+    "Rispetto a Bologna, Firenze ha la stessa domanda e un costo per clic molto più basso. Sulla clientela è più vicina a Torino, con circa il 55% di agenzie che lavorano soprattutto con PMI."
    ]
   },
   {
-   "titolo": "La web agency e le imprese fiorentine",
+   "titolo": "Le web agency e le imprese fiorentine",
    "paragrafi": [],
    "voci": [
     [
      "Pelletteria",
-     "Le aziende che producono per i grandi marchi spesso non possono mostrare i lavori fatti, per accordi di riservatezza. Il sito deve allora raccontare competenze e reparti: macchinari, lavorazioni a mano, controllo qualità, capacità produttiva, con una versione inglese curata quanto quella italiana."
+     "Per chi ha un marchio proprio il sito è vetrina e negozio: fotografia di alto livello, schede prodotto curate, vendita online internazionale con spedizioni e resi gestiti bene. Per i terzisti basta un sito istituzionale chiaro per i committenti."
     ],
     [
-     "Alberghi e strutture ricettive",
-     "Il sito di un albergo è un motore di prenotazione: disponibilità in tempo reale, prezzi migliori rispetto ai portali, pagamento sicuro, versioni in più lingue. La web agency collega il sito al gestionale della struttura e misura quante prenotazioni dirette porta ogni mese."
+     "Alberghi",
+     "Il sito di un albergo deve vendere camere: motore di prenotazione integrato, prezzi aggiornati, versioni in più lingue, velocità su smartphone. Ogni prenotazione diretta è una commissione risparmiata sui portali."
     ],
     [
      "Studi di architettura e ingegneria",
-     "Il portfolio è il cuore del sito: progetti con immagini grandi, schede tecniche, premi e pubblicazioni. Serve una struttura che lo studio possa aggiornare da solo, e pagine dedicate ai servizi per farsi trovare dai clienti privati."
+     "Siti portfolio con immagini grandi e gestione autonoma dei progetti. Conta l'aspetto visivo, ma anche la presenza nelle ricerche per servizio e zona."
     ]
    ]
   }
@@ -3672,40 +3666,39 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "Le web agency a Napoli",
    "paragrafi": [
-    "Napoli è la quarta città italiana per ricerche di una web agency, circa 390 al mese, con il picco a febbraio. È anche la città in cui il servizio è più diffuso: la quasi totalità delle agenzie della rilevazione realizza siti, la quota più alta tra le dieci città.",
-    "Più della metà delle web agency che indicano l'anno di nascita è nata tra il 2000 e il 2010, e circa una su dieci esisteva già prima: un mercato cresciuto soprattutto con la prima diffusione dei siti aziendali, oggi con un'età mediana di circa vent'anni."
+    "La keyword «web agency napoli» ha su Google in media 390 ricerche al mese. Delle 95 agenzie napoletane della rilevazione, 88 realizzano siti: circa il 95%, la quota più alta delle dieci città.",
+    "Circa il 70% lavora soprattutto con piccole e medie imprese e nessuna soprattutto con grandi marchi. Circa il 55% è nato tra il 2000 e il 2010."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "Quasi tutte le agenzie napoletane realizzano siti, e quasi nessuna lavora per grandi marchi: il sito è il servizio di base, quello con cui un'agenzia comincia il rapporto con una piccola impresa.",
-    "Un'ipotesi sul perché: in un mercato fatto di imprese piccole, il primo acquisto digitale di un'azienda è quasi sempre un sito, e le agenzie lo usano per iniziare il rapporto e poi proporre social e web marketing. L'abbinamento quasi costante con i social conferma questa lettura. Per chi cerca, la grande offerta permette di confrontare molte proposte, ma richiede attenzione alla qualità tecnica."
+    "A Napoli quasi tutte le agenzie fanno siti, e la concorrenza per farsi trovare è la più forte delle dieci città: un clic su «web agency napoli» costa in media 5,50 euro, più che a Milano (5,41) e a Roma (4,98).",
+    "Essendo il sito il servizio che quasi tutte offrono, è probabile che le agenzie napoletane lo usino come porta d'ingresso per vendere anche social e campagne, e che per questo paghino molto per comparire negli annunci. È un'ipotesi coerente con l'offerta: circa il 90% gestisce i social, circa l'85% fa web marketing.",
+    "Per un'azienda napoletana significa che le proposte saranno molte e simili. Conviene confrontarle su quello che succede dopo il lancio: manutenzione, aggiornamenti, chi resta proprietario del sito."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Napoli è quarta per domanda di siti in rapporto alle agenzie, e seconda dopo Bari per peso delle PMI tra i clienti, sette web agency su dieci.",
-    "Rispetto a Roma, che ha cinque volte la domanda per agenzia, Napoli ha un'offerta molto più ampia rispetto alla domanda. È un mercato in cui le agenzie competono soprattutto sul prezzo, un rischio per la qualità dei progetti.",
-    "Per il commercio il sito è spesso una vetrina semplice, per la sartoria la porta verso i clienti stranieri, per la formazione uno strumento di iscrizione. La sartoria è il comparto in cui la qualità del sito ha l'impatto più diretto sul valore percepito del prodotto, perché il cliente straniero giudica il laboratorio dalla sua presenza online."
+    "Napoli ha la quota più alta di web agency delle dieci città e il costo per clic più alto. Rispetto a Palermo, che ha una clientela simile, le agenzie pagano più del doppio per comparire negli annunci."
    ]
   },
   {
-   "titolo": "La web agency e le imprese napoletane",
+   "titolo": "Le web agency e le imprese napoletane",
    "paragrafi": [],
    "voci": [
     [
      "Commercio al dettaglio",
-     "A Napoli i negozi sono quasi un'impresa su sei. Per molti il primo passo è un sito semplice con orari, posizione e catalogo, collegato a Google e ai social; per altri è un e-commerce che porti le vendite fuori dalla città. Una web agency attenta propone soluzioni proporzionate: un negozio di quartiere non ha bisogno della piattaforma di una catena."
+     "Per un negozio il sito serve soprattutto a farsi trovare e a vendere: catalogo, negozio online, ritiro in negozio, collegamento con la scheda su Google. Dal giugno 2025 molti negozi online devono rispettare anche i requisiti europei di accessibilità."
     ],
     [
      "Abbigliamento e sartoria",
-     "La sartoria napoletana è conosciuta nel mondo, e il sito è spesso il primo contatto con clienti esteri. Servono foto di qualità, schede che raccontino tessuti e lavorazioni, versioni in più lingue e, per chi vende online, sistemi per prendere le misure o fissare un appuntamento."
+     "Il sito di una sartoria con marchio proprio deve far capire la qualità: fotografie dei dettagli, guida alle taglie o alle misure, prenotazione di appuntamenti per il su misura, vendita online anche all'estero."
     ],
     [
      "Scuole e formazione",
-     "Scuole private, enti di formazione, corsi professionali. Il sito deve raccogliere iscrizioni: calendario dei corsi aggiornato, moduli semplici, pagine per ogni percorso, e un'area per gli studenti con materiali e comunicazioni."
+     "I siti di scuole ed enti di formazione devono presentare corsi, costi e calendari in modo chiaro, con moduli di iscrizione e pagine pensate per chi arriva dalle campagne."
     ]
    ]
   }
@@ -4170,40 +4163,39 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "Le web agency a Bari",
    "paragrafi": [
-    "Bari è la città con meno ricerche di una web agency, circa 90 al mese. L'andamento è insolito: il picco è in luglio, quando molte attività turistiche e di ristorazione sistemano il sito in piena stagione.",
-    "Le web agency baresi sono tra le più esperte d'Italia, quarte per età mediana: quattro su dieci, tra quelle con una data di fondazione, lavoravano già negli anni Novanta."
+    "La keyword «web agency bari» ha su Google in media 90 ricerche al mese, il valore più basso delle dieci città, con un picco insolito a luglio. Delle 80 agenzie baresi della rilevazione, 66 realizzano siti: circa l'80%.",
+    "Circa il 75% lavora soprattutto con piccole e medie imprese, la quota più alta delle dieci città. Circa il 40% esisteva già prima del 2000."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "Bari è ultima per ricerche di una web agency, ma le sue web agency sono quarte in Italia per esperienza, con quattro su dieci nate prima del 2000. Il picco di luglio è unico: un'ipotesi è che ristoranti, strutture turistiche e attività stagionali si accorgano in piena stagione di avere bisogno di un sito migliore, e cerchino un'agenzia proprio quando hanno più clienti.",
-    "Più del 70% delle web agency lavora con imprese di dimensione contenuta. Le poche ricerche possono riflettere anche la diffusione dei social come primo canale digitale: molte attività baresi comunicano soprattutto su Instagram e Facebook, e arrivano al sito solo in un secondo momento."
+    "A Bari le agenzie che fanno siti sono tante e le ricerche poche: chi cerca un sito scrive soprattutto «agenzia comunicazione bari». Il costo per clic, 2,87 euro stimati, è tra i più bassi.",
+    "Avendo il picco a luglio, è probabile che una parte della domanda venga da attività turistiche e stagionali che sistemano il sito all'inizio dell'estate. È un'ipotesi, che le richieste del sito permetteranno di verificare.",
+    "Le web agency baresi sono più anziane della media del Sud: circa il 40% esisteva prima del 2000, contro circa il 10% a Napoli. Sono agenzie che hanno aggiunto il web a un mestiere di grafica e comunicazione: circa l'80% fa anche grafica."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Bari ha più di ogni altra città, in proporzione, web agency con una clientela di PMI, quasi tre su quattro, ma la domanda per agenzia più bassa. La web agency è il servizio più diffuso della città.",
-    "Rispetto a Napoli, che ha una clientela simile, Bari ha meno di un terzo della domanda per agenzia e agenzie molto più esperte. Due città del sud con lo stesso tipo di clienti, ma mercati in fasi diverse.",
-    "Per il mobile il sito è un catalogo con configuratore, per l'alimentare un sito multilingue con sezione per importatori, per la ristorazione un sito semplice con prenotazioni. La ristorazione è il settore più numeroso tra i clienti, il mobile quello con i progetti più complessi e redditizi."
+    "Rispetto a Napoli, Bari ha un quarto delle ricerche e un costo per clic che è circa la metà. La clientela è simile, con circa il 70-75% di agenzie che lavorano soprattutto con PMI."
    ]
   },
   {
-   "titolo": "La web agency e le imprese baresi",
+   "titolo": "Le web agency e le imprese baresi",
    "paragrafi": [],
    "voci": [
     [
      "Mobili e arredo",
-     "Il sito di un'azienda del mobile è un catalogo con configuratore: tessuti, colori, dimensioni, con anteprima del risultato. Serve un'area per i rivenditori con listini, schede e immagini scaricabili, e una mappa dei punti vendita aggiornata."
+     "Per i produttori di imbottiti il sito serve ai rivenditori e al pubblico: catalogo con varianti di tessuti e colori, area riservata ai negozi, configuratore per vedere il prodotto finito."
     ],
     [
-     "Industria alimentare",
-     "Siti multilingue con storia dell'azienda, schede prodotto, certificazioni biologiche o di origine, spesso un negozio online. Per l'export servono sezioni per importatori con documentazione e richiesta di campioni."
+     "Industria alimentare e delle bevande",
+     "Siti in più lingue per chi esporta, negozio online per chi vende al pubblico, con attenzione a spedizioni di prodotti deperibili e alle regole di etichettatura online."
     ],
     [
-     "Ristorazione",
-     "Un sito semplice ma completo: menu aggiornabile, prenotazione online, foto, orari, come arrivare. La web agency collega il sito ai sistemi di prenotazione e alla scheda Google, per evitare informazioni diverse in posti diversi."
+     "Software e servizi informatici",
+     "Le imprese informatiche hanno spesso competenze interne, ma affidano a una web agency design e contenuti per presentarsi ai clienti fuori regione."
     ]
    ]
   }
@@ -4666,40 +4658,39 @@ export const testiCitta: Record<string, SezioneTesto[]> = {
   {
    "titolo": "Le web agency a Palermo",
    "paragrafi": [
-    "Le ricerche di una web agency a Palermo sono circa 170 al mese, come a Verona, con il massimo a febbraio e il minimo a giugno. Quasi nove agenzie su dieci tra quelle censite realizzano siti, e per ognuna ci sono quasi tre ricerche al mese.",
-    "Il mercato si sta rinnovando: circa una web agency su dieci, tra quelle con una data di fondazione, ha aperto negli ultimi cinque anni, la quota più alta d'Italia per questo servizio."
+    "La keyword «web agency palermo» ha su Google in media 170 ricerche al mese. Delle 66 agenzie palermitane della rilevazione, 58 realizzano siti: circa il 90%.",
+    "Circa il 70% lavora soprattutto con piccole e medie imprese; quasi nessuna con grandi marchi."
    ]
   },
   {
    "titolo": "La nostra lettura",
    "paragrafi": [
-    "Palermo guida la classifica nazionale per numero, in proporzione, di web agency nate negli ultimi cinque anni, circa una su dieci. Il mercato si sta rinnovando, e il 70% delle agenzie lavora con aziende piccole e medie. Le ricerche sono pari a quelle di Verona.",
-    "Un'ipotesi è il fenomeno del lavoro a distanza: negli ultimi anni alcuni professionisti siciliani che lavoravano al nord o all'estero sono tornati, e hanno aperto studi digitali che servono anche clienti fuori dalla regione. Per le imprese locali la presenza di agenzie giovani porta competenze aggiornate, ma conviene verificare la solidità della struttura per i progetti di lungo periodo."
+    "A Palermo il sito si cerca più della pubblicità e del marketing, e il costo per clic è il più basso delle dieci città: 2,54 euro stimati, meno della metà di Napoli (5,50).",
+    "Con annunci così economici, è probabile che le web agency palermitane non ne abbiano bisogno: il lavoro arriva da clienti già serviti, che le presentano ad altri. È un'ipotesi, la stessa che vale per la comunicazione in città.",
+    "Chi cerca un sito a Palermo farà bene a non fermarsi agli annunci: le agenzie che li comprano sono poche, e molte delle altre lavorano su segnalazione."
    ]
   },
   {
    "titolo": "I confronti",
    "paragrafi": [
-    "Palermo è sesta in Italia per domanda di web agency per agenzia, un risultato migliore rispetto agli altri servizi della città. È seconda per quota di web agency che servono soprattutto aziende piccole e medie, sette su dieci.",
-    "Rispetto a Verona, che ha le stesse ricerche, Palermo ha agenzie molto più giovani e una clientela più piccola. È il mercato con il ricambio più forte tra le dieci città.",
-    "Per la sanità privata il sito deve far prenotare, per il trasporto marittimo gestire orari, tratte e picchi estivi, per il commercio essere una vetrina semplice. La sanità privata rappresenta il caso in cui le web agency palermitane hanno i progetti più stabili, perché i siti di prenotazione richiedono manutenzione e aggiornamenti continui."
+    "Palermo e Napoli hanno quasi la stessa quota di agenzie che fanno siti (circa il 90% e circa il 95%) e la stessa clientela, ma un costo per clic molto diverso: a Napoli è più del doppio."
    ]
   },
   {
-   "titolo": "La web agency e le imprese palermitane",
+   "titolo": "Le web agency e le imprese palermitane",
    "paragrafi": [],
    "voci": [
     [
      "Studi medici e sanità privata",
-     "Il sito di un poliambulatorio o di un centro diagnostico deve far prenotare: elenco delle prestazioni, medici con curriculum, prenotazione online collegata alle agende, preparazione agli esami. La web agency cura l'accessibilità, perché molti pazienti sono anziani, e la protezione dei dati sanitari."
-    ],
-    [
-     "Trasporto marittimo",
-     "Compagnie di navigazione, agenzie e servizi portuali hanno bisogno di siti con orari, tratte, tariffe e prenotazione, spesso collegati a sistemi esterni. La web agency gestisce picchi di traffico estivi e versioni in più lingue."
+     "Il sito di uno studio medico deve rendere facile prenotare: elenco delle prestazioni, medici, orari, prenotazione online collegata all'agenda. I dati dei pazienti richiedono attenzione particolare alla privacy."
     ],
     [
      "Commercio al dettaglio",
-     "Per molti negozi palermitani il primo sito è una vetrina con orari, posizione, prodotti principali e contatti WhatsApp. Chi vuole vendere online parte da un catalogo ridotto, collegato ai social, prima di investire in un e-commerce completo."
+     "Siti semplici, collegati alla scheda su Google, con orari, prodotti e contatti. Per i negozi nelle zone turistiche servono versioni in inglese e informazioni pratiche per i visitatori."
+    ],
+    [
+     "Costruzione di edifici",
+     "Per chi vende appartamenti, siti di progetto con piantine, disponibilità aggiornata e richiesta di appuntamento. Per chi ristruttura, una galleria di lavori completati e un modulo per i preventivi."
     ]
    ]
   }
