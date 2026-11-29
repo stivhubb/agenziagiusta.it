@@ -346,35 +346,31 @@ Milano e Roma hanno lo stesso volume di ricerche, 390 al mese, ma a Milano gli a
 
 ## Milano · Società di produzione video e foto
 
-### Domanda e offerta di video a Milano
+### Video e foto a Milano
 
-A Milano chi cerca una società di produzione video lo fa circa 70 volte al mese, soprattutto a marzo; ad agosto la domanda quasi sparisce. Nelle altre città il volume si ferma intorno alle dieci ricerche, o meno. Il motivo si vede nei numeri Istat: la provincia conta circa 3.400 unità locali tra produzione video e studi fotografici, il 14% del totale nazionale, quasi il doppio di quanto peserebbe in proporzione alle imprese.
+A Milano la keyword «casa di produzione video milano» viene cercata su Google in media 70 volte al mese; «fotografo aziendale milano» si ferma a una decina. Delle 133 agenzie milanesi della rilevazione, 63 producono video e foto per i clienti: circa il 45%.
 
-Tra le società che indicano l'anno di fondazione sul sito, circa il 30% è nata prima del 2000. L'età mediana resta però sotto i vent'anni, una delle più basse tra le dieci città: accanto alle case storiche è cresciuta una generazione di piccoli studi nati con il video per il web.
-
+Circa il 25% di queste agenzie lavora soprattutto con grandi marchi, circa il 30% soprattutto con piccole e medie imprese.
 
 ### La nostra lettura
 
-Milano concentra il 14% delle sedi italiane tra produzione video e fotografia, ma le sue società della rilevazione sono relativamente giovani. L'ipotesi è che accanto alle case di produzione storiche, legate alla pubblicità televisiva, sia nata negli ultimi quindici anni una generazione di piccoli studi spinta dalla domanda di video per il web e i social, più frequente, più breve e meno costosa.
+La nostra rilevazione guarda alle agenzie di comunicazione, marketing e web: tra loro, a Milano, circa il 45% produce anche video e foto. Le case di produzione vere e proprie si cercano con altre parole e sono in gran parte fuori da questo conteggio.
 
-Il fatto che queste società offrano quasi sempre anche siti e grafica rafforza la lettura: molte non sono case di produzione in senso stretto, ma agenzie che producono contenuti visivi internamente. Per chi deve commissionare un video conta capire subito di quale dei due mondi fa parte il fornitore, perché attrezzature, troupe e costi cambiano di molto.
+Avendo una quota alta di grandi clienti, è probabile che a Milano una parte di queste agenzie segua la parte creativa e la regia, e affidi le riprese più complesse a case di produzione esterne, come accade di solito per gli spot. È un'ipotesi coerente con il mercato milanese, dove i ruoli sono più divisi.
 
+Il costo per clic di «casa di produzione video milano», 3,95 euro stimati, è l'unico valore misurabile tra le dieci città: altrove la ricerca è troppo rara.
 
 ### I confronti
 
-Milano è prima per domanda di produzione video tra le cinque città misurabili, ma tra i servizi della città il video è decimo per ricerche per agenzia. Meno della metà delle società censite si rivolge per lo più alle PMI, la quota più bassa tra le città.
-
-Rispetto a Roma, che ha società più grandi legate al cinema, Milano ha più sedi ma più piccole, con una produzione orientata alla pubblicità e ai contenuti per le aziende. Le due capitali dell'audiovisivo italiano hanno quindi vocazioni diverse.
-
-La finanza commissiona soprattutto video esplicativi, con lunghe revisioni legali. Il software chiede video dimostrativi da aggiornare spesso. Il design vuole fotografia di alta qualità per portfolio e premi. Per ognuno dei tre settori conta un tipo di produzione diverso, e le società milanesi tendono a specializzarsi su uno di questi.
+Milano ha la quota più alta di agenzie video orientate ai grandi marchi, circa il 25%, contro circa il 15% di Torino, Bologna e Roma.
 
 ### Video, foto e imprese milanesi
 
-**Finanza e assicurazioni.** Il video in questo settore spiega cose difficili. Un prodotto previdenziale o un fondo diventano comprensibili con animazioni, interviste a consulenti, brevi pillole per i social. La produzione deve rispettare tempi lunghi di approvazione: ogni frase passa dall'ufficio legale prima di andare in montaggio, e una buona società lo mette nel calendario fin dal primo giorno.
+**Finanza e assicurazioni.** Video istituzionali, interviste ai vertici, contenuti per la formazione interna e per le reti di consulenti. Conta la qualità, ma anche la capacità di lavorare con approvazioni lunghe e molti interlocutori.
 
-**Software e servizi digitali.** Qui il formato tipico è il video dimostrativo: l'interfaccia ripresa a schermo, una voce che accompagna, sottotitoli in più lingue. Contano la pulizia grafica e la facilità di aggiornamento, perché il prodotto cambia ogni pochi mesi e il video deve poter essere rifatto in parte, senza ricominciare da zero.
+**Software e servizi digitali.** Video brevi che mostrano il prodotto in uso, animazioni che spiegano concetti difficili, registrazioni di webinar ed eventi. Le animazioni prodotte con strumenti digitali hanno abbassato molto i costi.
 
-**Design e servizi professionali.** Per uno studio di design la fotografia è il portfolio. Luce, materiali, dettagli: la società di produzione lavora come un laboratorio, con set allestiti per ogni progetto e scatti pensati per il sito, per le riviste e per le candidature ai premi.
+**Design, fotografia e altri servizi professionali.** Fotografia dei progetti e dei prodotti di qualità molto alta, video per la Design Week e per i social. Spesso gli studi hanno già fotografi di fiducia, e l'agenzia lavora sul racconto.
 
 ---
 
@@ -712,33 +708,27 @@ Torino ha agenzie SEO più giovani di Milano (circa il 10% nate prima del 2000 c
 
 ### Video e foto a Torino
 
-Chi cerca una società di produzione video a Torino lo fa una decina di volte al mese, come a Bologna, Padova e Roma. L'Istat conta in provincia circa 950 unità locali tra produzione video e fotografia, in proporzione alle imprese quanto la media nazionale.
+A Torino la keyword «casa di produzione video torino» ha su Google circa 10 ricerche al mese. Delle 114 agenzie torinesi della rilevazione, 56 producono video e foto: circa il 50%.
 
-Le società torinesi del settore sono le più giovani d'Italia: età mediana poco sopra i dieci anni, e circa sei su dieci, tra quelle che indicano la data di nascita, sono nate dopo il 2010.
-
+È il mercato più giovane delle dieci città per questo servizio: età media di circa 12 anni, e circa il 60% delle agenzie è nato tra il 2011 e il 2020.
 
 ### La nostra lettura
 
-Come abbiamo visto, le società video torinesi sono le più giovani d'Italia, mentre le sedi censite dall'Istat sono nella media. Il settore non è cresciuto di numero ma si è rinnovato. È probabile che la diffusione del video per il web abbia abbassato i costi di ingresso, permettendo a molti giovani professionisti di aprire uno studio con attrezzature leggere e prezzi accessibili, e di sostituire una parte delle case di produzione tradizionali.
+Torino ha una tradizione di cinema e televisione, con il Museo nazionale del cinema e una film commission attiva da molti anni, che ha fatto crescere in città operatori, montatori e piccole case di produzione.
 
-Quasi tutte queste società gestiscono anche social e grafica: sono più agenzie di contenuti che case di produzione tradizionali. Per le aziende industriali del territorio, che hanno bisogno di video tecnici di qualità, conviene distinguere tra chi produce contenuti per i social e chi ha attrezzature e troupe per riprese complesse in fabbrica.
-
+Potendo contare su questi professionisti, le agenzie torinesi più giovani riescono probabilmente a offrire video anche senza avere una troupe interna, chiamando collaboratori esterni progetto per progetto. È un'ipotesi; spiegherebbe perché tante agenzie nate da poco hanno il video in catalogo.
 
 ### I confronti
 
-Torino è seconda tra le cinque città misurabili per domanda di produzione video per agenzia, ma tra i servizi della città il video è penultimo. Metà delle agenzie offre il servizio, e quattro su dieci si rivolgono per lo più alle PMI, una quota inferiore alla media.
-
-Rispetto a Bologna e Verona, che hanno le società di produzione più esperte d'Italia, Torino ha le più giovani. Due tipi di mercato: in Emilia e Veneto il video industriale è un mestiere consolidato, a Torino è stato rinnovato da una nuova generazione legata ai contenuti digitali.
-
-Per l'automotive e l'aerospazio servono produzioni tecniche, con attrezzature e autorizzazioni specifiche. Per l'edilizia bastano droni e riprese accelerate dei cantieri. Un'impresa della filiera industriale dovrebbe verificare che il fornitore abbia già girato in ambienti produttivi, perché le esigenze di sicurezza e riservatezza sono molto diverse da quelle dei contenuti per i social.
+Torino ha agenzie video molto più giovani di Verona (circa 12 anni di età media contro circa 27) e una quota di grandi clienti, circa il 15%, vicina a Roma e Bologna.
 
 ### Video, foto e imprese torinesi
 
-**Automotive.** Video di prodotto, riprese in pista, foto per i cataloghi, animazioni tridimensionali che mostrano l'interno di un componente. Le produzioni per il settore richiedono attrezzature specifiche, come i bracci per le riprese di auto in movimento, e grande attenzione alla riservatezza dei prototipi.
+**Automotive.** Video di prodotto e di processo per i fornitori della filiera, riprese negli stabilimenti, contenuti per le fiere. La sicurezza nei reparti richiede troupe abituate a lavorare in contesti industriali.
 
-**Aerospazio e ferroviario.** Si filmano processi complessi, spesso in ambienti controllati. Il video serve a documentare, a formare il personale, a presentare un progetto a un committente; la produzione deve rispettare regole di sicurezza e autorizzazioni per ogni ripresa.
+**Prodotti in metallo.** Video delle lavorazioni e foto dei pezzi realizzati: sono il modo più efficace per mostrare a un cliente cosa un'officina sa fare.
 
-**Imprese edili specializzate.** Riprese con il drone, sequenze accelerate che mostrano un cantiere dall'inizio alla fine, brevi video per i social. Costi contenuti e risultati che i clienti capiscono subito.
+**Software e servizi informatici.** Video brevi e animazioni per spiegare i prodotti, registrazioni di eventi, interviste ai fondatori.
 
 ---
 
@@ -1074,33 +1064,27 @@ Rispetto a Padova, che ha più ricerche (70 al mese), Bologna ha meno agenzie ch
 
 ### Video e foto a Bologna
 
-Una decina di ricerche al mese: tanto vale, a Bologna, la domanda di una società di produzione video. Il settore però è ben rappresentato, con circa 570 sedi tra videomaker e fotografi registrate dall'Istat, più di quante la provincia ne avrebbe in proporzione al resto d'Italia.
+A Bologna la keyword «casa di produzione video bologna» ha su Google circa 10 ricerche al mese. Delle 85 agenzie bolognesi della rilevazione, 46 producono video e foto: circa il 55%.
 
-Chi fa video a Bologna lo fa da tempo. La metà delle società che raccontano la propria storia sul sito ha superato il quarto di secolo, un primato condiviso in città solo con comunicazione e social, e quasi tre su dieci lavoravano già negli anni Novanta.
-
+Le agenzie video bolognesi hanno un'età media di circa 25 anni, tra le più alte delle dieci città.
 
 ### La nostra lettura
 
-Le società video bolognesi sono, con le agenzie di comunicazione e social, le più esperte della città. Le ricerche sono minime, ma le sedi censite dall'Istat sono più numerose della media. L'ipotesi è che la domanda di video industriale, legata alla meccanica e al packaging, abbia sostenuto nel tempo un gruppo di società con esperienza nelle riprese in fabbrica.
+A Bologna più della metà delle agenzie produce video e foto, quasi sempre insieme a grafica e siti (circa il 90% ciascuno). È un servizio integrato, non una specializzazione.
 
-Quasi tutte offrono anche grafica e siti: anche a Bologna il confine tra casa di produzione e agenzia di contenuti è sottile. Per un costruttore di macchine conta soprattutto la capacità di filmare processi tecnici con precisione, una competenza che le società con più anni di lavoro sul territorio hanno avuto modo di sviluppare.
-
+Avendo molte imprese che esportano macchine e prodotti tecnici, è probabile che a Bologna una parte importante del lavoro video riguardi prodotti industriali: macchine in funzione, cataloghi video, materiali per le fiere internazionali. È un'ipotesi coerente con il tessuto di imprese della provincia.
 
 ### I confronti
 
-Bologna è seconda tra le città misurabili per domanda di video per agenzia, e terza per presenza del servizio nell'offerta delle agenzie, più di una su due. Tra i servizi della città il video è però tra i meno cercati.
-
-Rispetto a Verona, che ha le società di produzione più esperte d'Italia, Bologna è seconda per esperienza ed è più orientata al video industriale. Le due città hanno costruito competenze specifiche sui settori del territorio: i macchinari in Emilia, l'alimentare e la pietra in Veneto.
-
-Per i macchinari il video è uno strumento di vendita a distanza, per l'elettronica di precisione tecnica, per la farmaceutica di formazione e comunicazione scientifica. I costruttori di macchine sono probabilmente i clienti più frequenti, e le società bolognesi hanno sviluppato competenze specifiche nelle riprese in fabbrica.
+In proporzione, il video è più diffuso tra le agenzie bolognesi che tra quelle milanesi: circa il 55% contro circa il 45%. I grandi clienti, però, pesano meno: sono la clientela principale di circa il 15% delle agenzie, a Milano di circa il 25%.
 
 ### Video, foto e imprese bolognesi
 
-**Macchinari e packaging.** Il video è il modo migliore per vendere una macchina che il cliente non può vedere di persona. Riprese ad alta velocità per mostrare un ciclo di confezionamento, video di collaudo da inviare al cliente, filmati per le fiere: la produzione lavora in fabbrica, con i tempi della produzione.
+**Macchinari e packaging.** Video delle macchine in funzione, spesso girati negli stabilimenti dei clienti, animazioni tridimensionali dei meccanismi, foto di prodotto per i cataloghi. Sono materiali che servono ai commerciali in tutto il mondo.
 
-**Elettronica e apparecchiature elettriche.** Foto di prodotto su fondo neutro, macro di schede e componenti, video di installazione. La precisione dell'immagine è un requisito tecnico, perché i clienti verificano dettagli e connessioni.
+**Software e servizi informatici.** Video dimostrativi, animazioni, interviste ai clienti soddisfatti.
 
-**Chimica e farmaceutica.** Riprese in laboratori e ambienti sterili, con regole di accesso e abbigliamento. Il video serve per la formazione interna, per i congressi e per raccontare la ricerca in modo comprensibile.
+**Logistica.** Video aziendali e di reclutamento, riprese aeree dei magazzini, foto della flotta.
 
 ---
 
@@ -1432,33 +1416,27 @@ Con circa il 75% di agenzie che offrono SEO, Padova è alla pari con Roma e sopr
 
 ### Video e foto a Padova
 
-Le ricerche di una società di produzione video a Padova sono una decina al mese. Le sedi di videomaker e fotografi in provincia sono circa 370 secondo l'Istat, meno di quante ne avrebbe la provincia in proporzione al resto d'Italia.
+A Padova la keyword «fotografo aziendale padova» ha su Google circa 10 ricerche al mese, «casa di produzione video padova» non ha un volume misurabile. Delle 84 agenzie padovane della rilevazione, 48 producono video e foto: circa il 55%.
 
-Circa un quarto delle società che riportano la data di fondazione era attivo prima del 2000, e qualcuna è nata negli ultimi cinque anni.
-
+Circa il 45% lavora soprattutto con piccole e medie imprese.
 
 ### La nostra lettura
 
-Tutte le società video padovane della rilevazione gestiscono anche i social: è il legame più stretto tra due servizi in tutte le città. Il video a Padova sembra quindi pensato soprattutto per i canali digitali, più che per la televisione o per le grandi produzioni.
+Nessuna agenzia padovana che produce video lo fa senza gestire anche i social: il legame è totale, e il 95% circa fa anche siti.
 
-Le sedi censite dall'Istat sono meno di quante la provincia ne avrebbe in proporzione, e le ricerche sono minime. Per le imprese manifatturiere conta però avere video tecnici di qualità, utili per le fiere e per i clienti esteri. L'ipotesi è che molte aziende li commissionino a produzioni di Milano o di altre province venete, e che il mercato locale sia orientato ai contenuti più brevi.
-
+Per un'impresa manifatturiera significa poter organizzare una o due giornate di riprese in azienda e ricavarne materiale per mesi: video brevi per i social, foto per il sito e per il catalogo. Conviene concordare prima con l'agenzia quanti contenuti si vogliono ottenere da ogni giornata, per non fermare i reparti più del necessario.
 
 ### I confronti
 
-Padova è seconda tra le città misurabili per domanda di video per agenzia e seconda per parte di agenzie che offrono il servizio, quasi sei su dieci. Il video è tra i servizi meno cercati della città, ma molto offerto.
-
-Il confronto con Bologna è interessante: domanda simile, ma a Padova le società sono più legate ai social. Tutte le società padovane della rilevazione gestiscono anche i social, un legame che a Bologna è meno stretto. Il video padovano è più orientato ai contenuti digitali, quello bolognese al video industriale.
-
-Per la meccanica servono foto di pezzi e video dei reparti, per la plastica riprese delle linee e animazioni, per l'ingrosso grandi quantità di foto prodotto. L'ingrosso è il settore con le esigenze più industriali, con set in serie e costi per scatto, molto diverse da quelle di una produzione creativa.
+Padova ha la stessa quota di agenzie che producono video di Bologna e Bari, circa il 55%, e il legame più forte con i social delle dieci città.
 
 ### Video, foto e imprese padovane
 
-**Prodotti in metallo.** Foto di pezzi lavorati con luci che esaltano finiture e tolleranze, video dei reparti per mostrare il parco macchine ai clienti in visita virtuale. Il video aziendale sostituisce sempre più spesso il primo sopralluogo.
+**Prodotti in metallo.** Brevi video di lavorazioni da pubblicare con regolarità, foto dei pezzi e del reparto, video di presentazione aziendale.
 
-**Gomma e plastica.** Riprese delle linee di stampaggio, animazioni che mostrano il ciclo di vita di un materiale riciclato, foto tecniche per i cataloghi. Contano precisione e chiarezza più dell'effetto.
+**Gomma e plastica.** Video di processo e di prodotto, con attenzione a mostrare innovazione nei materiali e attenzione all'ambiente.
 
-**Commercio all'ingrosso.** Migliaia di foto prodotto per l'e-commerce, scattate con standard uniformi: stessa luce, stesso sfondo, stessa angolazione. Le società di produzione organizzano veri e propri set in serie, con tempi e costi per scatto.
+**Commercio all'ingrosso.** Foto dei prodotti per i cataloghi e per i negozi online riservati alle imprese, video per la rete di vendita.
 
 ---
 
@@ -1792,33 +1770,27 @@ Verona ha agenzie SEO molto più anziane di Padova (circa il 40% nate prima del 
 
 ### Video e foto a Verona
 
-Le ricerche di una società di produzione video a Verona sono sotto la soglia di misura. L'Istat conta in provincia circa 390 sedi tra videomaker e fotografi, in linea con la media italiana.
+A Verona le keyword «casa di produzione video verona» e «fotografo aziendale verona» non hanno un volume di ricerca misurabile su Google. Delle 86 agenzie veronesi della rilevazione, 40 producono video e foto: circa il 45%.
 
-Le società veronesi del settore sono le più esperte d'Italia e del territorio: più della metà di quelle con una data di fondazione era già attiva prima del 2000, e la mediana supera i venticinque anni.
-
+Sono le agenzie video più anziane delle dieci città: circa il 55% esisteva prima del 2000, con un'età media di circa 27 anni.
 
 ### La nostra lettura
 
-Le società di produzione veronesi sono le più esperte d'Italia: più della metà era attiva prima del 2000. Le ricerche non sono misurabili e le sedi censite sono in linea con la media. L'ipotesi è che il video e la fotografia veronesi abbiano costruito la propria esperienza su due filoni stabili: la fotografia di prodotto per l'alimentare e quella dei materiali per la pietra, entrambi molto specialistici.
+A Verona più della metà delle agenzie che fanno video esisteva già prima del 2000. È un caso unico tra le dieci città.
 
-Quasi tutte queste società offrono anche siti e web marketing. Anche le più storiche hanno quindi seguito l'evoluzione verso i contenuti digitali, mantenendo competenze tecniche che i nuovi studi impiegano anni a costruire.
-
+Essendo agenzie nate prima del video digitale, è probabile che molte vengano dalla fotografia e dalla grafica pubblicitaria, e abbiano aggiunto il video nel tempo. È un'ipotesi coerente con l'età. Oggi l'offerta è legata a siti e web marketing (circa il 90% ciascuno).
 
 ### I confronti
 
-Verona non ha ricerche misurabili per la produzione video, e la diffusione del servizio tra le agenzie è nella media. Le società veronesi sono però le più esperte d'Italia, con più della metà attive prima del 2000.
-
-Rispetto a Bologna, seconda per esperienza, Verona ha un orientamento meno industriale e più legato al prodotto: alimentare e materiali. Le due città hanno le tradizioni più solide nel video aziendale tra quelle analizzate.
-
-Per l'alimentare servono food styling e foto di prodotto, per la logistica riprese dei magazzini e video di reclutamento, per il marmo fotografia di materiale. Il marmo è il comparto con le esigenze più specialistiche, perché rendere fedelmente venature e riflessi richiede competenze che pochi fotografi hanno.
+Verona ha agenzie video molto più anziane di Torino (circa il 55% nate prima del 2000 contro circa il 10%) e quasi nessuna orientata ai grandi marchi, circa il 5%.
 
 ### Video, foto e imprese veronesi
 
-**Logistica.** Riprese dei magazzini automatizzati, voli con il drone sui poli logistici, video per il reclutamento girati con i dipendenti. Mostrare l'organizzazione dall'interno rassicura clienti e candidati.
+**Logistica.** Video aziendali, riprese aeree dei poli logistici, video di reclutamento.
 
-**Industria alimentare.** Foto di prodotto e food styling, video delle linee produttive, contenuti per i social con ricette e abbinamenti. Le produzioni richiedono cuochi, stylist e studi attrezzati con cucine.
+**Industria alimentare e delle bevande.** È il settore che usa di più foto e video: prodotti, ricette, vigneti, cantine, eventi. Per il vino conta molto la fotografia di qualità per guide, schede e negozi online.
 
-**Marmo e pietra.** La fotografia di materiale è un mestiere specifico: rendere fedelmente venature, colori e riflessi. Si fotografano lastre, campioni, ambienti finiti, e si girano video in cava e in laboratorio.
+**Macchinari.** Video delle macchine in funzione, animazioni dei meccanismi, materiali video per le fiere e per i distributori esteri.
 
 ---
 
@@ -2160,33 +2132,27 @@ Rispetto a Milano, Roma ha più agenzie che offrono SEO (circa il 75% contro cir
 
 ### Video e foto a Roma
 
-Le ricerche di una società di produzione video a Roma sono una decina al mese, ma l'industria è la più grande d'Italia per dimensioni delle imprese. L'Istat conta in provincia circa 2.900 sedi tra produzione audiovisiva e fotografia, con 10.600 addetti: quasi quattro per sede, contro una media nazionale di 1,6.
+A Roma le keyword «casa di produzione video roma» e «fotografo aziendale roma» hanno su Google volumi minimi, una decina di ricerche al mese al massimo. Delle 117 agenzie romane della rilevazione, 69 producono video e foto: circa il 60%, la quota più alta delle dieci città.
 
-Il video è, con PR e web marketing, il servizio romano con più esperienza: metà sono nate tra il 2000 e il 2010, e circa una su cinque è attiva da prima.
-
+Circa il 50% lavora soprattutto con piccole e medie imprese, circa il 15% con grandi marchi.
 
 ### La nostra lettura
 
-Le dimensioni delle sedi romane, molto superiori alla media, fanno di Roma il polo dell'audiovisivo italiano. Anche le società della rilevazione sono tra le più esperte della città, un dato coerente con un mestiere che a Roma ha una tradizione lunga.
+Roma ha più agenzie che producono video di ogni altra città. Le agenzie della nostra rilevazione sono però agenzie di comunicazione e web: le case di produzione del cinema e della televisione, che a Roma sono molte, si cercano con altre parole e restano in gran parte fuori.
 
-L'ipotesi è che la vicinanza con il cinema e la televisione abbia dato alle società romane strutture, attrezzature e professionalità più grandi che altrove, e che molte alternino produzioni per le aziende a lavori per film e serie. Per un'impresa questo significa poter accedere a standard alti, ma anche a costi che riflettono il mercato cinematografico: conviene chiarire subito il tipo di produzione richiesta.
-
+Avendo in città un'industria audiovisiva così grande, è probabile che le agenzie romane trovino facilmente troupe, attrezzature e professionisti per produzioni anche complesse, e che questo spieghi perché così tante offrono video. È un'ipotesi coerente con la quota alta.
 
 ### I confronti
 
-Roma ha la quota più alta d'Italia di agenzie che offrono produzione video, quasi sei su dieci, ma la domanda per agenzia più bassa tra le città misurabili. Tra i servizi della città il video è l'ultimo per domanda.
-
-Rispetto a Milano, Roma ha sedi molto più grandi, con quasi quattro addetti contro due, e una produzione più legata al cinema. Le due città hanno i due mercati video più importanti d'Italia, con vocazioni diverse: pubblicità e contenuti aziendali a Milano, cinema e televisione a Roma.
-
-Per il cinema le società romane lavorano nell'indotto delle produzioni, per le telecomunicazioni su spot e tutorial frequenti, per gli studi professionali su video semplici e ritratti. Il cinema è il settore che ha costruito l'industria video romana, e le imprese degli altri settori ne beneficiano accedendo a standard professionali alti.
+Rispetto a Milano, Roma ha più agenzie che producono video (circa il 60% contro circa il 45%), ma meno orientate ai grandi marchi (circa il 15% contro circa il 25%).
 
 ### Video, foto e imprese romane
 
-**Cinema e audiovisivo.** A Roma le società di produzione lavorano nell'indotto del cinema: troupe, attrezzature, teatri di posa, maestranze. Molte alternano lavori per film e serie a produzioni pubblicitarie e aziendali, portando standard cinematografici anche nei video per le imprese.
+**Software e servizi informatici.** Video di presentazione per i progetti con la pubblica amministrazione, animazioni, riprese di convegni ed eventi.
 
-**Telecomunicazioni.** Spot, video tutorial per l'installazione dei dispositivi, contenuti per i social e per i negozi. Le produzioni sono frequenti e devono essere rapide, con versioni diverse per ogni canale.
+**Servizi di supporto alle imprese.** Riprese e dirette di eventi e convegni, video riassuntivi, foto per la comunicazione dopo l'evento. È uno dei lavori video più frequenti in città.
 
-**Studi legali e commercialisti.** Video brevi in cui i professionisti spiegano una novità fiscale o un diritto, ritratti fotografici per il sito, riprese di convegni. Produzioni semplici, ma curate nella luce e nell'audio.
+**Studi legali e commercialisti.** Ritratti professionali, video brevi di approfondimento con i professionisti dello studio, riprese di seminari.
 
 ---
 
@@ -2512,33 +2478,27 @@ Rispetto a Verona, con lo stesso volume di ricerche, a Firenze nessuno paga per 
 
 ### Video e foto a Firenze
 
-Le ricerche di una società di produzione video a Firenze non raggiungono la soglia minima. L'Istat registra in provincia circa 620 sedi tra videomaker e fotografi, con un peso superiore di un quinto alla media nazionale.
+Su Google nessuno cerca, in modo misurabile, «casa di produzione video firenze» o «fotografo aziendale firenze». Delle 86 agenzie fiorentine analizzate, 38 offrono comunque riprese e fotografia ai clienti, circa il 45%.
 
-Circa tre società su dieci tra quelle con una data di fondazione lavoravano già negli anni Novanta; le altre sono nate soprattutto dopo il 2010.
-
+Circa il 45% lavora soprattutto con piccole e medie imprese, circa il 10% con grandi marchi.
 
 ### La nostra lettura
 
-Le sedi di videomaker e fotografi a Firenze sono più numerose di un quinto rispetto alla media, ma piccole. Le società della rilevazione sono per circa tre su dieci attive dagli anni Novanta. È probabile che la fotografia di moda e di prodotto abbia sostenuto nel tempo un mercato stabile di fotografi specializzati.
+A Firenze le agenzie video sono legate a siti (circa il 90%) e grafica (circa l'85%), più che ai social. È lo stesso tratto che si vede per altri servizi in città: un'impronta più visiva che di campagne.
 
-Le ricerche non sono misurabili, forse perché il mercato funziona per conoscenza diretta: i laboratori della pelletteria e i marchi della moda lavorano con fotografi di fiducia, scelti per lo stile più che trovati su Google. Gli abbinamenti con siti e grafica indicano però una parte del settore orientata al digitale.
-
+Lavorando in una città dove moda, arte e turismo vivono di immagini, è probabile che a Firenze la fotografia di prodotto e di ambienti abbia un peso maggiore del video rispetto ad altre città. È un'ipotesi coerente con l'offerta e con il tessuto di imprese.
 
 ### I confronti
 
-Firenze non ha ricerche misurabili per la produzione video, ed è tra le ultime città per numero di agenzie che lo propongono, in proporzione. Le sedi censite dall'Istat sono però più numerose della media.
-
-Rispetto a Milano, che ha un mercato video orientato alla pubblicità, Firenze ha una tradizione più legata alla fotografia di moda e di prodotto. I fotografi fiorentini lavorano spesso per conoscenza diretta con i marchi e i laboratori.
-
-Per la pelletteria servono foto di prodotto e servizi di moda, per gli alberghi foto di camere e spazi, per gli studi tecnici fotografia di architettura. La fotografia di architettura è la specializzazione più rara, e gli studi fiorentini hanno spesso bisogno di professionisti formati in questo campo.
+Firenze ha la stessa quota di agenzie video di Milano e Verona, circa il 45%, e meno di Roma (circa il 60%).
 
 ### Video, foto e imprese fiorentine
 
-**Pelletteria.** Foto di prodotto per cataloghi ed e-commerce, servizi di moda, video di lavorazione artigianale. La resa dei materiali, come la grana di una pelle o il colore di una cucitura, richiede luci e attrezzature specifiche.
+**Pelletteria.** Fotografia di prodotto di alta qualità per cataloghi, negozi online e campagne; video delle lavorazioni artigianali, molto richiesti anche dai committenti.
 
-**Alberghi e strutture ricettive.** Fotografie di camere e spazi comuni, video per il sito e per i social, riprese con il drone del panorama. Le immagini sono il primo motivo per cui un viaggiatore sceglie una struttura.
+**Alberghi.** Foto e video di camere, spazi e città, aggiornati con le stagioni. Sono la prima cosa che guarda chi sceglie dove dormire.
 
-**Studi di architettura e ingegneria.** La fotografia di architettura è una specializzazione: luce naturale, prospettive corrette, ambienti senza disordine. A queste si aggiungono video di cantiere e animazioni dei progetti non ancora realizzati.
+**Studi di architettura e ingegneria.** Fotografia di architettura, riprese con drone, video dei cantieri e dei progetti completati.
 
 ---
 
@@ -2874,33 +2834,25 @@ Napoli ha la clientela più orientata alle PMI tra le agenzie SEO delle dieci ci
 
 ### Video e foto a Napoli
 
-A Napoli lavorano circa 900 sedi tra videomaker e fotografi, ma in proporzione alle imprese della provincia sono meno che nel resto d'Italia. Le ricerche di una casa di produzione sono troppo poche per essere misurate.
-
-Il settore ha preso forma nel primo decennio del secolo: è di quegli anni quasi metà delle società che raccontano la propria storia sul sito.
-
+Le ricerche «casa di produzione video napoli» e «fotografo aziendale napoli» restano sotto la soglia che Google misura. Circa il 50% delle agenzie napoletane analizzate, 47 su 95, offre però riprese e servizi fotografici, e per circa il 60% di queste i clienti principali sono piccole e medie imprese.
 
 ### La nostra lettura
 
-Le società video napoletane offrono quasi tutte anche grafica e siti, e lavorano per sei su dieci con le PMI. Le sedi censite dall'Istat sono meno di quanto la provincia farebbe pensare, e le ricerche non sono misurabili.
+Napoli è diventata negli ultimi anni uno dei set più usati da cinema e serie televisive italiane, e in città sono cresciuti professionisti e servizi per le riprese.
 
-È probabile che una parte importante della produzione video in città sia legata al cinema e alla televisione, che negli ultimi anni hanno girato molto a Napoli, mentre il video per le imprese resta un mercato di piccoli studi. Per la sartoria e la moda, la qualità fotografica è decisiva, e conviene scegliere fornitori con esperienza nel settore.
-
+Avendo vicino questa filiera, è probabile che le agenzie napoletane possano offrire video di buona qualità anche a piccole imprese, con costi contenuti, appoggiandosi a operatori che lavorano anche per il cinema. È un'ipotesi; tutte le agenzie che fanno video, del resto, offrono anche grafica e siti.
 
 ### I confronti
 
-Napoli non registra un volume di ricerca rilevabile per la produzione video, e la parte di agenzie che offrono il servizio è nella media. È seconda in Italia per quota di società che hanno clienti soprattutto tra le PMI.
-
-Rispetto a Roma, che ha un'industria video legata al cinema, Napoli ha un mercato di piccoli studi, anche se negli ultimi anni molte produzioni cinematografiche e televisive hanno girato in città.
-
-Per il commercio servono video brevi e foto di prodotto, per la sartoria servizi di moda e ritratti di artigiani, per la formazione video di presentazione dei corsi. La sartoria è il settore in cui la qualità della produzione fotografica incide di più sulla percezione del prodotto e sui prezzi che il laboratorio può chiedere.
+Sulla clientela Napoli sta a metà strada: più piccole imprese che a Roma, dove sono la clientela principale di circa metà delle agenzie video, meno che a Bari, dove arrivano a circa il 70%.
 
 ### Video, foto e imprese napoletane
 
-**Commercio al dettaglio.** Video brevi per i social, foto dei prodotti per l'e-commerce, riprese di eventi in negozio. Produzioni veloci ed economiche, pensate per essere aggiornate spesso.
+**Commercio al dettaglio.** Foto dei prodotti per il negozio online e per i social, video brevi in negozio, riprese di eventi e inaugurazioni.
 
-**Abbigliamento e sartoria.** Servizi fotografici di moda, video dei laboratori, ritratti degli artigiani. La luce di Napoli e i suoi luoghi diventano parte del racconto del prodotto.
+**Abbigliamento e sartoria.** Fotografia di moda, video delle lavorazioni in laboratorio, servizi in città che uniscano capi e paesaggio.
 
-**Scuole e formazione.** Video di presentazione dei corsi, interviste a studenti e docenti, riprese delle attività di laboratorio. Servono per il sito, per le giornate di orientamento e per i social.
+**Scuole e formazione.** Video di presentazione della scuola, testimonianze di studenti, riprese degli open day.
 
 ---
 
@@ -3228,31 +3180,27 @@ Bari e Verona hanno le agenzie SEO più anziane, circa il 40% nate prima del 200
 
 ### Video e foto a Bari
 
-Nessun volume misurabile per le ricerche di una casa di produzione video a Bari. Gli operatori però sono numerosi, quasi cinquecento sedi tra fotografi e videomaker, quasi sempre con una sola persona al lavoro: è un mestiere svolto soprattutto da professionisti indipendenti.
+Per Bari le due ricerche che seguiamo, «casa di produzione video bari» e «fotografo aziendale bari», sono sotto la soglia di Google. Ma più della metà delle agenzie baresi analizzate, 43 su 80, produce video e foto: circa il 55%.
 
+Circa il 70% lavora soprattutto con piccole e medie imprese, la quota più alta delle dieci città per questo servizio.
 
 ### La nostra lettura
 
-Le società video baresi offrono quasi tutte anche grafica e social, e lavorano per quasi sette su dieci con imprese di dimensione contenuta. Le sedi censite dall'Istat sono in linea con la media, ma piccolissime, con poco più di un addetto ciascuna.
+A Bari le agenzie video sono legate soprattutto alla grafica (circa il 95%) e ai social (circa l'85%).
 
-Il quadro è quello di un mercato di professionisti indipendenti, che probabilmente lavorano sia per le imprese sia per eventi e matrimoni, molto numerosi in Puglia. Per il distretto del mobile, che ha bisogno di fotografie d'ambiente di alta qualità, la scelta del fornitore richiede di verificare l'esperienza in set di arredamento.
-
+Lavorando quasi solo con piccole imprese, è probabile che a Bari video e foto siano venduti come parte di un lavoro grafico e social continuo, più che come produzioni a sé. È un'ipotesi coerente con l'offerta e con la clientela.
 
 ### I confronti
 
-Bari non raggiunge su Google una domanda misurabile per la produzione video, ma è terza in Italia per presenza del servizio nell'offerta delle agenzie e prima per quota di società orientate alle imprese di piccola taglia.
-
-Rispetto a Napoli, che ha un mercato simile, Bari ha sedi più piccole, quasi solo di professionisti singoli. Il video barese è un mestiere individuale, spesso diviso tra imprese ed eventi privati.
-
-Per il mobile servono fotografie d'ambiente e foto per cataloghi, per l'alimentare food photography, per la ristorazione foto dei piatti. Il mobile è l'ambito con le esigenze più professionali, perché le foto d'ambiente richiedono set allestiti, luci e stylist come in una produzione editoriale.
+Bari ha la stessa quota di agenzie video di Bologna e Padova, circa il 55%, e la clientela più orientata alle PMI.
 
 ### Video, foto e imprese baresi
 
-**Mobili e arredo.** Fotografie d'ambiente in set allestiti come case reali, foto su fondo bianco per i cataloghi, video che mostrano l'apertura di un divano letto o la scelta dei tessuti. Molte aziende si affidano sempre più anche alle immagini generate al computer, e le società di produzione integrano entrambi i metodi.
+**Mobili e arredo.** Fotografia di prodotto e di ambientazione per cataloghi e rivenditori, video dei prodotti e delle lavorazioni.
 
-**Industria alimentare.** Food photography, video in uliveto o in pastificio, riprese per le fiere e per i social. La resa del cibo richiede stylist e luce controllata.
+**Industria alimentare e delle bevande.** Foto di prodotto per confezioni, cataloghi e negozi online, video sul territorio e sulla produzione.
 
-**Ristorazione.** Foto dei piatti per menu e social, video dello chef, ritratti del personale. Produzioni rapide, da rinnovare a ogni cambio di menu.
+**Software e servizi informatici.** Video di presentazione, animazioni, riprese di eventi.
 
 ---
 
@@ -3576,30 +3524,26 @@ Palermo ha la stessa quota di agenzie che offrono SEO di Bari e Firenze, circa i
 
 ### Video e foto a Palermo
 
-Le ricerche di una casa di produzione a Palermo sono troppo poche per una stima. I professionisti dell'immagine sono circa 350 sedi in provincia, tanti quanti ci si aspetterebbe in proporzione alle imprese siciliane. Molti alternano il lavoro per le aziende alle produzioni per cinema e serie, che hanno fatto della Sicilia un set frequente.
+A Palermo Google non registra ricerche apprezzabili per «casa di produzione video palermo» né per «fotografo aziendale palermo». Tra le agenzie della città che abbiamo analizzato, 29 su 66 fanno anche video e foto, circa il 45%.
 
+Circa il 50% lavora soprattutto con piccole e medie imprese.
 
 ### La nostra lettura
 
-Le sedi di produzione video e fotografia a Palermo sono in linea con la media, e le società della rilevazione lavorano per metà con le PMI e per una su dieci soprattutto con grandi marchi, una quota relativamente alta. È plausibile che una parte di questa clientela venga dalle produzioni cinematografiche e televisive che girano in Sicilia e che usano servizi locali.
+A Palermo le agenzie video sono legate soprattutto ai siti (circa il 90%) e alla grafica (circa l'80%). Il video è legato anche all'ufficio stampa: tra le poche agenzie palermitane che offrono relazioni con i giornalisti, la produzione video è uno dei servizi più abbinati.
 
-Per le imprese palermitane la presenza di professionisti abituati agli standard del cinema è un'opportunità. Il trasporto marittimo e il turismo, in particolare, hanno bisogno di immagini di qualità per promuovere destinazioni e servizi.
-
+Avendo la città un forte richiamo turistico e culturale, è probabile che una parte del lavoro video riguardi turismo, eventi e cultura, con contenuti per siti di notizie e social. È un'ipotesi, coerente con il legame tra video e ufficio stampa.
 
 ### I confronti
 
-Palermo non raggiunge su Google una domanda misurabile per la produzione video, ed è tra le ultime città per numero di agenzie che la propongono, in proporzione.
-
-Rispetto a Napoli, che ha un mercato video simile per dimensione, Palermo ha una clientela più varia, probabilmente grazie al cinema e alla televisione che girano in Sicilia.
-
-Per la sanità privata servono video esplicativi e ritratti dei medici, per il trasporto marittimo riprese di navi e destinazioni, per il commercio video brevi. Il trasporto marittimo è l'ambito con le produzioni più spettacolari, con riprese dal mare e con il drone che servono anche alla promozione turistica della regione.
+Palermo ha meno agenzie video di Bari (circa il 45% contro circa il 55%) e una clientela meno concentrata sulle PMI (circa il 50% contro circa il 70%).
 
 ### Video, foto e imprese palermitane
 
-**Studi medici e sanità privata.** Video che spiegano un esame o una terapia, ritratti dei medici, riprese degli ambienti per il sito. La produzione deve rispettare la privacy dei pazienti e gli spazi di lavoro.
+**Studi medici e sanità privata.** Video informativi con i medici, foto degli ambienti e delle attrezzature, contenuti rassicuranti per i pazienti.
 
-**Trasporto marittimo.** Riprese di navi, porti e destinazioni, con il drone e dal mare. I video servono per la promozione turistica, per i social e per la formazione del personale a bordo.
+**Commercio al dettaglio.** Foto dei prodotti, video brevi per i social, contenuti per i turisti.
 
-**Commercio al dettaglio.** Video brevi per i social, foto di prodotto, riprese di eventi. Produzioni economiche e rapide, pensate per essere rinnovate spesso.
+**Costruzione di edifici.** Riprese con drone dei cantieri, video dei lavori completati, foto per le campagne di vendita.
 
 ---
