@@ -229,6 +229,39 @@ export default async function Pagina({ params }: PageProps<"/agenzie/[citta]">) 
         </section>
       )}
 
+      {testi && (
+        <section className="contenitore dati-locali">
+          <h2 className="titolo-blocco">I bandi ricorrenti per le imprese della provincia di {c.nome}</h2>
+          <BloccoTesto
+            blocco={`Ogni anno le Camere di commercio, compresa la ${testi.camera}, pubblicano bandi su tre temi, finanziati con l'aumento del diritto annuale per il triennio 2026-2028: doppia transizione digitale ed ecologica, internazionalizzazione e turismo. Per la comunicazione contano soprattutto i bandi per l'internazionalizzazione, che di solito coprono fiere e strumenti di promozione all'estero. I bandi per la doppia transizione finanziano soprattutto tecnologie e ammettono il commercio elettronico solo in alcuni casi. Accanto a questi, ${a(c.nome)} tornano a ogni edizione i bandi della tabella.`}
+          />
+          <table className="dati-tabella">
+            <caption className="dati-tabella__titolo">Bandi ricorrenti e cosa finanziano di comunicazione</caption>
+            <thead>
+              <tr>
+                <th scope="col">Bando</th>
+                <th scope="col">Ente</th>
+                <th scope="col">Cosa finanzia</th>
+              </tr>
+            </thead>
+            <tbody>
+              {testi.bandi.map((x) => (
+                <tr key={x.nome + x.ente}>
+                  <th scope="row">{x.nome}</th>
+                  <td>
+                    <a href={x.url} rel="noopener">
+                      {x.ente}
+                    </a>
+                  </td>
+                  <td>{x.cosa}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+          <BloccoTesto blocco={{ nota: "Importi, scadenze e spese ammesse cambiano a ogni edizione: prima di contare su un bando, va verificato sul sito dell'ente. Verifica di AgenziaGiusta.it sui siti degli enti, novembre 2026." }} />
+        </section>
+      )}
+
       <section className="contenitore dati-locali">
         <h2 className="titolo-blocco">Il settore della comunicazione in provincia di {c.nome}</h2>
         <table className="dati-tabella">

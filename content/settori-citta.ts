@@ -21,7 +21,11 @@ export type Settore = {
   tipico?: boolean;
 };
 
-export type TestiCitta = { posizione: string[]; settori: Settore[] };
+// Bandi ricorrenti: solo quelli trovati in più edizioni sui siti degli enti (verifica del 29 novembre 2026),
+// descritti per quello che finanziano di comunicazione, senza date né importi che cambiano a ogni edizione.
+export type Bando = { ente: string; nome: string; cosa: string; url: string };
+
+export type TestiCitta = { posizione: string[]; settori: Settore[]; camera: string; bandi: Bando[] };
 
 export const testiCitta: Record<string, TestiCitta> = {
   milano: {
@@ -36,6 +40,12 @@ export const testiCitta: Record<string, TestiCitta> = {
       { nome: "Design, fotografia e altri servizi professionali", ateco: "74", sedi: 22589, addetti: 33175, quota: 0.019, italia: 0.013, nazionale: 0.137, testo: "Sono in gran parte professionisti e piccoli studi, con 1,5 addetti per sede. Per le agenzie sono insieme clienti e fornitori: comprano siti, portfolio e visibilità sui social, e lavorano in subappalto per le agenzie su progetti di design, fotografia e traduzione." },
       { nome: "Editoria di riviste e periodici", ateco: "58.14", sedi: 399, addetti: 4305, quota: 0.0025, italia: 0.0005, nazionale: 0.491, tipico: true, testo: "Milano concentra circa la metà degli addetti italiani che lavorano alle riviste: pesa più di cinque volte la media. Gli editori sono insieme clienti e concorrenti delle agenzie: comprano comunicazione per abbonamenti, eventi e lancio dei nuovi prodotti digitali, e vendono alle aziende contenuti sponsorizzati ed eventi, un servizio vicino a quello delle agenzie." },
     ],
+    camera: "Camera di commercio di Milano Monza Brianza Lodi",
+    bandi: [
+      { ente: "Camera di commercio di Milano Monza Brianza Lodi", nome: "Bando Connessi", cosa: "Contributi per strategie di marketing digitale rivolte ai mercati esteri, per le PMI che hanno un sito o un negozio online proprio.", url: "https://www.milomb.camcom.it" },
+      { ente: "Regione Lombardia", nome: "Contributi per le fiere internazionali in Lombardia", cosa: "Partecipazione delle PMI come espositori alle fiere internazionali che si tengono in Lombardia.", url: "https://www.regione.lombardia.it" },
+      { ente: "Regione Lombardia e Unioncamere Lombardia", nome: "Export su Misura", cosa: "Percorsi di accompagnamento sui mercati esteri, con servizi specialistici e incontri con buyer.", url: "https://www.regione.lombardia.it" },
+    ],
   },
   torino: {
     posizione: [
@@ -48,6 +58,11 @@ export const testiCitta: Record<string, TestiCitta> = {
       { nome: "Prodotti in metallo", ateco: "25", sedi: 4086, addetti: 33093, quota: 0.043, italia: 0.034, nazionale: 0.052, testo: "Carpenterie, stampaggio e minuterie, con circa 8 addetti per sede: gran parte delle imprese lavora come fornitore dell'automotive. Dovendo cercare clienti anche in altri settori mentre l'auto cambia, è probabile che investano sempre di più in siti che mostrino lavorazioni e certificazioni, cataloghi, fiere della subfornitura e campagne su LinkedIn: è un'ipotesi." },
       { nome: "Software e servizi informatici", ateco: "62-63", sedi: 5603, addetti: 35446, quota: 0.046, italia: 0.027, nazionale: 0.068, testo: "La provincia, dove a Ivrea è nata l'Olivetti, ha una lunga tradizione informatica, cresciuta accanto all'industria: molte software house lavorano per l'automotive, le banche e la pubblica amministrazione. Vendendo ad altre imprese, comprano soprattutto contenuti tecnici, casi di studio, presenza a eventi di settore e comunicazione per attirare sviluppatori, che le imprese si contendono." },
       { nome: "Aerospazio", ateco: "30.30", sedi: 35, addetti: 7565, quota: 0.0099, italia: 0.0023, nazionale: 0.174, tipico: true, testo: "Pochi stabilimenti molto grandi, oltre 200 addetti per sede, con circa il 17% degli addetti italiani del settore. Lavorando per agenzie spaziali, difesa e grandi committenti, comprano soprattutto relazioni istituzionali, ufficio stampa e presenza a fiere ed eventi di settore, più che pubblicità." },
+    ],
+    camera: "Camera di commercio di Torino",
+    bandi: [
+      { ente: "Regione Piemonte", nome: "Voucher digitalizzazione PMI", cosa: "Tecnologie, beni e servizi digitali, consulenza specialistica e formazione.", url: "https://www.regione.piemonte.it" },
+      { ente: "Regione Piemonte e Unioncamere Piemonte", nome: "Bando fiere per le imprese artigiane", cosa: "Partecipazione delle imprese artigiane piemontesi a fiere in Italia e all'estero.", url: "https://pie.camcom.it" },
     ],
   },
   bologna: {
@@ -62,6 +77,12 @@ export const testiCitta: Record<string, TestiCitta> = {
       { nome: "Logistica", ateco: "52", sedi: 667, addetti: 11381, quota: 0.027, italia: 0.022, nazionale: 0.028, testo: "Bologna è uno snodo tra il Nord e il Centro, con l'Interporto e i magazzini dei grandi operatori. Le imprese di magazzinaggio e dei servizi ai trasporti vendono contratti lunghi ad altre aziende: la comunicazione serve a farsi scegliere dai committenti, con siti, presentazioni aziendali, risultati ambientali documentati e presenza alle fiere del settore." },
       { nome: "Motocicli", ateco: "30.91", sedi: 36, addetti: 2365, quota: 0.0057, italia: 0.0006, nazionale: 0.216, tipico: true, testo: "È il cuore della cosiddetta Motor Valley emiliana: il settore pesa quasi dieci volte la media italiana. È uno dei pochi settori industriali della provincia che parla direttamente al pubblico: comprano comunicazione di marca, video, contenuti per gli appassionati, eventi e sponsorizzazioni sportive." },
     ],
+    camera: "Camera di commercio di Bologna",
+    bandi: [
+      { ente: "Unioncamere Emilia-Romagna e Regione Emilia-Romagna", nome: "Digital Export", cosa: "Promozione digitale per l'estero delle PMI manifatturiere: commercio elettronico in più lingue, SEO e SEM, pubblicità digitale, campagne social, CRM.", url: "https://www.ucer.camcom.it" },
+      { ente: "Regione Emilia-Romagna", nome: "Bando per l'internazionalizzazione delle PMI", cosa: "Progetti di internazionalizzazione e di promozione sui mercati esteri, anche per gruppi di imprese.", url: "https://fesr.regione.emilia-romagna.it" },
+      { ente: "Camera di commercio di Bologna", nome: "Contributi per le fiere internazionali in Italia", cosa: "Partecipazione delle imprese bolognesi alle fiere internazionali che si tengono in Italia.", url: "https://www.bo.camcom.gov.it" },
+    ],
   },
   padova: {
     posizione: [
@@ -74,6 +95,11 @@ export const testiCitta: Record<string, TestiCitta> = {
       { nome: "Gomma e plastica", ateco: "22", sedi: 327, addetti: 6028, quota: 0.016, italia: 0.01, nazionale: 0.032, testo: "Stampaggio e trasformazione per l'industria, con circa 18 addetti per sede. La comunicazione è simile a quella della meccanica, tecnica e rivolta ad altre imprese, ma con un tema in più: riciclo e materiali riciclati, da raccontare con dati verificabili per non rischiare affermazioni ambientali generiche." },
       { nome: "Commercio all'ingrosso", ateco: "46", sedi: 8920, addetti: 28107, quota: 0.076, italia: 0.059, nazionale: 0.025, testo: "Distributori e grossisti vendono a negozi, artigiani e altre imprese. Comprano comunicazione per farsi trovare e per seguire i clienti: cataloghi online, negozi online riservati alle imprese, newsletter e materiali per gli agenti di vendita." },
       { nome: "Refrigerazione e ventilazione industriale", ateco: "28.25", sedi: 114, addetti: 4812, quota: 0.0131, italia: 0.0021, nazionale: 0.12, tipico: true, testo: "Impianti per la refrigerazione commerciale e industriale e per la ventilazione, con circa 42 addetti per sede: il settore pesa sei volte la media italiana. Vendendo a installatori, catene della distribuzione e industrie, comprano cataloghi tecnici, siti con documentazione scaricabile, fiere internazionali e formazione per i tecnici." },
+    ],
+    camera: "Camera di commercio di Padova",
+    bandi: [
+      { ente: "Regione del Veneto", nome: "Bando per l'internazionalizzazione delle PMI", cosa: "Contributi per consulenze, marketing, certificazioni, fiere internazionali e showroom all'estero, per le imprese delle filiere individuate dalla Regione.", url: "https://www.regione.veneto.it" },
+      { ente: "Camera di commercio di Padova", nome: "Iniziative per l'internazionalizzazione", cosa: "Progetti per i mercati esteri realizzati con VenicePromex, la società per l'internazionalizzazione delle Camere di commercio venete.", url: "https://www.pd.camcom.it" },
     ],
   },
   verona: {
@@ -88,6 +114,11 @@ export const testiCitta: Record<string, TestiCitta> = {
       { nome: "Macchinari", ateco: "28", sedi: 584, addetti: 14974, quota: 0.041, italia: 0.026, nazionale: 0.031, testo: "Stabilimenti di dimensione media, circa 26 addetti per sede. Molte imprese lavorano probabilmente per le filiere del territorio, come l'agricoltura e l'industria alimentare, ed è un'ipotesi coerente con fiere come Fieragricola, che si tiene a Verona. Comprano video delle macchine in funzione, cataloghi e manuali tradotti, siti per i rivenditori esteri." },
       { nome: "Parchi di divertimento", ateco: "93.21", sedi: 52, addetti: 1023, quota: 0.0028, italia: 0.0004, nazionale: 0.154, tipico: true, testo: "Sul Lago di Garda si concentra circa il 15% degli addetti italiani dei parchi di divertimento: il settore pesa otto volte la media. È comunicazione rivolta al pubblico e stagionale: campagne pubblicitarie, social, video, promozioni e accordi con il turismo del lago." },
     ],
+    camera: "Camera di commercio di Verona",
+    bandi: [
+      { ente: "Camera di commercio di Verona", nome: "Incentivi per l'internazionalizzazione", cosa: "Partecipazione a fiere internazionali in Italia e all'estero e altre attività per entrare in nuovi mercati.", url: "https://www.vr.camcom.it" },
+      { ente: "Regione del Veneto", nome: "Bando per l'internazionalizzazione delle PMI", cosa: "Contributi per consulenze, marketing, certificazioni, fiere internazionali e showroom all'estero, per le imprese delle filiere individuate dalla Regione.", url: "https://www.regione.veneto.it" },
+    ],
   },
   roma: {
     posizione: [
@@ -100,6 +131,11 @@ export const testiCitta: Record<string, TestiCitta> = {
       { nome: "Servizi di supporto alle imprese", ateco: "82", sedi: 13859, addetti: 48990, quota: 0.034, italia: 0.017, nazionale: 0.156, testo: "Comprende call center, organizzazione di convegni e fiere e servizi amministrativi per conto terzi. Per le agenzie sono insieme clienti e partner: chi organizza eventi compra grafica, allestimenti, video e comunicazione degli eventi; i call center vendono ad altre aziende e comprano soprattutto siti, materiali commerciali e comunicazione per trovare personale." },
       { nome: "Studi legali e commercialisti", ateco: "69", sedi: 33734, addetti: 48828, quota: 0.033, italia: 0.027, nazionale: 0.094, testo: "È il più numeroso dei tre settori: circa 33.700 sedi, quasi tutte molto piccole. Gli avvocati possono comunicare entro i limiti del codice deontologico forense, che chiede un'informazione corretta e non comparativa. Studi e professionisti comprano soprattutto siti, articoli di approfondimento, profili LinkedIn e schede su Google." },
       { nome: "Cinema e audiovisivo", ateco: "59", sedi: 2643, addetti: 12289, quota: 0.0084, italia: 0.0017, nazionale: 0.376, tipico: true, testo: "Roma concentra più di un terzo degli addetti italiani del settore. Case di produzione e distribuzione comprano il lancio di film e serie: ufficio stampa, contenuti per i social, materiali promozionali. E sono a loro volta fornitori delle agenzie, per la produzione di spot e video." },
+    ],
+    camera: "Camera di commercio di Roma",
+    bandi: [
+      { ente: "Regione Lazio", nome: "Voucher digitalizzazione PMI", cosa: "Tecnologie digitali, compresi i sistemi di commercio elettronico e di coinvolgimento dei clienti, con contributi a importo fisso.", url: "https://www.regione.lazio.it" },
+      { ente: "Regione Lazio", nome: "Voucher internazionalizzazione PMI", cosa: "Sostegno alle PMI con almeno una sede nel Lazio che vogliono crescere sui mercati esteri.", url: "https://www.regione.lazio.it" },
     ],
   },
   firenze: {
@@ -114,6 +150,11 @@ export const testiCitta: Record<string, TestiCitta> = {
       { nome: "Studi di architettura e ingegneria", ateco: "71", sedi: 6294, addetti: 11686, quota: 0.029, italia: 0.019, nazionale: 0.032, testo: "Piccoli studi, con 1,9 addetti per sede, che lavorano su reputazione e concorsi. Comprano portfolio, siti, fotografia di architettura e contenuti sui social per mostrare i progetti realizzati." },
       { nome: "Apparecchi elettromedicali e laser", ateco: "26.60", sedi: 40, addetti: 1479, quota: 0.0036, italia: 0.0007, nazionale: 0.108, tipico: true, testo: "Laser medicali ed estetici, apparecchi per la diagnostica e la terapia, con circa 37 addetti per sede: il settore pesa cinque volte la media italiana, con circa l'11% dei suoi addetti. Vendono a ospedali, cliniche e centri estetici, in Italia e all'estero. Comprano cataloghi tecnici, siti in più lingue, video che mostrano i trattamenti, congressi medici e fiere; la comunicazione dei dispositivi medici deve rispettare regole precise su cosa si può promettere." },
     ],
+    camera: "Camera di commercio di Firenze",
+    bandi: [
+      { ente: "Camera di commercio di Firenze", nome: "Intervento per l'internazionalizzazione", cosa: "Partecipazione a fiere e altre azioni per aumentare le vendite all'estero.", url: "https://www.fi.camcom.gov.it" },
+      { ente: "Regione Toscana", nome: "Bando internazionalizzazione", cosa: "Progetti per vendere fuori dall'Unione europea, per imprese della manifattura, del turismo e del commercio.", url: "https://www.regione.toscana.it" },
+    ],
   },
   napoli: {
     posizione: [
@@ -126,6 +167,12 @@ export const testiCitta: Record<string, TestiCitta> = {
       { nome: "Abbigliamento e sartoria", ateco: "14", sedi: 2323, addetti: 13217, quota: 0.018, italia: 0.01, nazionale: 0.069, testo: "Sartorie e laboratori lavorano sia con marchi propri sia per conto di altri. Chi ha un marchio compra fotografia di moda, social, commercio elettronico e presenza a fiere come Pitti Uomo; chi produce per terzi comunica soprattutto con i committenti, attraverso sito e cataloghi." },
       { nome: "Scuole e formazione", ateco: "85", sedi: 2064, addetti: 11368, quota: 0.016, italia: 0.008, nazionale: 0.075, testo: "Scuole paritarie, enti di formazione, centri di preparazione a test e concorsi: il settore pesa il doppio della media italiana. Comprano campagne per raccogliere iscrizioni, concentrate nei mesi che precedono i corsi, social e siti con moduli di contatto: una comunicazione misurata sul numero di richieste." },
       { nome: "Manutenzione di treni", ateco: "33.17", sedi: 52, addetti: 1306, quota: 0.0018, italia: 0.0003, nazionale: 0.266, tipico: true, testo: "Officine che riparano e revisionano treni e altri mezzi su rotaia: circa un quarto degli addetti italiani del settore, sette volte la media. Lavorando per le imprese ferroviarie con gare e contratti, comprano poca comunicazione: siti, presentazioni aziendali, certificazioni e comunicazione per trovare tecnici." },
+    ],
+    camera: "Camera di commercio di Napoli",
+    bandi: [
+      { ente: "Camera di commercio di Napoli", nome: "Bando internazionalizzazione", cosa: "Voucher per la partecipazione a fiere come espositore e per servizi a supporto delle vendite all'estero.", url: "https://www.na.camcom.gov.it" },
+      { ente: "Camera di commercio di Napoli", nome: "Bando turismo", cosa: "Voucher per le imprese del settore turistico.", url: "https://www.na.camcom.gov.it" },
+      { ente: "Regione Campania", nome: "Avvisi per gli spazi regionali in fiere ed eventi", cosa: "Partecipazione delle imprese campane agli spazi della Regione in eventi internazionali, con un avviso per ogni evento.", url: "https://www.regione.campania.it" },
     ],
   },
   bari: {
@@ -140,6 +187,11 @@ export const testiCitta: Record<string, TestiCitta> = {
       { nome: "Software e servizi informatici", ateco: "62-63", sedi: 2007, addetti: 12782, quota: 0.035, italia: 0.027, nazionale: 0.025, testo: "Il settore pesa circa una volta e un terzo la media italiana, con sedi da circa 6 addetti. Avendo aperto qui negli ultimi anni centri di sviluppo diversi gruppi informatici, è probabile che una parte importante della comunicazione comprata serva a trovare personale: siti per le candidature, contenuti su LinkedIn, eventi con le università. È un'ipotesi. Le software house locali più piccole cercano invece clienti tra le imprese e gli enti pubblici della regione, con siti, casi di studio e presenza a eventi." },
       { nome: "Commercio all'ingrosso di frutta e verdura", ateco: "46.31", sedi: 352, addetti: 5641, quota: 0.0156, italia: 0.0028, nazionale: 0.106, tipico: true, testo: "Grossisti e commercianti di ortofrutta, che portano i prodotti della Puglia sui mercati italiani ed esteri: il settore pesa più di cinque volte la media. Vendono alla grande distribuzione e agli importatori: comprano fiere internazionali come Macfrut e Fruit Logistica, cataloghi e siti in più lingue, confezioni e marchi per i prodotti." },
     ],
+    camera: "Camera di commercio di Bari",
+    bandi: [
+      { ente: "Camera di commercio di Bari", nome: "Voucher internazionalizzazione", cosa: "Fiere in presenza e digitali, commercio elettronico in più lingue, vendita su marketplace internazionali, missioni all'estero.", url: "https://www.ba.camcom.it" },
+      { ente: "Camera di commercio di Bari", nome: "Voucher turismo", cosa: "Strumenti e consulenze per nuove forme di commercializzazione delle imprese turistiche.", url: "https://www.ba.camcom.it" },
+    ],
   },
   palermo: {
     posizione: [
@@ -152,6 +204,10 @@ export const testiCitta: Record<string, TestiCitta> = {
       { nome: "Costruzione di edifici", ateco: "41", sedi: 2562, addetti: 8126, quota: 0.035, italia: 0.024, nazionale: 0.018, testo: "Imprese che costruiscono e ristrutturano edifici, con circa 3 addetti per sede. Chi costruisce per vendere compra la comunicazione dei progetti: rendering, siti dedicati, cartelloni di cantiere e campagne per raccogliere contatti di possibili acquirenti. Chi ristruttura per i privati compra soprattutto un sito e una scheda su Google curata." },
       { nome: "Commercio al dettaglio", ateco: "47", sedi: 12232, addetti: 35726, quota: 0.153, italia: 0.101, nazionale: 0.019, testo: "Pesa più che in ogni altra delle dieci province. Negozi e piccole catene comprano social, schede su Google e campagne locali; nelle zone turistiche si aggiunge la comunicazione rivolta ai visitatori, anche in più lingue." },
       { nome: "Musei, biblioteche e luoghi storici", ateco: "91", sedi: 35, addetti: 1916, quota: 0.0082, italia: 0.0007, nazionale: 0.142, tipico: true, testo: "Imprese che gestiscono musei, monumenti, archivi e siti storici o i loro servizi: il settore pesa più di undici volte la media italiana. Comprano comunicazione rivolta ai visitatori, anche stranieri: siti con biglietteria, social, campagne turistiche, grafica delle mostre e comunicazione degli eventi." },
+    ],
+    camera: "Camera di commercio di Palermo ed Enna",
+    bandi: [
+      { ente: "Regione Siciliana", nome: "Piano fiere e mercati internazionali", cosa: "Partecipazione delle imprese siciliane a un calendario di fiere internazionali, con domande evento per evento.", url: "https://www.regione.sicilia.it" },
     ],
   },
 };
