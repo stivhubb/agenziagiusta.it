@@ -38,7 +38,7 @@ export const fontiMetodo = {
       titolo: "I volumi di ricerca",
       blocchi: [
         "Le ricerche mensili sono la media da ottobre 2025 a settembre 2026 della ricerca principale di ogni servizio nella città, per esempio agenzia SEO Firenze. I volumi sono a fasce: le differenze piccole non sono significative. Quando le ricerche sono meno di una decina al mese il dato non viene indicato, e in quel caso non si commentano i mesi di punta.",
-        "Il rapporto tra ricerche e agenzie divide le ricerche mensili per il numero di agenzie della rilevazione che offrono il servizio: è un indicatore di quanta domanda arriva a ciascuna, non una misura dei clienti.",
+        "Il costo per clic è la stima di Google di quanto paga in media un inserzionista per un clic su un annuncio mostrato con quella ricerca, nello stesso periodo. Su queste ricerche gli inserzionisti sono quasi sempre agenzie: un costo alto indica che molte agenzie si contendono la ricerca con la pubblicità, uno basso o assente che quasi nessuna compra annunci. Le spiegazioni che diamo di questi valori, città per città, sono ipotesi e sono indicate come tali.",
       ],
     },
     {
