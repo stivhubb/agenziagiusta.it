@@ -60,8 +60,8 @@ function Modulo({ iniziale }: { iniziale: Chi }) {
       <input type="hidden" name="chi" value={chi} />
       {/* Campo trappola per i programmi automatici: nascosto alle persone. */}
       <div className="campo-trappola" aria-hidden="true">
-        <label htmlFor="ct-indirizzo">Indirizzo</label>
-        <input id="ct-indirizzo" name="indirizzo" type="text" tabIndex={-1} autoComplete="off" />
+        <label htmlFor="ct-hp">Lascia vuoto questo campo</label>
+        <input id="ct-hp" name="hp_campo" type="text" tabIndex={-1} autoComplete="new-password" />
       </div>
 
       <h2 className="titolo-testo">{testi.titolo}</h2>
