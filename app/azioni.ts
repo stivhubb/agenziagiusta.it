@@ -115,7 +115,7 @@ const CAMPI_CONTATTO = {
 
 export async function inviaContatto(_prima: EsitoContatto, dati: FormData): Promise<EsitoContatto> {
   // Campo nascosto: lo compilano solo i programmi automatici.
-  if (taglia(dati.get("indirizzo"))) return { stato: "inviato" };
+  if (taglia(dati.get("hp_campo"))) return { stato: "inviato" };
 
   const chi = dati.get("chi") === "agenzia" ? "agenzia" : "azienda";
   const valori = CAMPI_CONTATTO[chi].map(([id, etichetta]) => [etichetta, taglia(dati.get(id))] as const);
